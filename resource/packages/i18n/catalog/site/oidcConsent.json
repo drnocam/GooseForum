@@ -9,6 +9,7 @@
       "ko": {"text":"{site} 계정에 액세스 할 수 있습니다.","sourceRevision":"dc9ce3b69b7bf4914d422afa09f74db7b8aaeb17a3e7d37a3a503fcb26176291","reviewed":true},
       "fr": {"text":"Vous souhaitez accéder à votre compte {site}","sourceRevision":"dc9ce3b69b7bf4914d422afa09f74db7b8aaeb17a3e7d37a3a503fcb26176291","reviewed":true},
       "tr": {"text":"{site} hesabınıza erişmek istiyor","sourceRevision":"dc9ce3b69b7bf4914d422afa09f74db7b8aaeb17a3e7d37a3a503fcb26176291","reviewed":true},
+      "de": {"text":"Möchte auf dein {site}-Konto zugreifen","sourceRevision":"dc9ce3b69b7bf4914d422afa09f74db7b8aaeb17a3e7d37a3a503fcb26176291","reviewed":true},
       "es": {"text":"Quiere acceder a tu cuenta de {site}","sourceRevision":"dc9ce3b69b7bf4914d422afa09f74db7b8aaeb17a3e7d37a3a503fcb26176291","reviewed":true},
       "pt": {"text":"Quer acessar sua conta no {site}","sourceRevision":"dc9ce3b69b7bf4914d422afa09f74db7b8aaeb17a3e7d37a3a503fcb26176291","reviewed":true}
     }
@@ -23,6 +24,7 @@
       "ko": {"text":"허용하고 계속","sourceRevision":"a9b97918305ce9ef7b2e4b866b869246f8d4dffa308d2b68566d7a911f9f2475","reviewed":true},
       "fr": {"text":"Permettre et poursuivre","sourceRevision":"a9b97918305ce9ef7b2e4b866b869246f8d4dffa308d2b68566d7a911f9f2475","reviewed":true},
       "tr": {"text":"İzin ver ve devam et","sourceRevision":"a9b97918305ce9ef7b2e4b866b869246f8d4dffa308d2b68566d7a911f9f2475","reviewed":true},
+      "de": {"text":"Erlauben und fortfahren","sourceRevision":"a9b97918305ce9ef7b2e4b866b869246f8d4dffa308d2b68566d7a911f9f2475","reviewed":true},
       "es": {"text":"Permitir y continuar","sourceRevision":"a9b97918305ce9ef7b2e4b866b869246f8d4dffa308d2b68566d7a911f9f2475","reviewed":true},
       "pt": {"text":"Permitir e continuar","sourceRevision":"a9b97918305ce9ef7b2e4b866b869246f8d4dffa308d2b68566d7a911f9f2475","reviewed":true}
     }
@@ -37,6 +39,7 @@
       "ko": {"text":"{site}로 돌아 가기","sourceRevision":"33c54677248d0863aa0dafd9a32a78a87f2c0997570e2157637c2281a0647ec9","reviewed":true},
       "fr": {"text":"Retour au {site}","sourceRevision":"33c54677248d0863aa0dafd9a32a78a87f2c0997570e2157637c2281a0647ec9","reviewed":true},
       "tr": {"text":"{site} sitesine dön","sourceRevision":"33c54677248d0863aa0dafd9a32a78a87f2c0997570e2157637c2281a0647ec9","reviewed":true},
+      "de": {"text":"Zurück zu {site}","sourceRevision":"33c54677248d0863aa0dafd9a32a78a87f2c0997570e2157637c2281a0647ec9","reviewed":true},
       "es": {"text":"Volver a {site}","sourceRevision":"33c54677248d0863aa0dafd9a32a78a87f2c0997570e2157637c2281a0647ec9","reviewed":true},
       "pt": {"text":"Voltar para {site}","sourceRevision":"33c54677248d0863aa0dafd9a32a78a87f2c0997570e2157637c2281a0647ec9","reviewed":true}
     }
@@ -51,6 +54,7 @@
       "ko": {"text":"고객 ID","sourceRevision":"c97e34a7cea344de4716246a91e3186bef3c1b6b478ae3851f706c4503832bcb","reviewed":true},
       "fr": {"text":"Numéro de client","sourceRevision":"c97e34a7cea344de4716246a91e3186bef3c1b6b478ae3851f706c4503832bcb","reviewed":true},
       "tr": {"text":"İstemci kimliği","sourceRevision":"c97e34a7cea344de4716246a91e3186bef3c1b6b478ae3851f706c4503832bcb","reviewed":true},
+      "de": {"text":"Client-ID","sourceRevision":"c97e34a7cea344de4716246a91e3186bef3c1b6b478ae3851f706c4503832bcb","reviewed":true},
       "es": {"text":"ID de cliente","sourceRevision":"c97e34a7cea344de4716246a91e3186bef3c1b6b478ae3851f706c4503832bcb","reviewed":true},
       "pt": {"text":"ID do cliente","sourceRevision":"c97e34a7cea344de4716246a91e3186bef3c1b6b478ae3851f706c4503832bcb","reviewed":true}
     }
@@ -65,6 +69,7 @@
       "ko": {"text":"권한 요청을 처리 할 수 없습니다.","sourceRevision":"838fdaa51fe37916bb629ca8e1402c8e36caf5c04708812ca3d25542b82a0ffb","reviewed":true},
       "fr": {"text":"Impossible de traiter la demande d’autorisation.","sourceRevision":"838fdaa51fe37916bb629ca8e1402c8e36caf5c04708812ca3d25542b82a0ffb","reviewed":true},
       "tr": {"text":"Yetkilendirme isteği işlenemedi.","sourceRevision":"838fdaa51fe37916bb629ca8e1402c8e36caf5c04708812ca3d25542b82a0ffb","reviewed":true},
+      "de": {"text":"Die Autorisierungsanfrage konnte nicht verarbeitet werden.","sourceRevision":"838fdaa51fe37916bb629ca8e1402c8e36caf5c04708812ca3d25542b82a0ffb","reviewed":true},
       "es": {"text":"No se pudo procesar la solicitud de autorización.","sourceRevision":"838fdaa51fe37916bb629ca8e1402c8e36caf5c04708812ca3d25542b82a0ffb","reviewed":true},
       "pt": {"text":"Não foi possível processar a solicitação de autorização.","sourceRevision":"838fdaa51fe37916bb629ca8e1402c8e36caf5c04708812ca3d25542b82a0ffb","reviewed":true}
     }
@@ -79,6 +84,7 @@
       "ko": {"text":"거부","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
       "fr": {"text":"Refuser","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
       "tr": {"text":"Reddet","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
+      "de": {"text":"Ablehnen","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
       "es": {"text":"Denegar","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
       "pt": {"text":"Negar","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true}
     }
@@ -93,6 +99,7 @@
       "ko": {"text":"이 요청은 만료되었습니다. 앱으로 돌아가서 다시 로그인하십시오.","sourceRevision":"feda3173e92cfeb000acadcdd22267442eb4b72352631dc28ae3a910aee1ee94","reviewed":true},
       "fr": {"text":"Cette demande a expiré. Retournez à l’application et connectez-vous à nouveau.","sourceRevision":"feda3173e92cfeb000acadcdd22267442eb4b72352631dc28ae3a910aee1ee94","reviewed":true},
       "tr": {"text":"Bu isteğin süresi doldu. Uygulamaya dönüp yeniden giriş yapın.","sourceRevision":"feda3173e92cfeb000acadcdd22267442eb4b72352631dc28ae3a910aee1ee94","reviewed":true},
+      "de": {"text":"Diese Anfrage ist abgelaufen. Kehre zur App zurück und melde dich erneut an.","sourceRevision":"feda3173e92cfeb000acadcdd22267442eb4b72352631dc28ae3a910aee1ee94","reviewed":true},
       "es": {"text":"Esta solicitud ha caducado. Vuelve a la aplicación e inicia sesión de nuevo.","sourceRevision":"feda3173e92cfeb000acadcdd22267442eb4b72352631dc28ae3a910aee1ee94","reviewed":true},
       "pt": {"text":"A solicitação de autorização expirou. Volte ao aplicativo e entre novamente.","sourceRevision":"feda3173e92cfeb000acadcdd22267442eb4b72352631dc28ae3a910aee1ee94","reviewed":true}
     }
@@ -107,6 +114,7 @@
       "ko": {"text":"권한 요청을로드 할 수 없습니다.","sourceRevision":"3d99dd98718905d725310897a0789c702cb4e80f657f361b7abb2d100caab19f","reviewed":true},
       "fr": {"text":"Impossible de charger la demande d’autorisation.","sourceRevision":"3d99dd98718905d725310897a0789c702cb4e80f657f361b7abb2d100caab19f","reviewed":true},
       "tr": {"text":"Yetkilendirme isteği yüklenemedi.","sourceRevision":"3d99dd98718905d725310897a0789c702cb4e80f657f361b7abb2d100caab19f","reviewed":true},
+      "de": {"text":"Die Autorisierungsanfrage konnte nicht geladen werden.","sourceRevision":"3d99dd98718905d725310897a0789c702cb4e80f657f361b7abb2d100caab19f","reviewed":true},
       "es": {"text":"No se pudo cargar la solicitud de autorización.","sourceRevision":"3d99dd98718905d725310897a0789c702cb4e80f657f361b7abb2d100caab19f","reviewed":true},
       "pt": {"text":"Não foi possível carregar a solicitação de autorização.","sourceRevision":"3d99dd98718905d725310897a0789c702cb4e80f657f361b7abb2d100caab19f","reviewed":true}
     }
@@ -121,6 +129,7 @@
       "ko": {"text":"작업 ...","sourceRevision":"3c02c23d9ad5445d890d873f4266618bfb97a0e801dca8561a9eb5030c798c67","reviewed":true},
       "fr": {"text":"Travailler...","sourceRevision":"3c02c23d9ad5445d890d873f4266618bfb97a0e801dca8561a9eb5030c798c67","reviewed":true},
       "tr": {"text":"İşleniyor…","sourceRevision":"3c02c23d9ad5445d890d873f4266618bfb97a0e801dca8561a9eb5030c798c67","reviewed":true},
+      "de": {"text":"Wird bearbeitet…","sourceRevision":"3c02c23d9ad5445d890d873f4266618bfb97a0e801dca8561a9eb5030c798c67","reviewed":true},
       "es": {"text":"Procesando…","sourceRevision":"3c02c23d9ad5445d890d873f4266618bfb97a0e801dca8561a9eb5030c798c67","reviewed":true},
       "pt": {"text":"Processando…","sourceRevision":"3c02c23d9ad5445d890d873f4266618bfb97a0e801dca8561a9eb5030c798c67","reviewed":true}
     }
@@ -135,6 +144,7 @@
       "ko": {"text":"이 앱은 다음과 같이 허용됩니다:","sourceRevision":"6d3ba0480bac56ff16d1476a738a632189263a68b2ffd97d2eba886250e7d3ca","reviewed":true},
       "fr": {"text":"Cette application sera autorisée à :","sourceRevision":"6d3ba0480bac56ff16d1476a738a632189263a68b2ffd97d2eba886250e7d3ca","reviewed":true},
       "tr": {"text":"İzin verirseniz bu uygulama şunları yapabilir:","sourceRevision":"6d3ba0480bac56ff16d1476a738a632189263a68b2ffd97d2eba886250e7d3ca","reviewed":true},
+      "de": {"text":"Diese App darf:","sourceRevision":"6d3ba0480bac56ff16d1476a738a632189263a68b2ffd97d2eba886250e7d3ca","reviewed":true},
       "es": {"text":"Se permitirá a esta aplicación:","sourceRevision":"6d3ba0480bac56ff16d1476a738a632189263a68b2ffd97d2eba886250e7d3ca","reviewed":true},
       "pt": {"text":"Se você permitir, este aplicativo poderá:","sourceRevision":"6d3ba0480bac56ff16d1476a738a632189263a68b2ffd97d2eba886250e7d3ca","reviewed":true}
     }
@@ -149,6 +159,7 @@
       "ko": {"text":"이메일 및 인증 상태를 읽으십시오","sourceRevision":"a3c5793a601405e2dcf5098702fc7ec7d87a087dff7853fa75c8c3aaad6f8d21","reviewed":true},
       "fr": {"text":"Lisez votre email et l’état de vérification","sourceRevision":"a3c5793a601405e2dcf5098702fc7ec7d87a087dff7853fa75c8c3aaad6f8d21","reviewed":true},
       "tr": {"text":"E-postanızı ve doğrulama durumunuzu okuma","sourceRevision":"a3c5793a601405e2dcf5098702fc7ec7d87a087dff7853fa75c8c3aaad6f8d21","reviewed":true},
+      "de": {"text":"Deine E-Mail-Adresse und den Bestätigungsstatus lesen","sourceRevision":"a3c5793a601405e2dcf5098702fc7ec7d87a087dff7853fa75c8c3aaad6f8d21","reviewed":true},
       "es": {"text":"Leer tu correo y su estado de verificación","sourceRevision":"a3c5793a601405e2dcf5098702fc7ec7d87a087dff7853fa75c8c3aaad6f8d21","reviewed":true},
       "pt": {"text":"Ler seu e-mail e o status de verificação","sourceRevision":"a3c5793a601405e2dcf5098702fc7ec7d87a087dff7853fa75c8c3aaad6f8d21","reviewed":true}
     }
@@ -163,6 +174,7 @@
       "ko": {"text":"포럼 콘텐츠를 읽을 수 있습니다","sourceRevision":"70dc7885d779ad078528873d3b7778273b2ef0d7ef08cfee93531f656cc2790f","reviewed":true},
       "fr": {"text":"Lire le contenu du forum auquel vous pouvez accéder","sourceRevision":"70dc7885d779ad078528873d3b7778273b2ef0d7ef08cfee93531f656cc2790f","reviewed":true},
       "tr": {"text":"Erişim yetkiniz olan forum içeriklerini okuma","sourceRevision":"70dc7885d779ad078528873d3b7778273b2ef0d7ef08cfee93531f656cc2790f","reviewed":true},
+      "de": {"text":"Für dich zugängliche Forum-Inhalte lesen","sourceRevision":"70dc7885d779ad078528873d3b7778273b2ef0d7ef08cfee93531f656cc2790f","reviewed":true},
       "es": {"text":"Leer el contenido del foro al que tienes acceso","sourceRevision":"70dc7885d779ad078528873d3b7778273b2ef0d7ef08cfee93531f656cc2790f","reviewed":true},
       "pt": {"text":"Ler o conteúdo do fórum que você pode acessar","sourceRevision":"70dc7885d779ad078528873d3b7778273b2ef0d7ef08cfee93531f656cc2790f","reviewed":true}
     }
@@ -177,6 +189,7 @@
       "ko": {"text":"사용자를 대신하여 이미지를 업로드","sourceRevision":"6084eac863055c35d1549477b989c12404c3af626744f4f2194ef108c6779f59","reviewed":true},
       "fr": {"text":"Télécharger des images en votre nom","sourceRevision":"6084eac863055c35d1549477b989c12404c3af626744f4f2194ef108c6779f59","reviewed":true},
       "tr": {"text":"Sizin adınıza görsel yükleme","sourceRevision":"6084eac863055c35d1549477b989c12404c3af626744f4f2194ef108c6779f59","reviewed":true},
+      "de": {"text":"In deinem Namen Bilder hochladen","sourceRevision":"6084eac863055c35d1549477b989c12404c3af626744f4f2194ef108c6779f59","reviewed":true},
       "es": {"text":"Subir imágenes en tu nombre","sourceRevision":"6084eac863055c35d1549477b989c12404c3af626744f4f2194ef108c6779f59","reviewed":true},
       "pt": {"text":"Enviar imagens em seu nome","sourceRevision":"6084eac863055c35d1549477b989c12404c3af626744f4f2194ef108c6779f59","reviewed":true}
     }
@@ -191,6 +204,7 @@
       "ko": {"text":"당신이 멀리있는 동안 로그인 유지","sourceRevision":"97204af50757853679e6f09f71a9c46f08c75b56e97cc71bd41fe61584b55232","reviewed":true},
       "fr": {"text":"Gardez votre signature pendant que vous êtes loin","sourceRevision":"97204af50757853679e6f09f71a9c46f08c75b56e97cc71bd41fe61584b55232","reviewed":true},
       "tr": {"text":"Siz uzaktayken oturumunuzu açık tutma","sourceRevision":"97204af50757853679e6f09f71a9c46f08c75b56e97cc71bd41fe61584b55232","reviewed":true},
+      "de": {"text":"Dich angemeldet halten, während du abwesend bist","sourceRevision":"97204af50757853679e6f09f71a9c46f08c75b56e97cc71bd41fe61584b55232","reviewed":true},
       "es": {"text":"Mantener tu sesión iniciada mientras no estás","sourceRevision":"97204af50757853679e6f09f71a9c46f08c75b56e97cc71bd41fe61584b55232","reviewed":true},
       "pt": {"text":"Manter você conectado enquanto estiver ausente","sourceRevision":"97204af50757853679e6f09f71a9c46f08c75b56e97cc71bd41fe61584b55232","reviewed":true}
     }
@@ -205,6 +219,7 @@
       "ko": {"text":"당신의 정체성 확인","sourceRevision":"cd4a2531e8dfd35aaadb24e6d2233eb71d633b3811d9cea8df8cd58ee62a9c3a","reviewed":true},
       "fr": {"text":"Confirmez votre identité","sourceRevision":"cd4a2531e8dfd35aaadb24e6d2233eb71d633b3811d9cea8df8cd58ee62a9c3a","reviewed":true},
       "tr": {"text":"Kimliğinizi doğrulama","sourceRevision":"cd4a2531e8dfd35aaadb24e6d2233eb71d633b3811d9cea8df8cd58ee62a9c3a","reviewed":true},
+      "de": {"text":"Deine Identität bestätigen","sourceRevision":"cd4a2531e8dfd35aaadb24e6d2233eb71d633b3811d9cea8df8cd58ee62a9c3a","reviewed":true},
       "es": {"text":"Confirmar tu identidad","sourceRevision":"cd4a2531e8dfd35aaadb24e6d2233eb71d633b3811d9cea8df8cd58ee62a9c3a","reviewed":true},
       "pt": {"text":"Confirmar sua identidade","sourceRevision":"cd4a2531e8dfd35aaadb24e6d2233eb71d633b3811d9cea8df8cd58ee62a9c3a","reviewed":true}
     }
@@ -219,6 +234,7 @@
       "ko": {"text":"내 계정으로 게시글에 답글 달기","sourceRevision":"9f11d2fd542af12b72125e90c3caf3d6cc7f0b31e0a146f67596b5177c3858ef","reviewed":true},
       "fr": {"text":"Répondre à des sujets en votre nom","sourceRevision":"9f11d2fd542af12b72125e90c3caf3d6cc7f0b31e0a146f67596b5177c3858ef","reviewed":true},
       "tr": {"text":"Sizin adınıza konulara yanıt verme","sourceRevision":"9f11d2fd542af12b72125e90c3caf3d6cc7f0b31e0a146f67596b5177c3858ef","reviewed":true},
+      "de": {"text":"In deinem Namen auf Themen antworten","sourceRevision":"9f11d2fd542af12b72125e90c3caf3d6cc7f0b31e0a146f67596b5177c3858ef","reviewed":true},
       "es": {"text":"Responder temas en tu nombre","sourceRevision":"9f11d2fd542af12b72125e90c3caf3d6cc7f0b31e0a146f67596b5177c3858ef","reviewed":true},
       "pt": {"text":"Responder a tópicos em seu nome","sourceRevision":"9f11d2fd542af12b72125e90c3caf3d6cc7f0b31e0a146f67596b5177c3858ef","reviewed":true}
     }
@@ -233,6 +249,7 @@
       "ko": {"text":"당신의 답글을 편집","sourceRevision":"0ab9d4775bf841dbfcea0ae283c95315375e4710c93444c3946090b6399e7110","reviewed":true},
       "fr": {"text":"Modifier vos réponses","sourceRevision":"0ab9d4775bf841dbfcea0ae283c95315375e4710c93444c3946090b6399e7110","reviewed":true},
       "tr": {"text":"Kendi yanıtlarınızı düzenleme","sourceRevision":"0ab9d4775bf841dbfcea0ae283c95315375e4710c93444c3946090b6399e7110","reviewed":true},
+      "de": {"text":"Deine Antworten bearbeiten","sourceRevision":"0ab9d4775bf841dbfcea0ae283c95315375e4710c93444c3946090b6399e7110","reviewed":true},
       "es": {"text":"Editar tus respuestas","sourceRevision":"0ab9d4775bf841dbfcea0ae283c95315375e4710c93444c3946090b6399e7110","reviewed":true},
       "pt": {"text":"Editar suas respostas","sourceRevision":"0ab9d4775bf841dbfcea0ae283c95315375e4710c93444c3946090b6399e7110","reviewed":true}
     }
@@ -247,6 +264,7 @@
       "ko": {"text":"이름, 사용자 이름 및 프로필 사진를 읽으십시오","sourceRevision":"d18d5d3d379172114662124c8e3a5f2fbfe4d8bc887e91241da9bc6da2b2da80","reviewed":true},
       "fr": {"text":"Lisez votre nom, nom d’utilisateur et avatar","sourceRevision":"d18d5d3d379172114662124c8e3a5f2fbfe4d8bc887e91241da9bc6da2b2da80","reviewed":true},
       "tr": {"text":"Adınızı, kullanıcı adınızı ve avatarınızı okuma","sourceRevision":"d18d5d3d379172114662124c8e3a5f2fbfe4d8bc887e91241da9bc6da2b2da80","reviewed":true},
+      "de": {"text":"Deinen Namen, Benutzernamen und Avatar lesen","sourceRevision":"d18d5d3d379172114662124c8e3a5f2fbfe4d8bc887e91241da9bc6da2b2da80","reviewed":true},
       "es": {"text":"Leer tu nombre, nombre de usuario y avatar","sourceRevision":"d18d5d3d379172114662124c8e3a5f2fbfe4d8bc887e91241da9bc6da2b2da80","reviewed":true},
       "pt": {"text":"Ler seu nome, nome de usuário e avatar","sourceRevision":"d18d5d3d379172114662124c8e3a5f2fbfe4d8bc887e91241da9bc6da2b2da80","reviewed":true}
     }
@@ -261,6 +279,7 @@
       "ko": {"text":"당신의 대신에 게시글를 게시","sourceRevision":"3429f0c3542a2a4cd007bdc5fa4840cc55a69a6d4207988342217f53a716c633","reviewed":true},
       "fr": {"text":"Publiez des sujets en votre nom","sourceRevision":"3429f0c3542a2a4cd007bdc5fa4840cc55a69a6d4207988342217f53a716c633","reviewed":true},
       "tr": {"text":"Sizin adınıza konu yayımlama","sourceRevision":"3429f0c3542a2a4cd007bdc5fa4840cc55a69a6d4207988342217f53a716c633","reviewed":true},
+      "de": {"text":"In deinem Namen Themen veröffentlichen","sourceRevision":"3429f0c3542a2a4cd007bdc5fa4840cc55a69a6d4207988342217f53a716c633","reviewed":true},
       "es": {"text":"Publicar temas en tu nombre","sourceRevision":"3429f0c3542a2a4cd007bdc5fa4840cc55a69a6d4207988342217f53a716c633","reviewed":true},
       "pt": {"text":"Publicar tópicos em seu nome","sourceRevision":"3429f0c3542a2a4cd007bdc5fa4840cc55a69a6d4207988342217f53a716c633","reviewed":true}
     }
@@ -275,6 +294,7 @@
       "ko": {"text":"당신의 게시글를 편집","sourceRevision":"01d7ac77aded30d13c6fe62c4e5d6d8ff2e668ac1c14cf6c61be3217a4d16ed3","reviewed":true},
       "fr": {"text":"Modifier vos sujets","sourceRevision":"01d7ac77aded30d13c6fe62c4e5d6d8ff2e668ac1c14cf6c61be3217a4d16ed3","reviewed":true},
       "tr": {"text":"Kendi konularınızı düzenleme","sourceRevision":"01d7ac77aded30d13c6fe62c4e5d6d8ff2e668ac1c14cf6c61be3217a4d16ed3","reviewed":true},
+      "de": {"text":"Deine Themen bearbeiten","sourceRevision":"01d7ac77aded30d13c6fe62c4e5d6d8ff2e668ac1c14cf6c61be3217a4d16ed3","reviewed":true},
       "es": {"text":"Editar tus temas","sourceRevision":"01d7ac77aded30d13c6fe62c4e5d6d8ff2e668ac1c14cf6c61be3217a4d16ed3","reviewed":true},
       "pt": {"text":"Editar seus tópicos","sourceRevision":"01d7ac77aded30d13c6fe62c4e5d6d8ff2e668ac1c14cf6c61be3217a4d16ed3","reviewed":true}
     }
@@ -289,6 +309,7 @@
       "ko": {"text":"Authorization 요청","sourceRevision":"0d5302e7da59162048525e712034e0e4bba9831e1b15d6d61ee8e60e08508b1d","reviewed":true},
       "fr": {"text":"Demande d’autorisation","sourceRevision":"0d5302e7da59162048525e712034e0e4bba9831e1b15d6d61ee8e60e08508b1d","reviewed":true},
       "tr": {"text":"Yetkilendirme isteği","sourceRevision":"0d5302e7da59162048525e712034e0e4bba9831e1b15d6d61ee8e60e08508b1d","reviewed":true},
+      "de": {"text":"Autorisierungsanfrage","sourceRevision":"0d5302e7da59162048525e712034e0e4bba9831e1b15d6d61ee8e60e08508b1d","reviewed":true},
       "es": {"text":"Solicitud de autorización","sourceRevision":"0d5302e7da59162048525e712034e0e4bba9831e1b15d6d61ee8e60e08508b1d","reviewed":true},
       "pt": {"text":"Solicitação de autorização","sourceRevision":"0d5302e7da59162048525e712034e0e4bba9831e1b15d6d61ee8e60e08508b1d","reviewed":true}
     }
@@ -303,6 +324,7 @@
       "ko": {"text":"로그인 {site}","sourceRevision":"3703d0817d271d5dc6de60d7b97af0d5c0029e8b54f33720ee4bcd1dfd497689","reviewed":true},
       "fr": {"text":"Connectez-vous avec {site}","sourceRevision":"3703d0817d271d5dc6de60d7b97af0d5c0029e8b54f33720ee4bcd1dfd497689","reviewed":true},
       "tr": {"text":"{site} ile giriş yapın","sourceRevision":"3703d0817d271d5dc6de60d7b97af0d5c0029e8b54f33720ee4bcd1dfd497689","reviewed":true},
+      "de": {"text":"Mit {site} anmelden","sourceRevision":"3703d0817d271d5dc6de60d7b97af0d5c0029e8b54f33720ee4bcd1dfd497689","reviewed":true},
       "es": {"text":"Iniciar sesión con {site}","sourceRevision":"3703d0817d271d5dc6de60d7b97af0d5c0029e8b54f33720ee4bcd1dfd497689","reviewed":true},
       "pt": {"text":"Entrar com {site}","sourceRevision":"3703d0817d271d5dc6de60d7b97af0d5c0029e8b54f33720ee4bcd1dfd497689","reviewed":true}
     }
@@ -317,6 +339,7 @@
       "ko": {"text":"이 앱을 신뢰하십시오. 계정 설정에서 액세스 할 수 있습니다.","sourceRevision":"e55d3feff75ed5461d20e6d3cbc2363206cee17a2ecc3d83fdef7e848b904a33","reviewed":true},
       "fr": {"text":"Assurez-vous de faire confiance à cette application. Vous pouvez révoquer l’accès dans les paramètres de votre compte à tout moment.","sourceRevision":"e55d3feff75ed5461d20e6d3cbc2363206cee17a2ecc3d83fdef7e848b904a33","reviewed":true},
       "tr": {"text":"Bu uygulamaya güvendiğinizden emin olun. Erişimi istediğiniz zaman hesap ayarlarınızdan iptal edebilirsiniz.","sourceRevision":"e55d3feff75ed5461d20e6d3cbc2363206cee17a2ecc3d83fdef7e848b904a33","reviewed":true},
+      "de": {"text":"Vergewissere dich, dass du dieser App vertraust. Du kannst den Zugriff jederzeit in deinen Kontoeinstellungen widerrufen.","sourceRevision":"e55d3feff75ed5461d20e6d3cbc2363206cee17a2ecc3d83fdef7e848b904a33","reviewed":true},
       "es": {"text":"Asegúrate de confiar en esta aplicación. Puedes revocar el acceso en la configuración de tu cuenta en cualquier momento.","sourceRevision":"e55d3feff75ed5461d20e6d3cbc2363206cee17a2ecc3d83fdef7e848b904a33","reviewed":true},
       "pt": {"text":"Confirme que você confia neste aplicativo. Você pode revogar o acesso nas configurações da conta a qualquer momento.","sourceRevision":"e55d3feff75ed5461d20e6d3cbc2363206cee17a2ecc3d83fdef7e848b904a33","reviewed":true}
     }
@@ -331,6 +354,7 @@
       "ko": {"text":"인증 요청을 검증 ...","sourceRevision":"2470a341bd8eaddc13fada84cd5ca3a98b54f38de7b2aa124e7b62805af7d0ba","reviewed":true},
       "fr": {"text":"Vérification de la demande d’autorisation...","sourceRevision":"2470a341bd8eaddc13fada84cd5ca3a98b54f38de7b2aa124e7b62805af7d0ba","reviewed":true},
       "tr": {"text":"Yetkilendirme isteği doğrulanıyor…","sourceRevision":"2470a341bd8eaddc13fada84cd5ca3a98b54f38de7b2aa124e7b62805af7d0ba","reviewed":true},
+      "de": {"text":"Autorisierungsanfrage wird überprüft…","sourceRevision":"2470a341bd8eaddc13fada84cd5ca3a98b54f38de7b2aa124e7b62805af7d0ba","reviewed":true},
       "es": {"text":"Verificando la solicitud de autorización…","sourceRevision":"2470a341bd8eaddc13fada84cd5ca3a98b54f38de7b2aa124e7b62805af7d0ba","reviewed":true},
       "pt": {"text":"Verificando a solicitação de autorização…","sourceRevision":"2470a341bd8eaddc13fada84cd5ca3a98b54f38de7b2aa124e7b62805af7d0ba","reviewed":true}
     }

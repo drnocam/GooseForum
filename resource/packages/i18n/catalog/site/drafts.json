@@ -9,6 +9,7 @@
       "ko": {"text":"차단됨","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
       "fr": {"text":"Bloqué","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
       "tr": {"text":"Engellendi","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
+      "de": {"text":"Gesperrt","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
       "es": {"text":"Bloqueado","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
       "pt": {"text":"Bloqueado","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true}
     }
@@ -23,6 +24,7 @@
       "ko": {"text":"계속 편집","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true},
       "fr": {"text":"Continuer la modification","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true},
       "tr": {"text":"Düzenlemeye devam et","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true},
+      "de": {"text":"Weiter bearbeiten","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true},
       "es": {"text":"Seguir editando","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true},
       "pt": {"text":"Continuar editando","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true}
     }
@@ -37,6 +39,7 @@
       "ko": {"text":"아직 요약이 없습니다. 계속 편집하면 요약이 자동으로 만들어집니다.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true},
       "fr": {"text":"Ce brouillon n’a pas encore de résumé. Reprenez la rédaction pour en générer un.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true},
       "tr": {"text":"Bu taslağın henüz özeti yok. Düzenlemeye devam ettiğinizde otomatik oluşturulur.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true},
+      "de": {"text":"Dieser Entwurf hat noch keine Zusammenfassung. Bearbeite ihn weiter, um eine zu erzeugen.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true},
       "es": {"text":"Este borrador aún no tiene resumen. Sigue editándolo para generar uno.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true},
       "pt": {"text":"Este rascunho ainda não tem resumo. Ele será gerado automaticamente ao continuar editando.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true}
     }
@@ -51,6 +54,7 @@
       "ko": {"text":"고급스럽고 고급스러운 게시글를 저장하십시오.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true},
       "fr": {"text":"Enregistrer les sujets inachevés comme brouillons et revenir plus tard.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true},
       "tr": {"text":"Yarım kalan konuları taslak olarak kaydedip daha sonra geri dönebilirsiniz.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true},
+      "de": {"text":"Speichere unfertige Themen als Entwurf und komm später zurück.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true},
       "es": {"text":"Guarda los temas sin terminar como borradores y vuelve más tarde.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true},
       "pt": {"text":"Salve como rascunho os tópicos inacabados e volte a eles depois.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true}
     }
@@ -65,6 +69,7 @@
       "ko": {"text":"임시저장 글이 없습니다","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true},
       "fr": {"text":"Aucun brouillon pour le moment","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true},
       "tr": {"text":"Henüz taslak yok","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true},
+      "de": {"text":"Noch keine Entwürfe","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true},
       "es": {"text":"Aún no hay borradores","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true},
       "pt": {"text":"Nenhum rascunho ainda","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true}
     }
@@ -79,6 +84,7 @@
       "ko": {"text":"생성일","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true},
       "fr": {"text":"Création","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true},
       "tr": {"text":"Oluşturulma","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true},
+      "de": {"text":"Erstellt","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true},
       "es": {"text":"Creado","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true},
       "pt": {"text":"Criado em","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true}
     }
@@ -93,6 +99,7 @@
       "ko": {"text":"답글","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "fr": {"text":"Réponses","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "tr": {"text":"Yanıt","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
+      "de": {"text":"Antworten","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "es": {"text":"Respuestas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "pt": {"text":"Respostas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
     }
@@ -107,6 +114,7 @@
       "ko": {"text":"조회 수","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
       "fr": {"text":"Vues","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
       "tr": {"text":"Görüntülenme","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
+      "de": {"text":"Aufrufe","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
       "es": {"text":"Visualizaciones","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
       "pt": {"text":"Visualizações","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true}
     }
@@ -121,6 +129,7 @@
       "ko": {"text":"새로운 초안","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true},
       "fr": {"text":"Nouveau projet","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true},
       "tr": {"text":"Yeni taslak","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true},
+      "de": {"text":"Neuer Entwurf","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true},
       "es": {"text":"Nuevo borrador","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true},
       "pt": {"text":"Novo rascunho","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true}
     }
@@ -135,6 +144,7 @@
       "ko": {"text":"이 문서는 아직 번역되지 않았습니다. 아래 원문을 제공합니다.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true},
       "fr": {"text":"Les sujets non publiés restent ici pour que vous puissiez continuer à éditer à tout moment.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true},
       "tr": {"text":"Yayımlanmamış konularınız burada kalır; istediğiniz zaman düzenlemeye devam edebilirsiniz.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true},
+      "de": {"text":"Unveröffentlichte Themen bleiben hier, damit du sie jederzeit weiter bearbeiten kannst.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true},
       "es": {"text":"Los temas sin publicar se quedan aquí para que puedas seguir editándolos cuando quieras.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true},
       "pt": {"text":"Aqui ficam os tópicos ainda não publicados. Você pode continuar editando-os a qualquer momento.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true}
     }
@@ -149,6 +159,7 @@
       "ko": {"text":"작업","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "fr": {"text":"Action","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "tr": {"text":"İşlem","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "de": {"text":"Aktion","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "es": {"text":"Acción","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
@@ -163,6 +174,7 @@
       "ko": {"text":"임시 저장","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
       "fr": {"text":"Brouillon","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
       "tr": {"text":"Taslak","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
+      "de": {"text":"Entwurf","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
       "es": {"text":"Borrador","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
       "pt": {"text":"Rascunho","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true}
     }
@@ -177,6 +189,7 @@
       "ko": {"text":"의 모든 것","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true},
       "fr": {"text":"Mise à jour","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true},
       "tr": {"text":"Son güncelleme","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true},
+      "de": {"text":"Aktualisiert","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true},
       "es": {"text":"Actualizado","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true},
       "pt": {"text":"Atualizado em","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true}
     }
@@ -191,6 +204,7 @@
       "ko": {"text":"임시저장 글","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true},
       "fr": {"text":"Brouillons","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true},
       "tr": {"text":"Taslaklar","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true},
+      "de": {"text":"Entwürfe","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true},
       "es": {"text":"Borradores","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true},
       "pt": {"text":"Rascunhos","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true}
     }
@@ -205,6 +219,7 @@
       "ko": {"text":"임시저장 글 {count}개","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true},
       "fr": {"text":"Nombre de brouillons : {count}","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true},
       "tr": {"text":"{count} taslak","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true},
+      "de": {"text":"{count} Entwürfe","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true},
       "es": {"text":"{count} borradores","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true},
       "pt": {"text":"{count} rascunhos","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true}
     }
@@ -219,6 +234,7 @@
       "ko": {"text":"관련 글","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true},
       "fr": {"text":"Projet sans titre","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true},
       "tr": {"text":"Adsız taslak","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true},
+      "de": {"text":"Entwurf ohne Titel","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true},
       "es": {"text":"Borrador sin título","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true},
       "pt": {"text":"Rascunho sem título","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true}
     }

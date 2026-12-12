@@ -9,6 +9,7 @@
       "ko": {"text":"뒤로","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
       "fr": {"text":"Retour","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
       "tr": {"text":"Geri","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
+      "de": {"text":"Zurück","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
       "es": {"text":"Volver","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
       "pt": {"text":"Voltar","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true}
     }
@@ -23,6 +24,7 @@
       "ko": {"text":"페이지는로드 할 수 없습니다.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true},
       "fr": {"text":"La page n’a pas pu être chargée.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true},
       "tr": {"text":"Sayfa yüklenemedi.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true},
+      "de": {"text":"Die Seite konnte nicht geladen werden.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true},
       "es": {"text":"No se pudo cargar la página.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true},
       "pt": {"text":"Não foi possível carregar a página.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true}
     }
@@ -37,6 +39,7 @@
       "ko": {"text":"홈","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true},
       "fr": {"text":"Accueil","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true},
       "tr": {"text":"Ana sayfa","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true},
+      "de": {"text":"Startseite","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true},
       "es": {"text":"Inicio","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true},
       "pt": {"text":"Página inicial","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true}
     }
@@ -51,6 +54,7 @@
       "ko": {"text":"이 페이지는 존재하지 않거나 제거되었습니다.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
       "fr": {"text":"Cette page n’existe pas ou a été supprimée.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
       "tr": {"text":"Sayfa mevcut değil veya silinmiş.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
+      "de": {"text":"Diese Seite existiert nicht oder wurde entfernt.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
       "es": {"text":"Esta página no existe o se ha eliminado.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
       "pt": {"text":"A página não existe ou foi removida.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true}
     }
@@ -65,6 +69,7 @@
       "ko": {"text":"경로는 정의되지 않습니다. URL 및 요청 방법을 확인하십시오.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
       "fr": {"text":"La route n’est pas définie. Vérifiez l’URL et la méthode de requête.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
       "tr": {"text":"Rota tanımlı değil. Lütfen URL'yi ve istek yöntemini kontrol edin.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
+      "de": {"text":"Die Route ist nicht definiert. Prüfe die URL und die Anfragemethode.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
       "es": {"text":"La ruta no está definida. Revisa la URL y el método de la solicitud.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
       "pt": {"text":"A rota não está definida. Verifique se a URL e o método da requisição estão corretos.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true}
     }
@@ -79,6 +84,7 @@
       "ko": {"text":"페이지 찾을 수 없습니다","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true},
       "fr": {"text":"Page introuvable","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true},
       "tr": {"text":"Sayfa bulunamadı","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true},
+      "de": {"text":"Seite nicht gefunden","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true},
       "es": {"text":"Página no encontrada","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true},
       "pt": {"text":"Página não encontrada","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true}
     }

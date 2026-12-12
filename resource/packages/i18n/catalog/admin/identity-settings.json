@@ -9,6 +9,7 @@
       "ko": {"text":"추가","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
       "fr": {"text":"Ajouter","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
       "tr": {"text":"Ekle","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
+      "de": {"text":"Hinzufügen","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
       "es": {"text":"Añadir","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
       "pt": {"text":"Adicionar","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true}
     }
@@ -23,6 +24,7 @@
       "ko": {"text":"제공자 추가","sourceRevision":"9e129fdffa85ba4e55638120ed9aa90e400e19e9956522ce2800ab48d77f5f6e","reviewed":true},
       "fr": {"text":"Ajouter un fournisseur","sourceRevision":"9e129fdffa85ba4e55638120ed9aa90e400e19e9956522ce2800ab48d77f5f6e","reviewed":true},
       "tr": {"text":"Sağlayıcı ekle","sourceRevision":"9e129fdffa85ba4e55638120ed9aa90e400e19e9956522ce2800ab48d77f5f6e","reviewed":true},
+      "de": {"text":"Anbieter hinzufügen","sourceRevision":"9e129fdffa85ba4e55638120ed9aa90e400e19e9956522ce2800ab48d77f5f6e","reviewed":true},
       "es": {"text":"Añadir proveedor","sourceRevision":"9e129fdffa85ba4e55638120ed9aa90e400e19e9956522ce2800ab48d77f5f6e","reviewed":true},
       "pt": {"text":"Adicionar provedor","sourceRevision":"9e129fdffa85ba4e55638120ed9aa90e400e19e9956522ce2800ab48d77f5f6e","reviewed":true}
     }
@@ -37,6 +39,7 @@
       "ko": {"text":"추가 범위","sourceRevision":"86b8dfbeb3daa0244e76e2c631949ccf8d6561f43fa2d6d5a9b5b76866d501f5","reviewed":true},
       "fr": {"text":"Ajouter un champ d’application","sourceRevision":"86b8dfbeb3daa0244e76e2c631949ccf8d6561f43fa2d6d5a9b5b76866d501f5","reviewed":true},
       "tr": {"text":"Kapsam ekle","sourceRevision":"86b8dfbeb3daa0244e76e2c631949ccf8d6561f43fa2d6d5a9b5b76866d501f5","reviewed":true},
+      "de": {"text":"Scope hinzufügen","sourceRevision":"86b8dfbeb3daa0244e76e2c631949ccf8d6561f43fa2d6d5a9b5b76866d501f5","reviewed":true},
       "es": {"text":"Añadir ámbito","sourceRevision":"86b8dfbeb3daa0244e76e2c631949ccf8d6561f43fa2d6d5a9b5b76866d501f5","reviewed":true},
       "pt": {"text":"Adicionar escopo","sourceRevision":"86b8dfbeb3daa0244e76e2c631949ccf8d6561f43fa2d6d5a9b5b76866d501f5","reviewed":true}
     }
@@ -51,6 +54,7 @@
       "ko": {"text":"신청 이름","sourceRevision":"975a54f62a7f97090e29ace0f067b5c36b3bfb8d1c365f035eb64a8749f0f817","reviewed":true},
       "fr": {"text":"Nom de la demande","sourceRevision":"975a54f62a7f97090e29ace0f067b5c36b3bfb8d1c365f035eb64a8749f0f817","reviewed":true},
       "tr": {"text":"Uygulama adı","sourceRevision":"975a54f62a7f97090e29ace0f067b5c36b3bfb8d1c365f035eb64a8749f0f817","reviewed":true},
+      "de": {"text":"Anwendungsname","sourceRevision":"975a54f62a7f97090e29ace0f067b5c36b3bfb8d1c365f035eb64a8749f0f817","reviewed":true},
       "es": {"text":"Nombre de la aplicación","sourceRevision":"975a54f62a7f97090e29ace0f067b5c36b3bfb8d1c365f035eb64a8749f0f817","reviewed":true},
       "pt": {"text":"Nome do aplicativo","sourceRevision":"975a54f62a7f97090e29ace0f067b5c36b3bfb8d1c365f035eb64a8749f0f817","reviewed":true}
     }
@@ -65,6 +69,7 @@
       "ko": {"text":"OIDC 신청","sourceRevision":"e1c75f8321d1f973224e933c9cebf00980e0a98d81194e9f0f453f0e0805d137","reviewed":true},
       "fr": {"text":"Demandes de l ’ OIDC","sourceRevision":"e1c75f8321d1f973224e933c9cebf00980e0a98d81194e9f0f453f0e0805d137","reviewed":true},
       "tr": {"text":"OIDC uygulamaları","sourceRevision":"e1c75f8321d1f973224e933c9cebf00980e0a98d81194e9f0f453f0e0805d137","reviewed":true},
+      "de": {"text":"OIDC-Anwendungen","sourceRevision":"e1c75f8321d1f973224e933c9cebf00980e0a98d81194e9f0f453f0e0805d137","reviewed":true},
       "es": {"text":"Aplicaciones OIDC","sourceRevision":"e1c75f8321d1f973224e933c9cebf00980e0a98d81194e9f0f453f0e0805d137","reviewed":true},
       "pt": {"text":"Aplicativos OIDC","sourceRevision":"e1c75f8321d1f973224e933c9cebf00980e0a98d81194e9f0f453f0e0805d137","reviewed":true}
     }
@@ -79,6 +84,7 @@
       "ko": {"text":"에 내장","sourceRevision":"c94662e1149690e0d50335ae27654824cc240ac189da1de8fd526bed5556a2c0","reviewed":true},
       "fr": {"text":"Construit en","sourceRevision":"c94662e1149690e0d50335ae27654824cc240ac189da1de8fd526bed5556a2c0","reviewed":true},
       "tr": {"text":"Yerleşik","sourceRevision":"c94662e1149690e0d50335ae27654824cc240ac189da1de8fd526bed5556a2c0","reviewed":true},
+      "de": {"text":"Integriert","sourceRevision":"c94662e1149690e0d50335ae27654824cc240ac189da1de8fd526bed5556a2c0","reviewed":true},
       "es": {"text":"Integrado","sourceRevision":"c94662e1149690e0d50335ae27654824cc240ac189da1de8fd526bed5556a2c0","reviewed":true},
       "pt": {"text":"Integrado","sourceRevision":"c94662e1149690e0d50335ae27654824cc240ac189da1de8fd526bed5556a2c0","reviewed":true}
     }
@@ -93,6 +99,7 @@
       "ko": {"text":"콜백 URL","sourceRevision":"95a543f488c038d1a3c2cd09fb5b3dc2cb6d225a94346e7238c988850da48670","reviewed":true},
       "fr": {"text":"URL de rappel","sourceRevision":"95a543f488c038d1a3c2cd09fb5b3dc2cb6d225a94346e7238c988850da48670","reviewed":true},
       "tr": {"text":"Geri çağırma URL'si","sourceRevision":"95a543f488c038d1a3c2cd09fb5b3dc2cb6d225a94346e7238c988850da48670","reviewed":true},
+      "de": {"text":"Callback-URL","sourceRevision":"95a543f488c038d1a3c2cd09fb5b3dc2cb6d225a94346e7238c988850da48670","reviewed":true},
       "es": {"text":"URL de devolución de llamada","sourceRevision":"95a543f488c038d1a3c2cd09fb5b3dc2cb6d225a94346e7238c988850da48670","reviewed":true},
       "pt": {"text":"URL de callback","sourceRevision":"95a543f488c038d1a3c2cd09fb5b3dc2cb6d225a94346e7238c988850da48670","reviewed":true}
     }
@@ -107,6 +114,7 @@
       "ko": {"text":"Callback URL 복사","sourceRevision":"4d3c21cc0a8904be8fcfadc2b092c7b794422f9b8a23ee7d79137a2334227940","reviewed":true},
       "fr": {"text":"URL de rappel copiée","sourceRevision":"4d3c21cc0a8904be8fcfadc2b092c7b794422f9b8a23ee7d79137a2334227940","reviewed":true},
       "tr": {"text":"Geri çağırma URL'si kopyalandı","sourceRevision":"4d3c21cc0a8904be8fcfadc2b092c7b794422f9b8a23ee7d79137a2334227940","reviewed":true},
+      "de": {"text":"Callback-URL kopiert","sourceRevision":"4d3c21cc0a8904be8fcfadc2b092c7b794422f9b8a23ee7d79137a2334227940","reviewed":true},
       "es": {"text":"URL de devolución de llamada copiada","sourceRevision":"4d3c21cc0a8904be8fcfadc2b092c7b794422f9b8a23ee7d79137a2334227940","reviewed":true},
       "pt": {"text":"URL de callback copiada","sourceRevision":"4d3c21cc0a8904be8fcfadc2b092c7b794422f9b8a23ee7d79137a2334227940","reviewed":true}
     }
@@ -121,6 +129,7 @@
       "ko": {"text":"OAuth 공급자와 완전한 콜백 URL을 등록하십시오. 각 세그먼트에 걸쳐 Hover는 소스를 볼 수 있습니다.","sourceRevision":"852436321264188131033a55e0560c4c5e3460245bb52d9e605cf1f27807342b","reviewed":true},
       "fr": {"text":"Enregistrez l’URL complète de callback avec le fournisseur OAuth. Passez sur chaque segment pour voir sa source.","sourceRevision":"852436321264188131033a55e0560c4c5e3460245bb52d9e605cf1f27807342b","reviewed":true},
       "tr": {"text":"Tam geri çağırma URL'sini OAuth sağlayıcısına kaydedin. Her bölümün kaynağını görmek için üzerine gelin.","sourceRevision":"852436321264188131033a55e0560c4c5e3460245bb52d9e605cf1f27807342b","reviewed":true},
+      "de": {"text":"Trage die vollständige Callback-URL beim OAuth-Anbieter ein. Fahre mit der Maus über die einzelnen Teile, um deren Herkunft zu sehen.","sourceRevision":"852436321264188131033a55e0560c4c5e3460245bb52d9e605cf1f27807342b","reviewed":true},
       "es": {"text":"Registra la URL de devolución de llamada completa en el proveedor OAuth. Pasa el cursor sobre cada segmento para ver su origen.","sourceRevision":"852436321264188131033a55e0560c4c5e3460245bb52d9e605cf1f27807342b","reviewed":true},
       "pt": {"text":"Registre a URL de callback completa no provedor OAuth. Passe o mouse sobre cada segmento para ver sua origem.","sourceRevision":"852436321264188131033a55e0560c4c5e3460245bb52d9e605cf1f27807342b","reviewed":true}
     }
@@ -135,6 +144,7 @@
       "ko": {"text":"현재 공급자 열쇠에서 생성됨.","sourceRevision":"a4559653517ff43e1ebc8b09397fb0d90bb2af1dcfd0bc69aef0ef79245f1cc5","reviewed":true},
       "fr": {"text":"Produit à partir de la clé du fournisseur actuel.","sourceRevision":"a4559653517ff43e1ebc8b09397fb0d90bb2af1dcfd0bc69aef0ef79245f1cc5","reviewed":true},
       "tr": {"text":"Mevcut sağlayıcı anahtarından üretilir.","sourceRevision":"a4559653517ff43e1ebc8b09397fb0d90bb2af1dcfd0bc69aef0ef79245f1cc5","reviewed":true},
+      "de": {"text":"Wird aus dem aktuellen Anbieterschlüssel erzeugt.","sourceRevision":"a4559653517ff43e1ebc8b09397fb0d90bb2af1dcfd0bc69aef0ef79245f1cc5","reviewed":true},
       "es": {"text":"Generado a partir de la clave del proveedor actual.","sourceRevision":"a4559653517ff43e1ebc8b09397fb0d90bb2af1dcfd0bc69aef0ef79245f1cc5","reviewed":true},
       "pt": {"text":"Gerado a partir da chave do provedor atual.","sourceRevision":"a4559653517ff43e1ebc8b09397fb0d90bb2af1dcfd0bc69aef0ef79245f1cc5","reviewed":true}
     }
@@ -149,6 +159,7 @@
       "ko": {"text":"공급자 키/callback","sourceRevision":"228853346f383cb725f7e4f05abd34b9630023e6a59aa580ee0b5162fc15a809","reviewed":true},
       "fr": {"text":"fournisseur-clé/callback","sourceRevision":"228853346f383cb725f7e4f05abd34b9630023e6a59aa580ee0b5162fc15a809","reviewed":true},
       "tr": {"text":"sağlayıcı-anahtarı/callback","sourceRevision":"228853346f383cb725f7e4f05abd34b9630023e6a59aa580ee0b5162fc15a809","reviewed":true},
+      "de": {"text":"anbieter-schluessel/callback","sourceRevision":"228853346f383cb725f7e4f05abd34b9630023e6a59aa580ee0b5162fc15a809","reviewed":true},
       "es": {"text":"provider-key/callback","sourceRevision":"228853346f383cb725f7e4f05abd34b9630023e6a59aa580ee0b5162fc15a809","reviewed":true},
       "pt": {"text":"chave-do-provedor/callback","sourceRevision":"228853346f383cb725f7e4f05abd34b9630023e6a59aa580ee0b5162fc15a809","reviewed":true}
     }
@@ -163,6 +174,7 @@
       "ko": {"text":"고정 GooseForum OAuth 콜백 경로.","sourceRevision":"030e811d8a54514d70273e0d273ab58442648446c495856b4eef7f8437f94f1a","reviewed":true},
       "fr": {"text":"Le chemin de rappel de GooseForum OAuth fixe.","sourceRevision":"030e811d8a54514d70273e0d273ab58442648446c495856b4eef7f8437f94f1a","reviewed":true},
       "tr": {"text":"Sabit GooseForum OAuth geri çağırma yolu.","sourceRevision":"030e811d8a54514d70273e0d273ab58442648446c495856b4eef7f8437f94f1a","reviewed":true},
+      "de": {"text":"Der feste OAuth-Callback-Pfad von GooseForum.","sourceRevision":"030e811d8a54514d70273e0d273ab58442648446c495856b4eef7f8437f94f1a","reviewed":true},
       "es": {"text":"La ruta fija de devolución de llamada OAuth de GooseForum.","sourceRevision":"030e811d8a54514d70273e0d273ab58442648446c495856b4eef7f8437f94f1a","reviewed":true},
       "pt": {"text":"O caminho de callback OAuth fixo do GooseForum.","sourceRevision":"030e811d8a54514d70273e0d273ab58442648446c495856b4eef7f8437f94f1a","reviewed":true}
     }
@@ -177,6 +189,7 @@
       "ko": {"text":"사이트 정보에서 구성 된 사이트 URL에서 온다.","sourceRevision":"49c3efe1d7afb5c3cb63db6d04b7e5aff7ee77816e2e3a9ed9100ed696425eab","reviewed":true},
       "fr": {"text":"Vient de l’URL du site configuré sous l’information du Site.","sourceRevision":"49c3efe1d7afb5c3cb63db6d04b7e5aff7ee77816e2e3a9ed9100ed696425eab","reviewed":true},
       "tr": {"text":"Site bilgileri altında yapılandırılan site URL'sinden gelir.","sourceRevision":"49c3efe1d7afb5c3cb63db6d04b7e5aff7ee77816e2e3a9ed9100ed696425eab","reviewed":true},
+      "de": {"text":"Stammt aus der Website-URL, die unter „Website-Informationen“ konfiguriert ist.","sourceRevision":"49c3efe1d7afb5c3cb63db6d04b7e5aff7ee77816e2e3a9ed9100ed696425eab","reviewed":true},
       "es": {"text":"Procede de la URL del sitio configurada en Información del sitio.","sourceRevision":"49c3efe1d7afb5c3cb63db6d04b7e5aff7ee77816e2e3a9ed9100ed696425eab","reviewed":true},
       "pt": {"text":"Vem da URL do site configurada em Informações do site.","sourceRevision":"49c3efe1d7afb5c3cb63db6d04b7e5aff7ee77816e2e3a9ed9100ed696425eab","reviewed":true}
     }
@@ -191,6 +204,7 @@
       "ko": {"text":"취소","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "fr": {"text":"Annuler","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "tr": {"text":"İptal","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
+      "de": {"text":"Abbrechen","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "es": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "pt": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true}
     }
@@ -205,6 +219,7 @@
       "ko": {"text":"구름 많음","sourceRevision":"bec975cb9b74bb0bef251302d54cf19360ffc824c08c460ca88bd907d9c9a1c8","reviewed":true},
       "fr": {"text":"Effacer le secret","sourceRevision":"bec975cb9b74bb0bef251302d54cf19360ffc824c08c460ca88bd907d9c9a1c8","reviewed":true},
       "tr": {"text":"Gizli anahtarı temizle","sourceRevision":"bec975cb9b74bb0bef251302d54cf19360ffc824c08c460ca88bd907d9c9a1c8","reviewed":true},
+      "de": {"text":"Secret löschen","sourceRevision":"bec975cb9b74bb0bef251302d54cf19360ffc824c08c460ca88bd907d9c9a1c8","reviewed":true},
       "es": {"text":"Borrar secreto","sourceRevision":"bec975cb9b74bb0bef251302d54cf19360ffc824c08c460ca88bd907d9c9a1c8","reviewed":true},
       "pt": {"text":"Limpar segredo","sourceRevision":"bec975cb9b74bb0bef251302d54cf19360ffc824c08c460ca88bd907d9c9a1c8","reviewed":true}
     }
@@ -219,6 +234,7 @@
       "ko": {"text":"저장된 비밀은 저장에 제거됩니다.","sourceRevision":"2c6f1ced554ee77b5f163bd21564c3bc87c96a62de61ea1d334535140c4efc8d","reviewed":true},
       "fr": {"text":"Le secret stocké sera supprimé lors de l’enregistrement.","sourceRevision":"2c6f1ced554ee77b5f163bd21564c3bc87c96a62de61ea1d334535140c4efc8d","reviewed":true},
       "tr": {"text":"Kaydedildiğinde kayıtlı gizli anahtar kaldırılır.","sourceRevision":"2c6f1ced554ee77b5f163bd21564c3bc87c96a62de61ea1d334535140c4efc8d","reviewed":true},
+      "de": {"text":"Das gespeicherte Secret wird beim Speichern entfernt.","sourceRevision":"2c6f1ced554ee77b5f163bd21564c3bc87c96a62de61ea1d334535140c4efc8d","reviewed":true},
       "es": {"text":"El secreto almacenado se eliminará al guardar.","sourceRevision":"2c6f1ced554ee77b5f163bd21564c3bc87c96a62de61ea1d334535140c4efc8d","reviewed":true},
       "pt": {"text":"O segredo armazenado será removido ao salvar.","sourceRevision":"2c6f1ced554ee77b5f163bd21564c3bc87c96a62de61ea1d334535140c4efc8d","reviewed":true}
     }
@@ -233,6 +249,7 @@
       "ko": {"text":"고객 지원","sourceRevision":"2035e25a7370ec39c64f5449e691288910cf20157d7a7d772d935f4fae2d93b7","reviewed":true},
       "fr": {"text":"Activer le client","sourceRevision":"2035e25a7370ec39c64f5449e691288910cf20157d7a7d772d935f4fae2d93b7","reviewed":true},
       "tr": {"text":"İstemciyi etkinleştir","sourceRevision":"2035e25a7370ec39c64f5449e691288910cf20157d7a7d772d935f4fae2d93b7","reviewed":true},
+      "de": {"text":"Client aktivieren","sourceRevision":"2035e25a7370ec39c64f5449e691288910cf20157d7a7d772d935f4fae2d93b7","reviewed":true},
       "es": {"text":"Activar cliente","sourceRevision":"2035e25a7370ec39c64f5449e691288910cf20157d7a7d772d935f4fae2d93b7","reviewed":true},
       "pt": {"text":"Ativar cliente","sourceRevision":"2035e25a7370ec39c64f5449e691288910cf20157d7a7d772d935f4fae2d93b7","reviewed":true}
     }
@@ -247,6 +264,7 @@
       "ko": {"text":"고객 ID","sourceRevision":"29b5943aff2b3fc0daaa245cdc9ef071e8d38d2bc9ed6183153c360093802327","reviewed":true},
       "fr": {"text":"Numéro de client","sourceRevision":"29b5943aff2b3fc0daaa245cdc9ef071e8d38d2bc9ed6183153c360093802327","reviewed":true},
       "tr": {"text":"İstemci kimliği","sourceRevision":"29b5943aff2b3fc0daaa245cdc9ef071e8d38d2bc9ed6183153c360093802327","reviewed":true},
+      "de": {"text":"Client-ID","sourceRevision":"29b5943aff2b3fc0daaa245cdc9ef071e8d38d2bc9ed6183153c360093802327","reviewed":true},
       "es": {"text":"ID de cliente","sourceRevision":"29b5943aff2b3fc0daaa245cdc9ef071e8d38d2bc9ed6183153c360093802327","reviewed":true},
       "pt": {"text":"ID do cliente","sourceRevision":"29b5943aff2b3fc0daaa245cdc9ef071e8d38d2bc9ed6183153c360093802327","reviewed":true}
     }
@@ -261,6 +279,7 @@
       "ko": {"text":"고객 비밀","sourceRevision":"e59bf0bcbc432369384657cc46e27c456ac39061df286e3d79c6cc05e56dc58e","reviewed":true},
       "fr": {"text":"Le secret du client","sourceRevision":"e59bf0bcbc432369384657cc46e27c456ac39061df286e3d79c6cc05e56dc58e","reviewed":true},
       "tr": {"text":"İstemci gizli anahtarı","sourceRevision":"e59bf0bcbc432369384657cc46e27c456ac39061df286e3d79c6cc05e56dc58e","reviewed":true},
+      "de": {"text":"Client-Secret","sourceRevision":"e59bf0bcbc432369384657cc46e27c456ac39061df286e3d79c6cc05e56dc58e","reviewed":true},
       "es": {"text":"Secreto de cliente","sourceRevision":"e59bf0bcbc432369384657cc46e27c456ac39061df286e3d79c6cc05e56dc58e","reviewed":true},
       "pt": {"text":"Segredo do cliente","sourceRevision":"e59bf0bcbc432369384657cc46e27c456ac39061df286e3d79c6cc05e56dc58e","reviewed":true}
     }
@@ -275,6 +294,7 @@
       "ko": {"text":"고객 유형","sourceRevision":"c4727ef2606e91b225bfb1039859322ac033d4411925b06a0be7da39bf536c9b","reviewed":true},
       "fr": {"text":"Type de client","sourceRevision":"c4727ef2606e91b225bfb1039859322ac033d4411925b06a0be7da39bf536c9b","reviewed":true},
       "tr": {"text":"İstemci türü","sourceRevision":"c4727ef2606e91b225bfb1039859322ac033d4411925b06a0be7da39bf536c9b","reviewed":true},
+      "de": {"text":"Client-Typ","sourceRevision":"c4727ef2606e91b225bfb1039859322ac033d4411925b06a0be7da39bf536c9b","reviewed":true},
       "es": {"text":"Tipo de cliente","sourceRevision":"c4727ef2606e91b225bfb1039859322ac033d4411925b06a0be7da39bf536c9b","reviewed":true},
       "pt": {"text":"Tipo de cliente","sourceRevision":"c4727ef2606e91b225bfb1039859322ac033d4411925b06a0be7da39bf536c9b","reviewed":true}
     }
@@ -289,6 +309,7 @@
       "ko": {"text":"닫기","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
       "fr": {"text":"Fermer","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
       "tr": {"text":"Kapat","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
+      "de": {"text":"Schließen","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
       "es": {"text":"Cerrar","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
       "pt": {"text":"Fechar","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true}
     }
@@ -303,6 +324,7 @@
       "ko": {"text":"비공개","sourceRevision":"3cb8f7ce2ad0d20be44a9028022289c331db086b68faba2a651eab6184ca1341","reviewed":true},
       "fr": {"text":"Confidentiel","sourceRevision":"3cb8f7ce2ad0d20be44a9028022289c331db086b68faba2a651eab6184ca1341","reviewed":true},
       "tr": {"text":"Gizli","sourceRevision":"3cb8f7ce2ad0d20be44a9028022289c331db086b68faba2a651eab6184ca1341","reviewed":true},
+      "de": {"text":"Vertraulich","sourceRevision":"3cb8f7ce2ad0d20be44a9028022289c331db086b68faba2a651eab6184ca1341","reviewed":true},
       "es": {"text":"Confidencial","sourceRevision":"3cb8f7ce2ad0d20be44a9028022289c331db086b68faba2a651eab6184ca1341","reviewed":true},
       "pt": {"text":"Confidencial","sourceRevision":"3cb8f7ce2ad0d20be44a9028022289c331db086b68faba2a651eab6184ca1341","reviewed":true}
     }
@@ -317,6 +339,7 @@
       "ko": {"text":"구성 오류","sourceRevision":"f9d1ecdddef38c0e054cdc5ba3068dec041685fe6ae5cebbf818ce5a8dd5a8f7","reviewed":true},
       "fr": {"text":"Erreur de configuration","sourceRevision":"f9d1ecdddef38c0e054cdc5ba3068dec041685fe6ae5cebbf818ce5a8dd5a8f7","reviewed":true},
       "tr": {"text":"Yapılandırma hatası","sourceRevision":"f9d1ecdddef38c0e054cdc5ba3068dec041685fe6ae5cebbf818ce5a8dd5a8f7","reviewed":true},
+      "de": {"text":"Konfigurationsfehler","sourceRevision":"f9d1ecdddef38c0e054cdc5ba3068dec041685fe6ae5cebbf818ce5a8dd5a8f7","reviewed":true},
       "es": {"text":"Error de configuración","sourceRevision":"f9d1ecdddef38c0e054cdc5ba3068dec041685fe6ae5cebbf818ce5a8dd5a8f7","reviewed":true},
       "pt": {"text":"Erro de configuração","sourceRevision":"f9d1ecdddef38c0e054cdc5ba3068dec041685fe6ae5cebbf818ce5a8dd5a8f7","reviewed":true}
     }
@@ -331,6 +354,7 @@
       "ko": {"text":"확인","sourceRevision":"1f6b65dcf4774b032610c6695095bf0640b8ef9927f9445316f0949a6487c1d8","reviewed":true},
       "fr": {"text":"Confirmer","sourceRevision":"1f6b65dcf4774b032610c6695095bf0640b8ef9927f9445316f0949a6487c1d8","reviewed":true},
       "tr": {"text":"Onayla","sourceRevision":"1f6b65dcf4774b032610c6695095bf0640b8ef9927f9445316f0949a6487c1d8","reviewed":true},
+      "de": {"text":"Bestätigen","sourceRevision":"1f6b65dcf4774b032610c6695095bf0640b8ef9927f9445316f0949a6487c1d8","reviewed":true},
       "es": {"text":"Confirmar","sourceRevision":"1f6b65dcf4774b032610c6695095bf0640b8ef9927f9445316f0949a6487c1d8","reviewed":true},
       "pt": {"text":"Confirmar","sourceRevision":"1f6b65dcf4774b032610c6695095bf0640b8ef9927f9445316f0949a6487c1d8","reviewed":true}
     }
@@ -345,6 +369,7 @@
       "ko": {"text":"복사했습니다","sourceRevision":"7ba67a9c90baf6e22a04c819f47e08114688d0e18241ee11268ccb0aee3bdd31","reviewed":true},
       "fr": {"text":"Copié","sourceRevision":"7ba67a9c90baf6e22a04c819f47e08114688d0e18241ee11268ccb0aee3bdd31","reviewed":true},
       "tr": {"text":"Kopyalandı","sourceRevision":"7ba67a9c90baf6e22a04c819f47e08114688d0e18241ee11268ccb0aee3bdd31","reviewed":true},
+      "de": {"text":"Kopiert","sourceRevision":"7ba67a9c90baf6e22a04c819f47e08114688d0e18241ee11268ccb0aee3bdd31","reviewed":true},
       "es": {"text":"Copiado","sourceRevision":"7ba67a9c90baf6e22a04c819f47e08114688d0e18241ee11268ccb0aee3bdd31","reviewed":true},
       "pt": {"text":"Copiado","sourceRevision":"7ba67a9c90baf6e22a04c819f47e08114688d0e18241ee11268ccb0aee3bdd31","reviewed":true}
     }
@@ -359,6 +384,7 @@
       "ko": {"text":"복사","sourceRevision":"74575c0614afa32ccbb9a7e329efc5fc49141f0094f5614bd789e383e6497d4e","reviewed":true},
       "fr": {"text":"Copier","sourceRevision":"74575c0614afa32ccbb9a7e329efc5fc49141f0094f5614bd789e383e6497d4e","reviewed":true},
       "tr": {"text":"Kopyala","sourceRevision":"74575c0614afa32ccbb9a7e329efc5fc49141f0094f5614bd789e383e6497d4e","reviewed":true},
+      "de": {"text":"Kopieren","sourceRevision":"74575c0614afa32ccbb9a7e329efc5fc49141f0094f5614bd789e383e6497d4e","reviewed":true},
       "es": {"text":"Copiar","sourceRevision":"74575c0614afa32ccbb9a7e329efc5fc49141f0094f5614bd789e383e6497d4e","reviewed":true},
       "pt": {"text":"Copiar","sourceRevision":"74575c0614afa32ccbb9a7e329efc5fc49141f0094f5614bd789e383e6497d4e","reviewed":true}
     }
@@ -373,6 +399,7 @@
       "ko": {"text":"복사 완료 콜백 URL","sourceRevision":"9a89af866d055e13b569863a711b6c64c3a15ac55e030ca8e8225f9b7d98e529","reviewed":true},
       "fr": {"text":"Copier l’URL complète du callback","sourceRevision":"9a89af866d055e13b569863a711b6c64c3a15ac55e030ca8e8225f9b7d98e529","reviewed":true},
       "tr": {"text":"Tam geri çağırma URL'sini kopyala","sourceRevision":"9a89af866d055e13b569863a711b6c64c3a15ac55e030ca8e8225f9b7d98e529","reviewed":true},
+      "de": {"text":"Vollständige Callback-URL kopieren","sourceRevision":"9a89af866d055e13b569863a711b6c64c3a15ac55e030ca8e8225f9b7d98e529","reviewed":true},
       "es": {"text":"Copiar URL de devolución de llamada completa","sourceRevision":"9a89af866d055e13b569863a711b6c64c3a15ac55e030ca8e8225f9b7d98e529","reviewed":true},
       "pt": {"text":"Copiar URL de callback completa","sourceRevision":"9a89af866d055e13b569863a711b6c64c3a15ac55e030ca8e8225f9b7d98e529","reviewed":true}
     }
@@ -387,6 +414,7 @@
       "ko": {"text":"복사 실패","sourceRevision":"2f793a03184f2cf4e3d3eb2bc9b7cc9d697917aa1d68cf3700079b61ccf514eb","reviewed":true},
       "fr": {"text":"La copie a échoué","sourceRevision":"2f793a03184f2cf4e3d3eb2bc9b7cc9d697917aa1d68cf3700079b61ccf514eb","reviewed":true},
       "tr": {"text":"Kopyalama başarısız","sourceRevision":"2f793a03184f2cf4e3d3eb2bc9b7cc9d697917aa1d68cf3700079b61ccf514eb","reviewed":true},
+      "de": {"text":"Kopieren fehlgeschlagen","sourceRevision":"2f793a03184f2cf4e3d3eb2bc9b7cc9d697917aa1d68cf3700079b61ccf514eb","reviewed":true},
       "es": {"text":"Error al copiar","sourceRevision":"2f793a03184f2cf4e3d3eb2bc9b7cc9d697917aa1d68cf3700079b61ccf514eb","reviewed":true},
       "pt": {"text":"Falha ao copiar","sourceRevision":"2f793a03184f2cf4e3d3eb2bc9b7cc9d697917aa1d68cf3700079b61ccf514eb","reviewed":true}
     }
@@ -401,6 +429,7 @@
       "ko": {"text":"고객 만들기","sourceRevision":"e0aad092630b606251f94780620b0ad3e549d1bad276b0ce7926c56fe5ac6ba9","reviewed":true},
       "fr": {"text":"Créer un client","sourceRevision":"e0aad092630b606251f94780620b0ad3e549d1bad276b0ce7926c56fe5ac6ba9","reviewed":true},
       "tr": {"text":"İstemci oluştur","sourceRevision":"e0aad092630b606251f94780620b0ad3e549d1bad276b0ce7926c56fe5ac6ba9","reviewed":true},
+      "de": {"text":"Client erstellen","sourceRevision":"e0aad092630b606251f94780620b0ad3e549d1bad276b0ce7926c56fe5ac6ba9","reviewed":true},
       "es": {"text":"Crear cliente","sourceRevision":"e0aad092630b606251f94780620b0ad3e549d1bad276b0ce7926c56fe5ac6ba9","reviewed":true},
       "pt": {"text":"Criar cliente","sourceRevision":"e0aad092630b606251f94780620b0ad3e549d1bad276b0ce7926c56fe5ac6ba9","reviewed":true}
     }
@@ -415,6 +444,7 @@
       "ko": {"text":"제공자를 사용하려면 먼저 클라이언트 ID와 비밀 키를 입력하세요.","sourceRevision":"4d0536e52ed102da94be5ee5bcaa04eb66eb8c5461a10563f7eb519325b9677e","reviewed":true},
       "fr": {"text":"Saisissez l’identifiant et le secret du client avant d’activer le fournisseur.","sourceRevision":"4d0536e52ed102da94be5ee5bcaa04eb66eb8c5461a10563f7eb519325b9677e","reviewed":true},
       "tr": {"text":"Sağlayıcıyı etkinleştirmeden önce istemci kimliği ve istemci gizli anahtarı girin.","sourceRevision":"4d0536e52ed102da94be5ee5bcaa04eb66eb8c5461a10563f7eb519325b9677e","reviewed":true},
+      "de": {"text":"Gib vor dem Aktivieren des Anbieters eine Client-ID und ein Client-Secret ein.","sourceRevision":"4d0536e52ed102da94be5ee5bcaa04eb66eb8c5461a10563f7eb519325b9677e","reviewed":true},
       "es": {"text":"Introduce un ID de cliente y un secreto de cliente antes de activar el proveedor.","sourceRevision":"4d0536e52ed102da94be5ee5bcaa04eb66eb8c5461a10563f7eb519325b9677e","reviewed":true},
       "pt": {"text":"Informe um ID e um segredo do cliente antes de ativar o provedor.","sourceRevision":"4d0536e52ed102da94be5ee5bcaa04eb66eb8c5461a10563f7eb519325b9677e","reviewed":true}
     }
@@ -429,6 +459,7 @@
       "ko": {"text":"사용자 정의 OIDC","sourceRevision":"f81faa13ac4a5c35508fd085fa87ae369f6c0f691c763e5a7b7c9abd50623364","reviewed":true},
       "fr": {"text":"OIDC personnalisé","sourceRevision":"f81faa13ac4a5c35508fd085fa87ae369f6c0f691c763e5a7b7c9abd50623364","reviewed":true},
       "tr": {"text":"Özel OIDC","sourceRevision":"f81faa13ac4a5c35508fd085fa87ae369f6c0f691c763e5a7b7c9abd50623364","reviewed":true},
+      "de": {"text":"Benutzerdefiniertes OIDC","sourceRevision":"f81faa13ac4a5c35508fd085fa87ae369f6c0f691c763e5a7b7c9abd50623364","reviewed":true},
       "es": {"text":"OIDC personalizado","sourceRevision":"f81faa13ac4a5c35508fd085fa87ae369f6c0f691c763e5a7b7c9abd50623364","reviewed":true},
       "pt": {"text":"OIDC personalizado","sourceRevision":"f81faa13ac4a5c35508fd085fa87ae369f6c0f691c763e5a7b7c9abd50623364","reviewed":true}
     }
@@ -443,6 +474,7 @@
       "ko": {"text":"고객 삭제","sourceRevision":"50c71f3d8f189fcbb3800e890a7ee7e6a973e2064dd5c81c5a7c72f8cbf89adc","reviewed":true},
       "fr": {"text":"Supprimer le client","sourceRevision":"50c71f3d8f189fcbb3800e890a7ee7e6a973e2064dd5c81c5a7c72f8cbf89adc","reviewed":true},
       "tr": {"text":"İstemciyi sil","sourceRevision":"50c71f3d8f189fcbb3800e890a7ee7e6a973e2064dd5c81c5a7c72f8cbf89adc","reviewed":true},
+      "de": {"text":"Client löschen","sourceRevision":"50c71f3d8f189fcbb3800e890a7ee7e6a973e2064dd5c81c5a7c72f8cbf89adc","reviewed":true},
       "es": {"text":"Eliminar cliente","sourceRevision":"50c71f3d8f189fcbb3800e890a7ee7e6a973e2064dd5c81c5a7c72f8cbf89adc","reviewed":true},
       "pt": {"text":"Excluir cliente","sourceRevision":"50c71f3d8f189fcbb3800e890a7ee7e6a973e2064dd5c81c5a7c72f8cbf89adc","reviewed":true}
     }
@@ -457,6 +489,7 @@
       "ko": {"text":"이 등록을 비활성화하고 삭제하면 보조금과 토큰을 수정할 수 있습니다. 이것은 외부 응용 프로그램에 의해 이미 생성 된 세션을 종료 할 수 없습니다.","sourceRevision":"18bd216294fd260e2c1cc0c6d4ec179b4178e61882edbfb8dafbbefc6008536d","reviewed":true},
       "fr": {"text":"Désactiver et supprimer cet enregistrement, révoquer ses subventions et jetons. Cela ne peut pas mettre fin aux sessions déjà créées par l’application externe.","sourceRevision":"18bd216294fd260e2c1cc0c6d4ec179b4178e61882edbfb8dafbbefc6008536d","reviewed":true},
       "tr": {"text":"Bu kaydı devre dışı bırakıp silin; verilmiş tüm yetkileri ve belirteçleri iptal edin. Bu işlem, dış uygulama tarafından zaten oluşturulmuş oturumları sonlandırmaz.","sourceRevision":"18bd216294fd260e2c1cc0c6d4ec179b4178e61882edbfb8dafbbefc6008536d","reviewed":true},
+      "de": {"text":"Deaktiviere und lösche diese Registrierung und widerrufe ihre Freigaben und Tokens. Bereits von der externen Anwendung erstellte Sitzungen werden dadurch nicht beendet.","sourceRevision":"18bd216294fd260e2c1cc0c6d4ec179b4178e61882edbfb8dafbbefc6008536d","reviewed":true},
       "es": {"text":"Desactiva y elimina este registro, y revoca sus concesiones y tokens. Esto no puede cerrar las sesiones que la aplicación externa ya haya creado.","sourceRevision":"18bd216294fd260e2c1cc0c6d4ec179b4178e61882edbfb8dafbbefc6008536d","reviewed":true},
       "pt": {"text":"Desative e exclua este registro, revogando suas concessões e tokens. Isso não encerra sessões já criadas pelo aplicativo externo.","sourceRevision":"18bd216294fd260e2c1cc0c6d4ec179b4178e61882edbfb8dafbbefc6008536d","reviewed":true}
     }
@@ -471,6 +504,7 @@
       "ko": {"text":"검색 URL","sourceRevision":"355819da3f0e67f7ea6474cdc7ff1530bc38261f586a66a46977f458c86d9ca4","reviewed":true},
       "fr": {"text":"URL de découverte","sourceRevision":"355819da3f0e67f7ea6474cdc7ff1530bc38261f586a66a46977f458c86d9ca4","reviewed":true},
       "tr": {"text":"Keşif URL'si","sourceRevision":"355819da3f0e67f7ea6474cdc7ff1530bc38261f586a66a46977f458c86d9ca4","reviewed":true},
+      "de": {"text":"Discovery-URL","sourceRevision":"355819da3f0e67f7ea6474cdc7ff1530bc38261f586a66a46977f458c86d9ca4","reviewed":true},
       "es": {"text":"URL de descubrimiento","sourceRevision":"355819da3f0e67f7ea6474cdc7ff1530bc38261f586a66a46977f458c86d9ca4","reviewed":true},
       "pt": {"text":"URL de descoberta","sourceRevision":"355819da3f0e67f7ea6474cdc7ff1530bc38261f586a66a46977f458c86d9ca4","reviewed":true}
     }
@@ -485,6 +519,7 @@
       "ko": {"text":"사용자 정의 공급자를 활성화하기 전에 발견 URL을 입력하십시오.","sourceRevision":"934a22485f4afbbc6ffbca7d96e1353bf885aac627e80d739a99fb0b1d635a70","reviewed":true},
       "fr": {"text":"Saisissez une URL de découverte avant d’activer le fournisseur personnalisé.","sourceRevision":"934a22485f4afbbc6ffbca7d96e1353bf885aac627e80d739a99fb0b1d635a70","reviewed":true},
       "tr": {"text":"Özel sağlayıcıyı etkinleştirmeden önce bir keşif URL'si girin.","sourceRevision":"934a22485f4afbbc6ffbca7d96e1353bf885aac627e80d739a99fb0b1d635a70","reviewed":true},
+      "de": {"text":"Gib vor dem Aktivieren des benutzerdefinierten Anbieters eine Discovery-URL ein.","sourceRevision":"934a22485f4afbbc6ffbca7d96e1353bf885aac627e80d739a99fb0b1d635a70","reviewed":true},
       "es": {"text":"Introduce una URL de descubrimiento antes de activar el proveedor personalizado.","sourceRevision":"934a22485f4afbbc6ffbca7d96e1353bf885aac627e80d739a99fb0b1d635a70","reviewed":true},
       "pt": {"text":"Informe uma URL de descoberta antes de ativar o provedor personalizado.","sourceRevision":"934a22485f4afbbc6ffbca7d96e1353bf885aac627e80d739a99fb0b1d635a70","reviewed":true}
     }
@@ -499,6 +534,7 @@
       "ko": {"text":"표시 이름","sourceRevision":"272cb132977c188ff54179f75ba1174c08fa87f3926d8723fbebbcc34341160e","reviewed":true},
       "fr": {"text":"Afficher le nom","sourceRevision":"272cb132977c188ff54179f75ba1174c08fa87f3926d8723fbebbcc34341160e","reviewed":true},
       "tr": {"text":"Görünen ad","sourceRevision":"272cb132977c188ff54179f75ba1174c08fa87f3926d8723fbebbcc34341160e","reviewed":true},
+      "de": {"text":"Anzeigename","sourceRevision":"272cb132977c188ff54179f75ba1174c08fa87f3926d8723fbebbcc34341160e","reviewed":true},
       "es": {"text":"Nombre para mostrar","sourceRevision":"272cb132977c188ff54179f75ba1174c08fa87f3926d8723fbebbcc34341160e","reviewed":true},
       "pt": {"text":"Nome de exibição","sourceRevision":"272cb132977c188ff54179f75ba1174c08fa87f3926d8723fbebbcc34341160e","reviewed":true}
     }
@@ -513,6 +549,7 @@
       "ko": {"text":"사용자 지정 공급자에 대 한 표시 이름을 입력 합니다.","sourceRevision":"5ee731a8ce872695bf41adcfad6e94f9887ee41314f0d23b26622fffaffaa112","reviewed":true},
       "fr": {"text":"Saisissez un nom d’affichage pour le fournisseur personnalisé.","sourceRevision":"5ee731a8ce872695bf41adcfad6e94f9887ee41314f0d23b26622fffaffaa112","reviewed":true},
       "tr": {"text":"Özel sağlayıcı için bir görünen ad girin.","sourceRevision":"5ee731a8ce872695bf41adcfad6e94f9887ee41314f0d23b26622fffaffaa112","reviewed":true},
+      "de": {"text":"Gib einen Anzeigenamen für den benutzerdefinierten Anbieter ein.","sourceRevision":"5ee731a8ce872695bf41adcfad6e94f9887ee41314f0d23b26622fffaffaa112","reviewed":true},
       "es": {"text":"Introduce un nombre para mostrar del proveedor personalizado.","sourceRevision":"5ee731a8ce872695bf41adcfad6e94f9887ee41314f0d23b26622fffaffaa112","reviewed":true},
       "pt": {"text":"Informe um nome de exibição para o provedor personalizado.","sourceRevision":"5ee731a8ce872695bf41adcfad6e94f9887ee41314f0d23b26622fffaffaa112","reviewed":true}
     }
@@ -527,6 +564,7 @@
       "ko": {"text":"편집","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "fr": {"text":"Modifier","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "tr": {"text":"Düzenle","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
+      "de": {"text":"Bearbeiten","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "es": {"text":"Editar","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "pt": {"text":"Editar","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true}
     }
@@ -541,6 +579,7 @@
       "ko": {"text":"OIDC 클라이언트 없음","sourceRevision":"6b6b4747f405dbdd2ebaa3c63cbce243b9850451652f66bb4f389ac64df8cb55","reviewed":true},
       "fr": {"text":"Pas de clients du BIDC","sourceRevision":"6b6b4747f405dbdd2ebaa3c63cbce243b9850451652f66bb4f389ac64df8cb55","reviewed":true},
       "tr": {"text":"OIDC istemcisi yok","sourceRevision":"6b6b4747f405dbdd2ebaa3c63cbce243b9850451652f66bb4f389ac64df8cb55","reviewed":true},
+      "de": {"text":"Keine OIDC-Clients","sourceRevision":"6b6b4747f405dbdd2ebaa3c63cbce243b9850451652f66bb4f389ac64df8cb55","reviewed":true},
       "es": {"text":"No hay clientes OIDC","sourceRevision":"6b6b4747f405dbdd2ebaa3c63cbce243b9850451652f66bb4f389ac64df8cb55","reviewed":true},
       "pt": {"text":"Nenhum cliente OIDC","sourceRevision":"6b6b4747f405dbdd2ebaa3c63cbce243b9850451652f66bb4f389ac64df8cb55","reviewed":true}
     }
@@ -555,6 +594,7 @@
       "ko": {"text":"활성","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "fr": {"text":"Activé","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "tr": {"text":"Etkin","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
+      "de": {"text":"Aktiviert","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "es": {"text":"Activado","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "pt": {"text":"Ativado","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true}
     }
@@ -569,6 +609,7 @@
       "ko": {"text":"연결 endpoints","sourceRevision":"83665206daf42bd9c5ae59dea219a5ecc8fd4763f643e9e367af86ee7bcdc5a0","reviewed":true},
       "fr": {"text":"Paramètres de connexion","sourceRevision":"83665206daf42bd9c5ae59dea219a5ecc8fd4763f643e9e367af86ee7bcdc5a0","reviewed":true},
       "tr": {"text":"Bağlantı uç noktaları","sourceRevision":"83665206daf42bd9c5ae59dea219a5ecc8fd4763f643e9e367af86ee7bcdc5a0","reviewed":true},
+      "de": {"text":"Verbindungsendpunkte","sourceRevision":"83665206daf42bd9c5ae59dea219a5ecc8fd4763f643e9e367af86ee7bcdc5a0","reviewed":true},
       "es": {"text":"Endpoints de conexión","sourceRevision":"83665206daf42bd9c5ae59dea219a5ecc8fd4763f643e9e367af86ee7bcdc5a0","reviewed":true},
       "pt": {"text":"Endpoints de conexão","sourceRevision":"83665206daf42bd9c5ae59dea219a5ecc8fd4763f643e9e367af86ee7bcdc5a0","reviewed":true}
     }
@@ -583,6 +624,7 @@
       "ko": {"text":"부여 날짜","sourceRevision":"be6f105a86b1748ae5ada6efcfb1381d12719a80fd03ff56711fbbd34fea7703","reviewed":true},
       "fr": {"text":"Montant accordé à","sourceRevision":"be6f105a86b1748ae5ada6efcfb1381d12719a80fd03ff56711fbbd34fea7703","reviewed":true},
       "tr": {"text":"Verildiği tarih","sourceRevision":"be6f105a86b1748ae5ada6efcfb1381d12719a80fd03ff56711fbbd34fea7703","reviewed":true},
+      "de": {"text":"Erteilt am","sourceRevision":"be6f105a86b1748ae5ada6efcfb1381d12719a80fd03ff56711fbbd34fea7703","reviewed":true},
       "es": {"text":"Concedido el","sourceRevision":"be6f105a86b1748ae5ada6efcfb1381d12719a80fd03ff56711fbbd34fea7703","reviewed":true},
       "pt": {"text":"Concedido em","sourceRevision":"be6f105a86b1748ae5ada6efcfb1381d12719a80fd03ff56711fbbd34fea7703","reviewed":true}
     }
@@ -597,6 +639,7 @@
       "ko": {"text":"사용자 보조금","sourceRevision":"e98c94feee936a1e2f77dcaf6321eea53d26d580bd6bd0eb7cb4187e033858f8","reviewed":true},
       "fr": {"text":"Subventions aux utilisateurs","sourceRevision":"e98c94feee936a1e2f77dcaf6321eea53d26d580bd6bd0eb7cb4187e033858f8","reviewed":true},
       "tr": {"text":"Kullanıcı yetkileri","sourceRevision":"e98c94feee936a1e2f77dcaf6321eea53d26d580bd6bd0eb7cb4187e033858f8","reviewed":true},
+      "de": {"text":"Benutzerfreigaben","sourceRevision":"e98c94feee936a1e2f77dcaf6321eea53d26d580bd6bd0eb7cb4187e033858f8","reviewed":true},
       "es": {"text":"Concesiones de usuario","sourceRevision":"e98c94feee936a1e2f77dcaf6321eea53d26d580bd6bd0eb7cb4187e033858f8","reviewed":true},
       "pt": {"text":"Concessões de usuário","sourceRevision":"e98c94feee936a1e2f77dcaf6321eea53d26d580bd6bd0eb7cb4187e033858f8","reviewed":true}
     }
@@ -611,6 +654,7 @@
       "ko": {"text":"서명 구성이 준비되어 있는 후에 공급자를 가능하게 합니다.","sourceRevision":"89a41dbeace9e727302077f3f85619e9c3950a0c0908106a331c3c6260f58663","reviewed":true},
       "fr": {"text":"Activer le fournisseur après que sa configuration de signature soit prête.","sourceRevision":"89a41dbeace9e727302077f3f85619e9c3950a0c0908106a331c3c6260f58663","reviewed":true},
       "tr": {"text":"Sağlayıcıyı, imzalama yapılandırması hazır olduktan sonra etkinleştirin.","sourceRevision":"89a41dbeace9e727302077f3f85619e9c3950a0c0908106a331c3c6260f58663","reviewed":true},
+      "de": {"text":"Aktiviere den Anbieter, sobald seine Signaturkonfiguration bereit ist.","sourceRevision":"89a41dbeace9e727302077f3f85619e9c3950a0c0908106a331c3c6260f58663","reviewed":true},
       "es": {"text":"Activa el proveedor cuando su configuración de firma esté lista.","sourceRevision":"89a41dbeace9e727302077f3f85619e9c3950a0c0908106a331c3c6260f58663","reviewed":true},
       "pt": {"text":"Ative o provedor depois que sua configuração de assinatura estiver pronta.","sourceRevision":"89a41dbeace9e727302077f3f85619e9c3950a0c0908106a331c3c6260f58663","reviewed":true}
     }
@@ -625,6 +669,7 @@
       "ko": {"text":"현재 비밀을 유지하기 위해 공백을 남겨두십시오.","sourceRevision":"44f12261bea03a699ec21e47bf869363c64aef61274146fbed14b0f23d7e62ac","reviewed":true},
       "fr": {"text":"Laissez-le vide pour garder le secret actuel.","sourceRevision":"44f12261bea03a699ec21e47bf869363c64aef61274146fbed14b0f23d7e62ac","reviewed":true},
       "tr": {"text":"Mevcut gizli anahtarı korumak için boş bırakın.","sourceRevision":"44f12261bea03a699ec21e47bf869363c64aef61274146fbed14b0f23d7e62ac","reviewed":true},
+      "de": {"text":"Leer lassen, um das aktuelle Secret beizubehalten.","sourceRevision":"44f12261bea03a699ec21e47bf869363c64aef61274146fbed14b0f23d7e62ac","reviewed":true},
       "es": {"text":"Déjalo en blanco para conservar el secreto actual.","sourceRevision":"44f12261bea03a699ec21e47bf869363c64aef61274146fbed14b0f23d7e62ac","reviewed":true},
       "pt": {"text":"Deixe em branco para manter o segredo atual.","sourceRevision":"44f12261bea03a699ec21e47bf869363c64aef61274146fbed14b0f23d7e62ac","reviewed":true}
     }
@@ -639,6 +684,7 @@
       "ko": {"text":"공급자 키","sourceRevision":"94827db6413ce89dbbd7bbb1b54de7754cf90d40202f595737f79a4029ad49dc","reviewed":true},
       "fr": {"text":"Clé du fournisseur","sourceRevision":"94827db6413ce89dbbd7bbb1b54de7754cf90d40202f595737f79a4029ad49dc","reviewed":true},
       "tr": {"text":"Sağlayıcı anahtarı","sourceRevision":"94827db6413ce89dbbd7bbb1b54de7754cf90d40202f595737f79a4029ad49dc","reviewed":true},
+      "de": {"text":"Anbieterschlüssel","sourceRevision":"94827db6413ce89dbbd7bbb1b54de7754cf90d40202f595737f79a4029ad49dc","reviewed":true},
       "es": {"text":"Clave del proveedor","sourceRevision":"94827db6413ce89dbbd7bbb1b54de7754cf90d40202f595737f79a4029ad49dc","reviewed":true},
       "pt": {"text":"Chave do provedor","sourceRevision":"94827db6413ce89dbbd7bbb1b54de7754cf90d40202f595737f79a4029ad49dc","reviewed":true}
     }
@@ -653,6 +699,7 @@
       "ko": {"text":"공급자 열쇠는 유일해야 합니다.","sourceRevision":"1f8ee15373a51b7d6891f532df4633cd86e2a9644fe5519db18db71a3191f036","reviewed":true},
       "fr": {"text":"Les clés du fournisseur doivent être uniques.","sourceRevision":"1f8ee15373a51b7d6891f532df4633cd86e2a9644fe5519db18db71a3191f036","reviewed":true},
       "tr": {"text":"Sağlayıcı anahtarları benzersiz olmalıdır.","sourceRevision":"1f8ee15373a51b7d6891f532df4633cd86e2a9644fe5519db18db71a3191f036","reviewed":true},
+      "de": {"text":"Anbieterschlüssel müssen eindeutig sein.","sourceRevision":"1f8ee15373a51b7d6891f532df4633cd86e2a9644fe5519db18db71a3191f036","reviewed":true},
       "es": {"text":"Las claves de proveedor deben ser únicas.","sourceRevision":"1f8ee15373a51b7d6891f532df4633cd86e2a9644fe5519db18db71a3191f036","reviewed":true},
       "pt": {"text":"As chaves dos provedores devem ser únicas.","sourceRevision":"1f8ee15373a51b7d6891f532df4633cd86e2a9644fe5519db18db71a3191f036","reviewed":true}
     }
@@ -667,6 +714,7 @@
       "ko": {"text":"제공자 키는 문자로 시작해야하며, 낮은 케이스 문자, 숫자 및 하이픈 (2–32자)를 포함합니다.","sourceRevision":"6869badb5ca065e8b59935e7b32101a4655124821bf7d5ec3bb0aba07b6af336","reviewed":true},
       "fr": {"text":"Les clés du fournisseur doivent commencer par une lettre et ne contenir que des lettres minuscules, des chiffres et des tirets (2 à 32 caractères).","sourceRevision":"6869badb5ca065e8b59935e7b32101a4655124821bf7d5ec3bb0aba07b6af336","reviewed":true},
       "tr": {"text":"Sağlayıcı anahtarı bir harfle başlamalı ve yalnızca küçük harf, rakam ve kısa çizgi içermelidir (2–32 karakter).","sourceRevision":"6869badb5ca065e8b59935e7b32101a4655124821bf7d5ec3bb0aba07b6af336","reviewed":true},
+      "de": {"text":"Anbieterschlüssel müssen mit einem Buchstaben beginnen und dürfen nur Kleinbuchstaben, Zahlen und Bindestriche enthalten (2–32 Zeichen).","sourceRevision":"6869badb5ca065e8b59935e7b32101a4655124821bf7d5ec3bb0aba07b6af336","reviewed":true},
       "es": {"text":"Las claves de proveedor deben empezar por una letra y contener solo letras minúsculas, números y guiones (de 2 a 32 caracteres).","sourceRevision":"6869badb5ca065e8b59935e7b32101a4655124821bf7d5ec3bb0aba07b6af336","reviewed":true},
       "pt": {"text":"As chaves devem começar com uma letra e conter apenas letras minúsculas, números e hífens (2–32 caracteres).","sourceRevision":"6869badb5ca065e8b59935e7b32101a4655124821bf7d5ec3bb0aba07b6af336","reviewed":true}
     }
@@ -681,6 +729,7 @@
       "ko": {"text":"설정로드 실패","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
       "fr": {"text":"Impossible de charger les paramètres","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
       "tr": {"text":"Ayarlar yüklenemedi","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
+      "de": {"text":"Einstellungen konnten nicht geladen werden","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
       "es": {"text":"Error al cargar la configuración","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
       "pt": {"text":"Falha ao carregar as configurações","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true}
     }
@@ -695,6 +744,7 @@
       "ko": {"text":"OAuth 설정은 일시적으로 사용할 수 없습니다. 네트워크 또는 서버 상태 및 재시동을 확인하십시오.","sourceRevision":"9068f77229dc56f9f5114487d5ff531fb109e50f066884d4410d06f18bbe5123","reviewed":true},
       "fr": {"text":"Les paramètres OAuth sont temporairement indisponibles. Vérifiez l’état du réseau ou du serveur et réessayez.","sourceRevision":"9068f77229dc56f9f5114487d5ff531fb109e50f066884d4410d06f18bbe5123","reviewed":true},
       "tr": {"text":"OAuth ayarları geçici olarak kullanılamıyor. Ağı veya sunucu durumunu kontrol edip yeniden deneyin.","sourceRevision":"9068f77229dc56f9f5114487d5ff531fb109e50f066884d4410d06f18bbe5123","reviewed":true},
+      "de": {"text":"OAuth-Einstellungen sind vorübergehend nicht verfügbar. Prüfe die Netzwerkverbindung oder den Serverstatus und versuche es erneut.","sourceRevision":"9068f77229dc56f9f5114487d5ff531fb109e50f066884d4410d06f18bbe5123","reviewed":true},
       "es": {"text":"La configuración de OAuth no está disponible temporalmente. Revisa la red o el estado del servidor e inténtalo de nuevo.","sourceRevision":"9068f77229dc56f9f5114487d5ff531fb109e50f066884d4410d06f18bbe5123","reviewed":true},
       "pt": {"text":"As configurações OAuth estão temporariamente indisponíveis. Verifique a rede ou o status do servidor e tente novamente.","sourceRevision":"9068f77229dc56f9f5114487d5ff531fb109e50f066884d4410d06f18bbe5123","reviewed":true}
     }
@@ -709,6 +759,7 @@
       "ko": {"text":"불러오는 중…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "fr": {"text":"Chargement…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "tr": {"text":"Yükleniyor…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
+      "de": {"text":"Wird geladen…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "es": {"text":"Cargando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
     }
@@ -723,6 +774,7 @@
       "ko": {"text":"이름 입력","sourceRevision":"ded3b7164aaec302be6bc36035161d471d29d415099f42b755f806d4f726fabb","reviewed":true},
       "fr": {"text":"Saisissez un nom de demande","sourceRevision":"ded3b7164aaec302be6bc36035161d471d29d415099f42b755f806d4f726fabb","reviewed":true},
       "tr": {"text":"Bir uygulama adı girin","sourceRevision":"ded3b7164aaec302be6bc36035161d471d29d415099f42b755f806d4f726fabb","reviewed":true},
+      "de": {"text":"Gib einen Anwendungsnamen ein","sourceRevision":"ded3b7164aaec302be6bc36035161d471d29d415099f42b755f806d4f726fabb","reviewed":true},
       "es": {"text":"Introduce un nombre de aplicación","sourceRevision":"ded3b7164aaec302be6bc36035161d471d29d415099f42b755f806d4f726fabb","reviewed":true},
       "pt": {"text":"Informe um nome do aplicativo","sourceRevision":"ded3b7164aaec302be6bc36035161d471d29d415099f42b755f806d4f726fabb","reviewed":true}
     }
@@ -737,6 +789,7 @@
       "ko": {"text":"다음 페이지","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "fr": {"text":"Page suivante","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "tr": {"text":"Sonraki sayfa","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
+      "de": {"text":"Nächste Seite","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "es": {"text":"Página siguiente","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "pt": {"text":"Próxima página","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true}
     }
@@ -751,6 +804,7 @@
       "ko": {"text":"비활성","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true},
       "fr": {"text":"Désactivé","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true},
       "tr": {"text":"Devre dışı","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true},
+      "de": {"text":"Deaktiviert","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true},
       "es": {"text":"Desactivado","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true},
       "pt": {"text":"Desativado","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true}
     }
@@ -765,6 +819,7 @@
       "ko": {"text":"OAuth 로그인","sourceRevision":"da03289c53c4407878e5e56e54d4f9f122d2a9c15ed237172dfbd1636ab9b8b7","reviewed":true},
       "fr": {"text":"Connexion OAuth","sourceRevision":"da03289c53c4407878e5e56e54d4f9f122d2a9c15ed237172dfbd1636ab9b8b7","reviewed":true},
       "tr": {"text":"OAuth girişi","sourceRevision":"da03289c53c4407878e5e56e54d4f9f122d2a9c15ed237172dfbd1636ab9b8b7","reviewed":true},
+      "de": {"text":"OAuth-Anmeldung","sourceRevision":"da03289c53c4407878e5e56e54d4f9f122d2a9c15ed237172dfbd1636ab9b8b7","reviewed":true},
       "es": {"text":"Inicio de sesión OAuth","sourceRevision":"da03289c53c4407878e5e56e54d4f9f122d2a9c15ed237172dfbd1636ab9b8b7","reviewed":true},
       "pt": {"text":"Login OAuth","sourceRevision":"da03289c53c4407878e5e56e54d4f9f122d2a9c15ed237172dfbd1636ab9b8b7","reviewed":true}
     }
@@ -779,6 +834,7 @@
       "ko": {"text":"OIDC 공급자","sourceRevision":"c4543c6763dcb357974802e471d52d50512dd8e5f0d64c79b4d65fd7eeda2334","reviewed":true},
       "fr": {"text":"Fournisseur OIDC","sourceRevision":"c4543c6763dcb357974802e471d52d50512dd8e5f0d64c79b4d65fd7eeda2334","reviewed":true},
       "tr": {"text":"OIDC Sağlayıcısı","sourceRevision":"c4543c6763dcb357974802e471d52d50512dd8e5f0d64c79b4d65fd7eeda2334","reviewed":true},
+      "de": {"text":"OIDC-Anbieter","sourceRevision":"c4543c6763dcb357974802e471d52d50512dd8e5f0d64c79b4d65fd7eeda2334","reviewed":true},
       "es": {"text":"Proveedor OIDC","sourceRevision":"c4543c6763dcb357974802e471d52d50512dd8e5f0d64c79b4d65fd7eeda2334","reviewed":true},
       "pt": {"text":"Provedor OIDC","sourceRevision":"c4543c6763dcb357974802e471d52d50512dd8e5f0d64c79b4d65fd7eeda2334","reviewed":true}
     }
@@ -793,6 +849,7 @@
       "ko": {"text":"GooseForum을 OpenID Connect identity Provider로 실행하십시오.","sourceRevision":"b94da7dd2ae9b2c3ab4c4772d65204daaaf6757e7fbb0844b103e40daeb3e9e3","reviewed":true},
       "fr": {"text":"Exécutez GooseForum comme fournisseur d’identité OpenID Connect.","sourceRevision":"b94da7dd2ae9b2c3ab4c4772d65204daaaf6757e7fbb0844b103e40daeb3e9e3","reviewed":true},
       "tr": {"text":"GooseForum'u bir OpenID Connect kimlik sağlayıcısı olarak çalıştırın.","sourceRevision":"b94da7dd2ae9b2c3ab4c4772d65204daaaf6757e7fbb0844b103e40daeb3e9e3","reviewed":true},
+      "de": {"text":"Betreibe GooseForum als OpenID-Connect-Identitätsanbieter.","sourceRevision":"b94da7dd2ae9b2c3ab4c4772d65204daaaf6757e7fbb0844b103e40daeb3e9e3","reviewed":true},
       "es": {"text":"Usa GooseForum como proveedor de identidad OpenID Connect.","sourceRevision":"b94da7dd2ae9b2c3ab4c4772d65204daaaf6757e7fbb0844b103e40daeb3e9e3","reviewed":true},
       "pt": {"text":"Execute o GooseForum como provedor de identidade OpenID Connect.","sourceRevision":"b94da7dd2ae9b2c3ab4c4772d65204daaaf6757e7fbb0844b103e40daeb3e9e3","reviewed":true}
     }
@@ -807,6 +864,7 @@
       "ko": {"text":"PKCE 요구","sourceRevision":"91c74f7305956fbccc8839f0ea4ccca80ffb5cb450fd46370780202a048bc3fc","reviewed":true},
       "fr": {"text":"Exiger un PKCE","sourceRevision":"91c74f7305956fbccc8839f0ea4ccca80ffb5cb450fd46370780202a048bc3fc","reviewed":true},
       "tr": {"text":"PKCE zorunlu olsun","sourceRevision":"91c74f7305956fbccc8839f0ea4ccca80ffb5cb450fd46370780202a048bc3fc","reviewed":true},
+      "de": {"text":"PKCE erforderlich","sourceRevision":"91c74f7305956fbccc8839f0ea4ccca80ffb5cb450fd46370780202a048bc3fc","reviewed":true},
       "es": {"text":"Requerir PKCE","sourceRevision":"91c74f7305956fbccc8839f0ea4ccca80ffb5cb450fd46370780202a048bc3fc","reviewed":true},
       "pt": {"text":"Exigir PKCE","sourceRevision":"91c74f7305956fbccc8839f0ea4ccca80ffb5cb450fd46370780202a048bc3fc","reviewed":true}
     }
@@ -821,6 +879,7 @@
       "ko": {"text":"모든 권한 코드 클라이언트에 대 한 권장.","sourceRevision":"3ede1125806dbcb221296b1619066cab440b1fa8d80509ccf47242476629d52d","reviewed":true},
       "fr": {"text":"Recommandé pour chaque client de code d’autorisation.","sourceRevision":"3ede1125806dbcb221296b1619066cab440b1fa8d80509ccf47242476629d52d","reviewed":true},
       "tr": {"text":"Her yetkilendirme kodu akışı için önerilir.","sourceRevision":"3ede1125806dbcb221296b1619066cab440b1fa8d80509ccf47242476629d52d","reviewed":true},
+      "de": {"text":"Für jeden Client mit Autorisierungscode-Flow empfohlen.","sourceRevision":"3ede1125806dbcb221296b1619066cab440b1fa8d80509ccf47242476629d52d","reviewed":true},
       "es": {"text":"Recomendado para todos los clientes de código de autorización.","sourceRevision":"3ede1125806dbcb221296b1619066cab440b1fa8d80509ccf47242476629d52d","reviewed":true},
       "pt": {"text":"Recomendado para todos os clientes de código de autorização.","sourceRevision":"3ede1125806dbcb221296b1619066cab440b1fa8d80509ccf47242476629d52d","reviewed":true}
     }
@@ -835,6 +894,7 @@
       "ko": {"text":"이전 페이지","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "fr": {"text":"Page précédente","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "tr": {"text":"Önceki sayfa","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
+      "de": {"text":"Vorherige Seite","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "es": {"text":"Página anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "pt": {"text":"Página anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true}
     }
@@ -849,6 +909,7 @@
       "ko": {"text":"회사 소개","sourceRevision":"8c2a693f5ec7c282aea73aadd5175368cf1d3ca4fad3f3800dfabf349d9ef35c","reviewed":true},
       "fr": {"text":"Fournisseur","sourceRevision":"8c2a693f5ec7c282aea73aadd5175368cf1d3ca4fad3f3800dfabf349d9ef35c","reviewed":true},
       "tr": {"text":"Sağlayıcı","sourceRevision":"8c2a693f5ec7c282aea73aadd5175368cf1d3ca4fad3f3800dfabf349d9ef35c","reviewed":true},
+      "de": {"text":"Anbieter","sourceRevision":"8c2a693f5ec7c282aea73aadd5175368cf1d3ca4fad3f3800dfabf349d9ef35c","reviewed":true},
       "es": {"text":"Proveedor","sourceRevision":"8c2a693f5ec7c282aea73aadd5175368cf1d3ca4fad3f3800dfabf349d9ef35c","reviewed":true},
       "pt": {"text":"Provedor","sourceRevision":"8c2a693f5ec7c282aea73aadd5175368cf1d3ca4fad3f3800dfabf349d9ef35c","reviewed":true}
     }
@@ -863,6 +924,7 @@
       "ko": {"text":"공급자 구성은 확인되지 않을 수 있습니다. 자격 증명, 발견 URL 및 네트워크 연결을 확인하십시오.","sourceRevision":"94145185a4d4b2f6e08c7beb637f82030431ff7f4b2c108ab6aa653b66250388","reviewed":true},
       "fr": {"text":"La configuration du fournisseur n’a pas pu être vérifiée. Vérifiez les identifiants, l’URL de découverte et la connexion réseau.","sourceRevision":"94145185a4d4b2f6e08c7beb637f82030431ff7f4b2c108ab6aa653b66250388","reviewed":true},
       "tr": {"text":"Sağlayıcı yapılandırması doğrulanamadı. Kimlik bilgilerini, keşif URL'sini ve ağ bağlantısını kontrol edin.","sourceRevision":"94145185a4d4b2f6e08c7beb637f82030431ff7f4b2c108ab6aa653b66250388","reviewed":true},
+      "de": {"text":"Die Anbieterkonfiguration konnte nicht überprüft werden. Prüfe Zugangsdaten, Discovery-URL und Netzwerkverbindung.","sourceRevision":"94145185a4d4b2f6e08c7beb637f82030431ff7f4b2c108ab6aa653b66250388","reviewed":true},
       "es": {"text":"No se pudo verificar la configuración del proveedor. Revisa las credenciales, la URL de descubrimiento y la conexión de red.","sourceRevision":"94145185a4d4b2f6e08c7beb637f82030431ff7f4b2c108ab6aa653b66250388","reviewed":true},
       "pt": {"text":"Não foi possível verificar a configuração do provedor. Verifique as credenciais, a URL de descoberta e a conexão de rede.","sourceRevision":"94145185a4d4b2f6e08c7beb637f82030431ff7f4b2c108ab6aa653b66250388","reviewed":true}
     }
@@ -877,6 +939,7 @@
       "ko": {"text":"공개","sourceRevision":"4d203a9e4991331638648a0e306b9aee197b8d2233c6862eb80b49a7e9621c2d","reviewed":true},
       "fr": {"text":"Public","sourceRevision":"4d203a9e4991331638648a0e306b9aee197b8d2233c6862eb80b49a7e9621c2d","reviewed":true},
       "tr": {"text":"Herkese açık","sourceRevision":"4d203a9e4991331638648a0e306b9aee197b8d2233c6862eb80b49a7e9621c2d","reviewed":true},
+      "de": {"text":"Öffentlicher Client","sourceRevision":"4d203a9e4991331638648a0e306b9aee197b8d2233c6862eb80b49a7e9621c2d","reviewed":true},
       "es": {"text":"Público","sourceRevision":"4d203a9e4991331638648a0e306b9aee197b8d2233c6862eb80b49a7e9621c2d","reviewed":true},
       "pt": {"text":"Público","sourceRevision":"4d203a9e4991331638648a0e306b9aee197b8d2233c6862eb80b49a7e9621c2d","reviewed":true}
     }
@@ -891,6 +954,7 @@
       "ko": {"text":"퍼블릭 클라이언트는 Client Secret가 없습니다. Client ID는 클라이언트 목록에서 사용할 수 있습니다.","sourceRevision":"2efba31a22d8a9141b06a9ab200c1bd9f86353d094fcabbab5e6989c1e9afdd3","reviewed":true},
       "fr": {"text":"Les clients publics n’ont pas de secret client. L’identifiant client est également disponible dans la liste des clients.","sourceRevision":"2efba31a22d8a9141b06a9ab200c1bd9f86353d094fcabbab5e6989c1e9afdd3","reviewed":true},
       "tr": {"text":"Herkese açık istemcilerin istemci gizli anahtarı yoktur. İstemci kimliği istemci listesinde de bulunur.","sourceRevision":"2efba31a22d8a9141b06a9ab200c1bd9f86353d094fcabbab5e6989c1e9afdd3","reviewed":true},
+      "de": {"text":"Öffentliche Clients haben kein Client-Secret. Die Client-ID ist außerdem in der Client-Liste verfügbar.","sourceRevision":"2efba31a22d8a9141b06a9ab200c1bd9f86353d094fcabbab5e6989c1e9afdd3","reviewed":true},
       "es": {"text":"Los clientes públicos no tienen secreto de cliente. El ID de cliente también está disponible en la lista de clientes.","sourceRevision":"2efba31a22d8a9141b06a9ab200c1bd9f86353d094fcabbab5e6989c1e9afdd3","reviewed":true},
       "pt": {"text":"Clientes públicos não têm segredo do cliente. O ID do cliente também está disponível na lista de clientes.","sourceRevision":"2efba31a22d8a9141b06a9ab200c1bd9f86353d094fcabbab5e6989c1e9afdd3","reviewed":true}
     }
@@ -905,6 +969,7 @@
       "ko": {"text":"Redirect URI는 HTTP 또는 HTTPS를 사용해야 합니다.","sourceRevision":"29696fe359449a96ba54014d47fb0ec2a9d17738683626efed65b2a170b64b40","reviewed":true},
       "fr": {"text":"Les URIs rediriger doivent utiliser HTTP ou HTTPS","sourceRevision":"29696fe359449a96ba54014d47fb0ec2a9d17738683626efed65b2a170b64b40","reviewed":true},
       "tr": {"text":"Yönlendirme URI'leri HTTP veya HTTPS kullanmalıdır","sourceRevision":"29696fe359449a96ba54014d47fb0ec2a9d17738683626efed65b2a170b64b40","reviewed":true},
+      "de": {"text":"Redirect-URIs müssen HTTP oder HTTPS verwenden","sourceRevision":"29696fe359449a96ba54014d47fb0ec2a9d17738683626efed65b2a170b64b40","reviewed":true},
       "es": {"text":"Las URI de redirección deben usar HTTP o HTTPS","sourceRevision":"29696fe359449a96ba54014d47fb0ec2a9d17738683626efed65b2a170b64b40","reviewed":true},
       "pt": {"text":"As URIs de redirecionamento devem usar HTTP ou HTTPS","sourceRevision":"29696fe359449a96ba54014d47fb0ec2a9d17738683626efed65b2a170b64b40","reviewed":true}
     }
@@ -919,6 +984,7 @@
       "ko": {"text":"적어도 하나의 리디렉션 URI를 입력","sourceRevision":"c7cb99c6a80168f9e2566c53e35df7fd96360fa86a160b755933ba6c9a596814","reviewed":true},
       "fr": {"text":"Entrez au moins une URI redirection","sourceRevision":"c7cb99c6a80168f9e2566c53e35df7fd96360fa86a160b755933ba6c9a596814","reviewed":true},
       "tr": {"text":"En az bir yönlendirme URI'si girin","sourceRevision":"c7cb99c6a80168f9e2566c53e35df7fd96360fa86a160b755933ba6c9a596814","reviewed":true},
+      "de": {"text":"Gib mindestens eine Redirect-URI ein","sourceRevision":"c7cb99c6a80168f9e2566c53e35df7fd96360fa86a160b755933ba6c9a596814","reviewed":true},
       "es": {"text":"Introduce al menos una URI de redirección","sourceRevision":"c7cb99c6a80168f9e2566c53e35df7fd96360fa86a160b755933ba6c9a596814","reviewed":true},
       "pt": {"text":"Informe pelo menos uma URI de redirecionamento","sourceRevision":"c7cb99c6a80168f9e2566c53e35df7fd96360fa86a160b755933ba6c9a596814","reviewed":true}
     }
@@ -933,6 +999,7 @@
       "ko": {"text":"Redirect URIs, 라인당 1개","sourceRevision":"2192abeec972255147eb6f6b83fbb0330daceb23057c415293e8aa6cb14ae315","reviewed":true},
       "fr": {"text":"Rediriger les URI, une par ligne","sourceRevision":"2192abeec972255147eb6f6b83fbb0330daceb23057c415293e8aa6cb14ae315","reviewed":true},
       "tr": {"text":"Yönlendirme URI'leri, satır başına bir tane","sourceRevision":"2192abeec972255147eb6f6b83fbb0330daceb23057c415293e8aa6cb14ae315","reviewed":true},
+      "de": {"text":"Redirect-URIs, eine pro Zeile","sourceRevision":"2192abeec972255147eb6f6b83fbb0330daceb23057c415293e8aa6cb14ae315","reviewed":true},
       "es": {"text":"URI de redirección, una por línea","sourceRevision":"2192abeec972255147eb6f6b83fbb0330daceb23057c415293e8aa6cb14ae315","reviewed":true},
       "pt": {"text":"URIs de redirecionamento, uma por linha","sourceRevision":"2192abeec972255147eb6f6b83fbb0330daceb23057c415293e8aa6cb14ae315","reviewed":true}
     }
@@ -947,6 +1014,7 @@
       "ko": {"text":"새로 고침","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "fr": {"text":"Actualiser","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "tr": {"text":"Yenile","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
+      "de": {"text":"Aktualisieren","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "es": {"text":"Actualizar","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "pt": {"text":"Atualizar","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true}
     }
@@ -961,6 +1029,7 @@
       "ko": {"text":"제거","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "fr": {"text":"Retirer","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "tr": {"text":"Kaldır","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
+      "de": {"text":"Entfernen","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "es": {"text":"Quitar","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "pt": {"text":"Remover","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true}
     }
@@ -975,6 +1044,7 @@
       "ko": {"text":"제공자 삭제","sourceRevision":"339b7d96b97e9fe89e26ebc528b7ff194a1c4ecc710a84e36f6099fd264c700b","reviewed":true},
       "fr": {"text":"Supprimer le fournisseur","sourceRevision":"339b7d96b97e9fe89e26ebc528b7ff194a1c4ecc710a84e36f6099fd264c700b","reviewed":true},
       "tr": {"text":"Sağlayıcıyı kaldır","sourceRevision":"339b7d96b97e9fe89e26ebc528b7ff194a1c4ecc710a84e36f6099fd264c700b","reviewed":true},
+      "de": {"text":"Anbieter entfernen","sourceRevision":"339b7d96b97e9fe89e26ebc528b7ff194a1c4ecc710a84e36f6099fd264c700b","reviewed":true},
       "es": {"text":"Quitar proveedor","sourceRevision":"339b7d96b97e9fe89e26ebc528b7ff194a1c4ecc710a84e36f6099fd264c700b","reviewed":true},
       "pt": {"text":"Remover provedor","sourceRevision":"339b7d96b97e9fe89e26ebc528b7ff194a1c4ecc710a84e36f6099fd264c700b","reviewed":true}
     }
@@ -989,6 +1059,7 @@
       "ko": {"text":"설정이 저장될 때 공급자는 제거될 것입니다:","sourceRevision":"f1b87e0eb68709feca3072bc17ca91f5c7ad6d854f48046eacd51e16f0e560ed","reviewed":true},
       "fr": {"text":"Le fournisseur sera supprimé lorsque les paramètres seront sauvegardés :","sourceRevision":"f1b87e0eb68709feca3072bc17ca91f5c7ad6d854f48046eacd51e16f0e560ed","reviewed":true},
       "tr": {"text":"Ayarlar kaydedildiğinde sağlayıcı kaldırılacak:","sourceRevision":"f1b87e0eb68709feca3072bc17ca91f5c7ad6d854f48046eacd51e16f0e560ed","reviewed":true},
+      "de": {"text":"Beim Speichern der Einstellungen wird dieser Anbieter entfernt:","sourceRevision":"f1b87e0eb68709feca3072bc17ca91f5c7ad6d854f48046eacd51e16f0e560ed","reviewed":true},
       "es": {"text":"El proveedor se eliminará al guardar la configuración:","sourceRevision":"f1b87e0eb68709feca3072bc17ca91f5c7ad6d854f48046eacd51e16f0e560ed","reviewed":true},
       "pt": {"text":"O provedor será removido quando as configurações forem salvas:","sourceRevision":"f1b87e0eb68709feca3072bc17ca91f5c7ad6d854f48046eacd51e16f0e560ed","reviewed":true}
     }
@@ -1003,6 +1074,7 @@
       "ko": {"text":"이 OAuth 공급자를 제거?","sourceRevision":"83f5bcb1ee6abea6d1fe949eab5ff64bc3d3e35556a26ada9c232ff0841ec841","reviewed":true},
       "fr": {"text":"Enlever ce fournisseur d’OAuth ?","sourceRevision":"83f5bcb1ee6abea6d1fe949eab5ff64bc3d3e35556a26ada9c232ff0841ec841","reviewed":true},
       "tr": {"text":"Bu OAuth sağlayıcısı kaldırılsın mı?","sourceRevision":"83f5bcb1ee6abea6d1fe949eab5ff64bc3d3e35556a26ada9c232ff0841ec841","reviewed":true},
+      "de": {"text":"Diesen OAuth-Anbieter entfernen?","sourceRevision":"83f5bcb1ee6abea6d1fe949eab5ff64bc3d3e35556a26ada9c232ff0841ec841","reviewed":true},
       "es": {"text":"¿Quitar este proveedor OAuth?","sourceRevision":"83f5bcb1ee6abea6d1fe949eab5ff64bc3d3e35556a26ada9c232ff0841ec841","reviewed":true},
       "pt": {"text":"Remover este provedor OAuth?","sourceRevision":"83f5bcb1ee6abea6d1fe949eab5ff64bc3d3e35556a26ada9c232ff0841ec841","reviewed":true}
     }
@@ -1017,6 +1089,7 @@
       "ko": {"text":"제거 범위","sourceRevision":"f07acca31b22de770fcdc58e4348b621367b1d9773710d577a0bcc3201bc3d82","reviewed":true},
       "fr": {"text":"Supprimer le champ d’application","sourceRevision":"f07acca31b22de770fcdc58e4348b621367b1d9773710d577a0bcc3201bc3d82","reviewed":true},
       "tr": {"text":"Kapsamı kaldır","sourceRevision":"f07acca31b22de770fcdc58e4348b621367b1d9773710d577a0bcc3201bc3d82","reviewed":true},
+      "de": {"text":"Scope entfernen","sourceRevision":"f07acca31b22de770fcdc58e4348b621367b1d9773710d577a0bcc3201bc3d82","reviewed":true},
       "es": {"text":"Quitar ámbito","sourceRevision":"f07acca31b22de770fcdc58e4348b621367b1d9773710d577a0bcc3201bc3d82","reviewed":true},
       "pt": {"text":"Remover escopo","sourceRevision":"f07acca31b22de770fcdc58e4348b621367b1d9773710d577a0bcc3201bc3d82","reviewed":true}
     }
@@ -1031,6 +1104,7 @@
       "ko": {"text":"열쇠를 서명하는 재설정","sourceRevision":"83128d578c305225de0b3303a48454fe33a0f2b5936c7f27b7344ed7a38594ca","reviewed":true},
       "fr": {"text":"Réinitialiser la clé de signature","sourceRevision":"83128d578c305225de0b3303a48454fe33a0f2b5936c7f27b7344ed7a38594ca","reviewed":true},
       "tr": {"text":"İmzalama anahtarını sıfırla","sourceRevision":"83128d578c305225de0b3303a48454fe33a0f2b5936c7f27b7344ed7a38594ca","reviewed":true},
+      "de": {"text":"Signaturschlüssel zurücksetzen","sourceRevision":"83128d578c305225de0b3303a48454fe33a0f2b5936c7f27b7344ed7a38594ca","reviewed":true},
       "es": {"text":"Restablecer clave de firma","sourceRevision":"83128d578c305225de0b3303a48454fe33a0f2b5936c7f27b7344ed7a38594ca","reviewed":true},
       "pt": {"text":"Redefinir chave de assinatura","sourceRevision":"83128d578c305225de0b3303a48454fe33a0f2b5936c7f27b7344ed7a38594ca","reviewed":true}
     }
@@ -1045,6 +1119,7 @@
       "ko": {"text":"모든 OIDC 보조금과 토큰을 복제할 수 없는 서명 키를 대체합니다. 기존 ID 토큰은 회신 할 수 없습니다. 대신 원래 시스템 키를 복원하십시오.","sourceRevision":"dc8a773f317a1c11b935dd6a4ebdbf8eae30dac125ded5e6beac10396a091a33","reviewed":true},
       "fr": {"text":"Remplacer la clé de signature non récupérable et révoquer toutes les subventions et jetons OIDC. Les jetons d’identification existants ne peuvent pas être rappelés. Restaurer la clé système originale si disponible.","sourceRevision":"dc8a773f317a1c11b935dd6a4ebdbf8eae30dac125ded5e6beac10396a091a33","reviewed":true},
       "tr": {"text":"Kurtarılamayan imzalama anahtarını değiştirin ve tüm OIDC yetkilerini ve belirteçlerini iptal edin. Var olan ID belirteçleri geri alınamaz. Mümkünse bunun yerine özgün sistem anahtarını geri yükleyin.","sourceRevision":"dc8a773f317a1c11b935dd6a4ebdbf8eae30dac125ded5e6beac10396a091a33","reviewed":true},
+      "de": {"text":"Ersetzt den nicht wiederherstellbaren Signaturschlüssel und widerruft alle OIDC-Freigaben und Tokens. Bereits ausgestellte ID-Tokens können nicht zurückgerufen werden. Stelle stattdessen den ursprünglichen Systemschlüssel wieder her, sofern vorhanden.","sourceRevision":"dc8a773f317a1c11b935dd6a4ebdbf8eae30dac125ded5e6beac10396a091a33","reviewed":true},
       "es": {"text":"Reemplaza la clave de firma irrecuperable y revoca todas las concesiones y tokens OIDC. Los tokens de ID existentes no se pueden anular. Si está disponible, restaura en su lugar la clave original del sistema.","sourceRevision":"dc8a773f317a1c11b935dd6a4ebdbf8eae30dac125ded5e6beac10396a091a33","reviewed":true},
       "pt": {"text":"Substitui a chave de assinatura irrecuperável e revoga todas as concessões e tokens OIDC. Os ID tokens já emitidos não podem ser cancelados. Restaure a chave original do sistema, se disponível.","sourceRevision":"dc8a773f317a1c11b935dd6a4ebdbf8eae30dac125ded5e6beac10396a091a33","reviewed":true}
     }
@@ -1059,6 +1134,7 @@
       "ko": {"text":"다시 시도","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "fr": {"text":"Réessayer","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "tr": {"text":"Yeniden dene","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
+      "de": {"text":"Erneut versuchen","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "es": {"text":"Reintentar","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
     }
@@ -1073,6 +1149,7 @@
       "ko": {"text":"모든 교부금","sourceRevision":"b1f5bad5fb572b6d013f4fcf80ae94037b2db875d64029430bc042a9a546292f","reviewed":true},
       "fr": {"text":"Révoquer toutes les subventions","sourceRevision":"b1f5bad5fb572b6d013f4fcf80ae94037b2db875d64029430bc042a9a546292f","reviewed":true},
       "tr": {"text":"Tüm yetkileri iptal et","sourceRevision":"b1f5bad5fb572b6d013f4fcf80ae94037b2db875d64029430bc042a9a546292f","reviewed":true},
+      "de": {"text":"Alle Freigaben widerrufen","sourceRevision":"b1f5bad5fb572b6d013f4fcf80ae94037b2db875d64029430bc042a9a546292f","reviewed":true},
       "es": {"text":"Revocar todas las concesiones","sourceRevision":"b1f5bad5fb572b6d013f4fcf80ae94037b2db875d64029430bc042a9a546292f","reviewed":true},
       "pt": {"text":"Revogar todas as concessões","sourceRevision":"b1f5bad5fb572b6d013f4fcf80ae94037b2db875d64029430bc042a9a546292f","reviewed":true}
     }
@@ -1087,6 +1164,7 @@
       "ko": {"text":"부채 지급","sourceRevision":"c05ae846613a49d20f65e1ac5624b75f2035aa875a94ae2ea83341c82e469b61","reviewed":true},
       "fr": {"text":"Prime de révocation","sourceRevision":"c05ae846613a49d20f65e1ac5624b75f2035aa875a94ae2ea83341c82e469b61","reviewed":true},
       "tr": {"text":"Yetkiyi iptal et","sourceRevision":"c05ae846613a49d20f65e1ac5624b75f2035aa875a94ae2ea83341c82e469b61","reviewed":true},
+      "de": {"text":"Freigabe widerrufen","sourceRevision":"c05ae846613a49d20f65e1ac5624b75f2035aa875a94ae2ea83341c82e469b61","reviewed":true},
       "es": {"text":"Revocar concesión","sourceRevision":"c05ae846613a49d20f65e1ac5624b75f2035aa875a94ae2ea83341c82e469b61","reviewed":true},
       "pt": {"text":"Revogar concessão","sourceRevision":"c05ae846613a49d20f65e1ac5624b75f2035aa875a94ae2ea83341c82e469b61","reviewed":true}
     }
@@ -1101,6 +1179,7 @@
       "ko": {"text":"인증 코드, 액세스 토큰 및 새로 고침 토큰을 유효성 검사하고 동의를 제거하십시오. 외부 응용 프로그램에 의해 이미 생성 된 세션은 비공식적입니다.","sourceRevision":"54bbcd3141c4195072580a7f7a37788aa5415c0083e94e15f87f17462e0139e3","reviewed":true},
       "fr": {"text":"Invalider les codes d’autorisation, les jetons d’accès et les jetons de rafraîchissement, et supprimer le consentement. Les sessions déjà créées par l’application externe ne sont pas affectées.","sourceRevision":"54bbcd3141c4195072580a7f7a37788aa5415c0083e94e15f87f17462e0139e3","reviewed":true},
       "tr": {"text":"Yetkilendirme kodlarını, erişim belirteçlerini ve yenileme belirteçlerini geçersiz kılın ve onayı kaldırın. Dış uygulama tarafından zaten oluşturulmuş oturumlar etkilenmez.","sourceRevision":"54bbcd3141c4195072580a7f7a37788aa5415c0083e94e15f87f17462e0139e3","reviewed":true},
+      "de": {"text":"Macht Autorisierungscodes, Zugriffs-Tokens und Refresh-Tokens ungültig und entfernt die Zustimmung. Bereits von der externen Anwendung erstellte Sitzungen bleiben unberührt.","sourceRevision":"54bbcd3141c4195072580a7f7a37788aa5415c0083e94e15f87f17462e0139e3","reviewed":true},
       "es": {"text":"Invalida los códigos de autorización, los tokens de acceso y los tokens de actualización, y elimina el consentimiento. Las sesiones que la aplicación externa ya haya creado no se ven afectadas.","sourceRevision":"54bbcd3141c4195072580a7f7a37788aa5415c0083e94e15f87f17462e0139e3","reviewed":true},
       "pt": {"text":"Invalida códigos de autorização, tokens de acesso e tokens de atualização, e remove o consentimento. As sessões já criadas pelo aplicativo externo não são afetadas.","sourceRevision":"54bbcd3141c4195072580a7f7a37788aa5415c0083e94e15f87f17462e0139e3","reviewed":true}
     }
@@ -1115,6 +1194,7 @@
       "ko": {"text":"비밀 키 재발급","sourceRevision":"a048e7be62d9c1d5681c5af1285cf27c31e1515f424305a04efe396730751465","reviewed":true},
       "fr": {"text":"Secret rotatif","sourceRevision":"a048e7be62d9c1d5681c5af1285cf27c31e1515f424305a04efe396730751465","reviewed":true},
       "tr": {"text":"Gizli anahtarı yenile","sourceRevision":"a048e7be62d9c1d5681c5af1285cf27c31e1515f424305a04efe396730751465","reviewed":true},
+      "de": {"text":"Secret rotieren","sourceRevision":"a048e7be62d9c1d5681c5af1285cf27c31e1515f424305a04efe396730751465","reviewed":true},
       "es": {"text":"Rotar secreto","sourceRevision":"a048e7be62d9c1d5681c5af1285cf27c31e1515f424305a04efe396730751465","reviewed":true},
       "pt": {"text":"Rotacionar segredo","sourceRevision":"a048e7be62d9c1d5681c5af1285cf27c31e1515f424305a04efe396730751465","reviewed":true}
     }
@@ -1129,6 +1209,7 @@
       "ko": {"text":"이전 클라이언트 비밀은 작동 중지합니다.","sourceRevision":"22aa20979063b6ad727a8639446036d1898ab8b618c5c2a37be0c62cc29599d3","reviewed":true},
       "fr": {"text":"Le secret du client précédent cessera de fonctionner.","sourceRevision":"22aa20979063b6ad727a8639446036d1898ab8b618c5c2a37be0c62cc29599d3","reviewed":true},
       "tr": {"text":"Önceki istemci gizli anahtarı çalışmayı durduracak.","sourceRevision":"22aa20979063b6ad727a8639446036d1898ab8b618c5c2a37be0c62cc29599d3","reviewed":true},
+      "de": {"text":"Das bisherige Client-Secret wird sofort ungültig.","sourceRevision":"22aa20979063b6ad727a8639446036d1898ab8b618c5c2a37be0c62cc29599d3","reviewed":true},
       "es": {"text":"El secreto de cliente anterior dejará de funcionar.","sourceRevision":"22aa20979063b6ad727a8639446036d1898ab8b618c5c2a37be0c62cc29599d3","reviewed":true},
       "pt": {"text":"O segredo anterior do cliente deixará de funcionar.","sourceRevision":"22aa20979063b6ad727a8639446036d1898ab8b618c5c2a37be0c62cc29599d3","reviewed":true}
     }
@@ -1143,6 +1224,7 @@
       "ko": {"text":"자전 표시 열쇠","sourceRevision":"dd891c5001a2dad5b2851189ee35fe6362ddda334d0a1a703c2b4f5ff6524a80","reviewed":true},
       "fr": {"text":"Clé de signature tournante","sourceRevision":"dd891c5001a2dad5b2851189ee35fe6362ddda334d0a1a703c2b4f5ff6524a80","reviewed":true},
       "tr": {"text":"İmzalama anahtarını yenile","sourceRevision":"dd891c5001a2dad5b2851189ee35fe6362ddda334d0a1a703c2b4f5ff6524a80","reviewed":true},
+      "de": {"text":"Signaturschlüssel rotieren","sourceRevision":"dd891c5001a2dad5b2851189ee35fe6362ddda334d0a1a703c2b4f5ff6524a80","reviewed":true},
       "es": {"text":"Rotar clave de firma","sourceRevision":"dd891c5001a2dad5b2851189ee35fe6362ddda334d0a1a703c2b4f5ff6524a80","reviewed":true},
       "pt": {"text":"Rotacionar chave de assinatura","sourceRevision":"dd891c5001a2dad5b2851189ee35fe6362ddda334d0a1a703c2b4f5ff6524a80","reviewed":true}
     }
@@ -1157,6 +1239,7 @@
       "ko": {"text":"새로운 ID 토큰은 새로운 서명 키를 사용합니다. 기존의 ID 토큰이 만료될 때까지 오래된 공공 키가 유효하게 유지됩니다. 시스템 비밀 키는 변경되지 않습니다.","sourceRevision":"b0caeed0421579ba3c1f2eb2b2b624d282fe077cbff0602c93e682db75d6c245","reviewed":true},
       "fr": {"text":"Les nouveaux jetons ID utilisent une nouvelle clé de signature. L’ancienne clé publique reste disponible jusqu’à l’expiration des jetons ID existants. La clé secrète système est inchangée.","sourceRevision":"b0caeed0421579ba3c1f2eb2b2b624d282fe077cbff0602c93e682db75d6c245","reviewed":true},
       "tr": {"text":"Yeni ID belirteçleri yeni bir imzalama anahtarı kullanır. Eski ortak anahtar, mevcut ID belirteçleri sona erene kadar kullanılabilir kalır. Sistem gizli anahtarı değişmez.","sourceRevision":"b0caeed0421579ba3c1f2eb2b2b624d282fe077cbff0602c93e682db75d6c245","reviewed":true},
+      "de": {"text":"Neue ID-Tokens verwenden einen neuen Signaturschlüssel. Der alte öffentliche Schlüssel bleibt verfügbar, bis bestehende ID-Tokens abgelaufen sind. Der System-Secret-Schlüssel bleibt unverändert.","sourceRevision":"b0caeed0421579ba3c1f2eb2b2b624d282fe077cbff0602c93e682db75d6c245","reviewed":true},
       "es": {"text":"Los nuevos tokens de ID usarán una nueva clave de firma. La clave pública anterior seguirá disponible hasta que caduquen los tokens de ID existentes. La clave secreta del sistema no cambia.","sourceRevision":"b0caeed0421579ba3c1f2eb2b2b624d282fe077cbff0602c93e682db75d6c245","reviewed":true},
       "pt": {"text":"Novos ID tokens usam uma nova chave de assinatura. A chave pública antiga continua disponível até que os ID tokens existentes expirem. A chave secreta do sistema não muda.","sourceRevision":"b0caeed0421579ba3c1f2eb2b2b624d282fe077cbff0602c93e682db75d6c245","reviewed":true}
     }
@@ -1171,6 +1254,7 @@
       "ko": {"text":"표시 키를 회전?","sourceRevision":"dee8e28fb6d09445f40d3bd5ee2575ef242e4e29765f62b8b39d99998116637f","reviewed":true},
       "fr": {"text":"La clé de signature tournante ?","sourceRevision":"dee8e28fb6d09445f40d3bd5ee2575ef242e4e29765f62b8b39d99998116637f","reviewed":true},
       "tr": {"text":"İmzalama anahtarı yenilensin mi?","sourceRevision":"dee8e28fb6d09445f40d3bd5ee2575ef242e4e29765f62b8b39d99998116637f","reviewed":true},
+      "de": {"text":"Signaturschlüssel rotieren?","sourceRevision":"dee8e28fb6d09445f40d3bd5ee2575ef242e4e29765f62b8b39d99998116637f","reviewed":true},
       "es": {"text":"¿Rotar la clave de firma?","sourceRevision":"dee8e28fb6d09445f40d3bd5ee2575ef242e4e29765f62b8b39d99998116637f","reviewed":true},
       "pt": {"text":"Rotacionar chave de assinatura?","sourceRevision":"dee8e28fb6d09445f40d3bd5ee2575ef242e4e29765f62b8b39d99998116637f","reviewed":true}
     }
@@ -1185,6 +1269,7 @@
       "ko": {"text":"런닝타임","sourceRevision":"61b0d0682287d1d4cec3ca9a4ec04d890523dd647c803a1fd38ed948c1ed4829","reviewed":true},
       "fr": {"text":"Courir","sourceRevision":"61b0d0682287d1d4cec3ca9a4ec04d890523dd647c803a1fd38ed948c1ed4829","reviewed":true},
       "tr": {"text":"Çalışıyor","sourceRevision":"61b0d0682287d1d4cec3ca9a4ec04d890523dd647c803a1fd38ed948c1ed4829","reviewed":true},
+      "de": {"text":"Läuft","sourceRevision":"61b0d0682287d1d4cec3ca9a4ec04d890523dd647c803a1fd38ed948c1ed4829","reviewed":true},
       "es": {"text":"En ejecución","sourceRevision":"61b0d0682287d1d4cec3ca9a4ec04d890523dd647c803a1fd38ed948c1ed4829","reviewed":true},
       "pt": {"text":"Em execução","sourceRevision":"61b0d0682287d1d4cec3ca9a4ec04d890523dd647c803a1fd38ed948c1ed4829","reviewed":true}
     }
@@ -1199,6 +1284,7 @@
       "ko": {"text":"저장","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "fr": {"text":"Enregistrer","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "tr": {"text":"Kaydet","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
+      "de": {"text":"Speichern","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "es": {"text":"Guardar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "pt": {"text":"Salvar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true}
     }
@@ -1213,6 +1299,7 @@
       "ko": {"text":"저장 실패","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true},
       "fr": {"text":"Enregistrer a échoué","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true},
       "tr": {"text":"Kaydetme başarısız","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true},
+      "de": {"text":"Speichern fehlgeschlagen","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true},
       "es": {"text":"Error al guardar","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true},
       "pt": {"text":"Falha ao salvar","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true}
     }
@@ -1227,6 +1314,7 @@
       "ko": {"text":"저장했습니다","sourceRevision":"985cc0bbe42a14fe5b9a5e3eaecc4b197462453385afb30dcc3a2e13f69aca0a","reviewed":true},
       "fr": {"text":"Enregistré","sourceRevision":"985cc0bbe42a14fe5b9a5e3eaecc4b197462453385afb30dcc3a2e13f69aca0a","reviewed":true},
       "tr": {"text":"Kaydedildi","sourceRevision":"985cc0bbe42a14fe5b9a5e3eaecc4b197462453385afb30dcc3a2e13f69aca0a","reviewed":true},
+      "de": {"text":"Gespeichert","sourceRevision":"985cc0bbe42a14fe5b9a5e3eaecc4b197462453385afb30dcc3a2e13f69aca0a","reviewed":true},
       "es": {"text":"Guardado","sourceRevision":"985cc0bbe42a14fe5b9a5e3eaecc4b197462453385afb30dcc3a2e13f69aca0a","reviewed":true},
       "pt": {"text":"Salvo","sourceRevision":"985cc0bbe42a14fe5b9a5e3eaecc4b197462453385afb30dcc3a2e13f69aca0a","reviewed":true}
     }
@@ -1241,6 +1329,7 @@
       "ko": {"text":"저장 중…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "fr": {"text":"Enregistrement…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "tr": {"text":"Kaydediliyor…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
+      "de": {"text":"Wird gespeichert…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "es": {"text":"Guardando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
     }
@@ -1255,6 +1344,7 @@
       "ko": {"text":"범위는 비어있을 수 없습니다 또는 공간 포함.","sourceRevision":"a1cfcb9be3d36fa6b498f5569015be71ecae47eba9dceda07e012a71585981b5","reviewed":true},
       "fr": {"text":"Les champs ne peuvent pas être vides ou contenir des espaces.","sourceRevision":"a1cfcb9be3d36fa6b498f5569015be71ecae47eba9dceda07e012a71585981b5","reviewed":true},
       "tr": {"text":"Kapsamlar boş olamaz veya boşluk içeremez.","sourceRevision":"a1cfcb9be3d36fa6b498f5569015be71ecae47eba9dceda07e012a71585981b5","reviewed":true},
+      "de": {"text":"Scopes dürfen nicht leer sein oder Leerzeichen enthalten.","sourceRevision":"a1cfcb9be3d36fa6b498f5569015be71ecae47eba9dceda07e012a71585981b5","reviewed":true},
       "es": {"text":"Los ámbitos no pueden estar vacíos ni contener espacios.","sourceRevision":"a1cfcb9be3d36fa6b498f5569015be71ecae47eba9dceda07e012a71585981b5","reviewed":true},
       "pt": {"text":"Escopos não podem ficar vazios nem conter espaços.","sourceRevision":"a1cfcb9be3d36fa6b498f5569015be71ecae47eba9dceda07e012a71585981b5","reviewed":true}
     }
@@ -1269,6 +1359,7 @@
       "ko": {"text":"허용 범위","sourceRevision":"93a5cc006ec659ce0e53c0db1729016138d6f721c3a8ab18c7f82911bad09484","reviewed":true},
       "fr": {"text":"Autorisations","sourceRevision":"93a5cc006ec659ce0e53c0db1729016138d6f721c3a8ab18c7f82911bad09484","reviewed":true},
       "tr": {"text":"Kapsamlar","sourceRevision":"93a5cc006ec659ce0e53c0db1729016138d6f721c3a8ab18c7f82911bad09484","reviewed":true},
+      "de": {"text":"Scopes","sourceRevision":"93a5cc006ec659ce0e53c0db1729016138d6f721c3a8ab18c7f82911bad09484","reviewed":true},
       "es": {"text":"Ámbitos","sourceRevision":"93a5cc006ec659ce0e53c0db1729016138d6f721c3a8ab18c7f82911bad09484","reviewed":true},
       "pt": {"text":"Escopos","sourceRevision":"93a5cc006ec659ce0e53c0db1729016138d6f721c3a8ab18c7f82911bad09484","reviewed":true}
     }
@@ -1283,6 +1374,7 @@
       "ko": {"text":"검색","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
       "fr": {"text":"Rechercher","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
       "tr": {"text":"Ara","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
+      "de": {"text":"Suchen","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
       "es": {"text":"Buscar","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
       "pt": {"text":"Pesquisar","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true}
     }
@@ -1297,6 +1389,7 @@
       "ko": {"text":"클라이언트 시크릿 설정됨","sourceRevision":"090f2c6de73de9a40576b254e0184ca02ec78948729395c70ce30eac302d3244","reviewed":true},
       "fr": {"text":"Secret client configuré","sourceRevision":"090f2c6de73de9a40576b254e0184ca02ec78948729395c70ce30eac302d3244","reviewed":true},
       "tr": {"text":"Gizli anahtar yapılandırıldı","sourceRevision":"090f2c6de73de9a40576b254e0184ca02ec78948729395c70ce30eac302d3244","reviewed":true},
+      "de": {"text":"Secret konfiguriert","sourceRevision":"090f2c6de73de9a40576b254e0184ca02ec78948729395c70ce30eac302d3244","reviewed":true},
       "es": {"text":"Secreto configurado","sourceRevision":"090f2c6de73de9a40576b254e0184ca02ec78948729395c70ce30eac302d3244","reviewed":true},
       "pt": {"text":"Segredo configurado","sourceRevision":"090f2c6de73de9a40576b254e0184ca02ec78948729395c70ce30eac302d3244","reviewed":true}
     }
@@ -1311,6 +1404,7 @@
       "ko": {"text":"이 비밀을 지금 복사합니다. 그것은 다시 표시되지 않습니다.","sourceRevision":"df0e35ecb5fc7a59283a19754b416d69d17e31900e2cb3647b9c257c450d3ad2","reviewed":true},
       "fr": {"text":"Recopiez ce secret maintenant. Il ne sera plus montré.","sourceRevision":"df0e35ecb5fc7a59283a19754b416d69d17e31900e2cb3647b9c257c450d3ad2","reviewed":true},
       "tr": {"text":"Bu gizli anahtarı şimdi kopyalayın. Bir daha gösterilmeyecek.","sourceRevision":"df0e35ecb5fc7a59283a19754b416d69d17e31900e2cb3647b9c257c450d3ad2","reviewed":true},
+      "de": {"text":"Kopiere das Secret jetzt. Es wird nach dem Schließen nicht erneut angezeigt.","sourceRevision":"df0e35ecb5fc7a59283a19754b416d69d17e31900e2cb3647b9c257c450d3ad2","reviewed":true},
       "es": {"text":"Copia este secreto ahora. No se volverá a mostrar.","sourceRevision":"df0e35ecb5fc7a59283a19754b416d69d17e31900e2cb3647b9c257c450d3ad2","reviewed":true},
       "pt": {"text":"Copie este segredo agora. Ele não será exibido novamente.","sourceRevision":"df0e35ecb5fc7a59283a19754b416d69d17e31900e2cb3647b9c257c450d3ad2","reviewed":true}
     }
@@ -1325,6 +1419,7 @@
       "ko": {"text":"비밀 누락","sourceRevision":"4eb7e5fe3285c475870b1d1cbf007910304b4c25d069f41e154756b87e063fbb","reviewed":true},
       "fr": {"text":"Secret manquant","sourceRevision":"4eb7e5fe3285c475870b1d1cbf007910304b4c25d069f41e154756b87e063fbb","reviewed":true},
       "tr": {"text":"Gizli anahtar eksik","sourceRevision":"4eb7e5fe3285c475870b1d1cbf007910304b4c25d069f41e154756b87e063fbb","reviewed":true},
+      "de": {"text":"Secret fehlt","sourceRevision":"4eb7e5fe3285c475870b1d1cbf007910304b4c25d069f41e154756b87e063fbb","reviewed":true},
       "es": {"text":"Falta el secreto","sourceRevision":"4eb7e5fe3285c475870b1d1cbf007910304b4c25d069f41e154756b87e063fbb","reviewed":true},
       "pt": {"text":"Segredo ausente","sourceRevision":"4eb7e5fe3285c475870b1d1cbf007910304b4c25d069f41e154756b87e063fbb","reviewed":true}
     }
@@ -1339,6 +1434,7 @@
       "ko": {"text":"고객 자격","sourceRevision":"2c1f9323ddc5987431949df547af02a0af82c8d4d8f34745748c336cea885da9","reviewed":true},
       "fr": {"text":"Pouvoirs des clients","sourceRevision":"2c1f9323ddc5987431949df547af02a0af82c8d4d8f34745748c336cea885da9","reviewed":true},
       "tr": {"text":"İstemci kimlik bilgileri","sourceRevision":"2c1f9323ddc5987431949df547af02a0af82c8d4d8f34745748c336cea885da9","reviewed":true},
+      "de": {"text":"Client-Zugangsdaten","sourceRevision":"2c1f9323ddc5987431949df547af02a0af82c8d4d8f34745748c336cea885da9","reviewed":true},
       "es": {"text":"Credenciales de cliente","sourceRevision":"2c1f9323ddc5987431949df547af02a0af82c8d4d8f34745748c336cea885da9","reviewed":true},
       "pt": {"text":"Credenciais do cliente","sourceRevision":"2c1f9323ddc5987431949df547af02a0af82c8d4d8f34745748c336cea885da9","reviewed":true}
     }
@@ -1353,6 +1449,7 @@
       "ko": {"text":"공급자 상태","sourceRevision":"451db1e88bedf76bdac0477ec0bbe4394d28f843279e202e7f93780a49bb2e1c","reviewed":true},
       "fr": {"text":"État du fournisseur","sourceRevision":"451db1e88bedf76bdac0477ec0bbe4394d28f843279e202e7f93780a49bb2e1c","reviewed":true},
       "tr": {"text":"Sağlayıcı durumu","sourceRevision":"451db1e88bedf76bdac0477ec0bbe4394d28f843279e202e7f93780a49bb2e1c","reviewed":true},
+      "de": {"text":"Anbieterstatus","sourceRevision":"451db1e88bedf76bdac0477ec0bbe4394d28f843279e202e7f93780a49bb2e1c","reviewed":true},
       "es": {"text":"Estado del proveedor","sourceRevision":"451db1e88bedf76bdac0477ec0bbe4394d28f843279e202e7f93780a49bb2e1c","reviewed":true},
       "pt": {"text":"Status do provedor","sourceRevision":"451db1e88bedf76bdac0477ec0bbe4394d28f843279e202e7f93780a49bb2e1c","reviewed":true}
     }
@@ -1367,6 +1464,7 @@
       "ko": {"text":"나는 그것을 저장했다","sourceRevision":"7d743d872e8d353e18b6d36304e238fc2e91aa675b4e8016e55714b8e9373403","reviewed":true},
       "fr": {"text":"Je l’ai stocké.","sourceRevision":"7d743d872e8d353e18b6d36304e238fc2e91aa675b4e8016e55714b8e9373403","reviewed":true},
       "tr": {"text":"Kaydettim","sourceRevision":"7d743d872e8d353e18b6d36304e238fc2e91aa675b4e8016e55714b8e9373403","reviewed":true},
+      "de": {"text":"Ich habe es gespeichert","sourceRevision":"7d743d872e8d353e18b6d36304e238fc2e91aa675b4e8016e55714b8e9373403","reviewed":true},
       "es": {"text":"Ya lo he guardado","sourceRevision":"7d743d872e8d353e18b6d36304e238fc2e91aa675b4e8016e55714b8e9373403","reviewed":true},
       "pt": {"text":"Já armazenei o segredo","sourceRevision":"7d743d872e8d353e18b6d36304e238fc2e91aa675b4e8016e55714b8e9373403","reviewed":true}
     }
@@ -1381,6 +1479,7 @@
       "ko": {"text":"토큰 인증","sourceRevision":"b8fe4058bc47ad870de775e269e18f1776e18d460cc475f4bc8ef871a580b9f2","reviewed":true},
       "fr": {"text":"Authentification symbolique","sourceRevision":"b8fe4058bc47ad870de775e269e18f1776e18d460cc475f4bc8ef871a580b9f2","reviewed":true},
       "tr": {"text":"Belirteç kimlik doğrulaması","sourceRevision":"b8fe4058bc47ad870de775e269e18f1776e18d460cc475f4bc8ef871a580b9f2","reviewed":true},
+      "de": {"text":"Token-Authentifizierung","sourceRevision":"b8fe4058bc47ad870de775e269e18f1776e18d460cc475f4bc8ef871a580b9f2","reviewed":true},
       "es": {"text":"Autenticación por token","sourceRevision":"b8fe4058bc47ad870de775e269e18f1776e18d460cc475f4bc8ef871a580b9f2","reviewed":true},
       "pt": {"text":"Autenticação por token","sourceRevision":"b8fe4058bc47ad870de775e269e18f1776e18d460cc475f4bc8ef871a580b9f2","reviewed":true}
     }
@@ -1395,6 +1494,7 @@
       "ko": {"text":"비밀 유지","sourceRevision":"a30623825202c0eb0b620516b44f55c7be4ee50785f06078cc0221ca0a472036","reviewed":true},
       "fr": {"text":"Garder le secret","sourceRevision":"a30623825202c0eb0b620516b44f55c7be4ee50785f06078cc0221ca0a472036","reviewed":true},
       "tr": {"text":"Gizli anahtarı koru","sourceRevision":"a30623825202c0eb0b620516b44f55c7be4ee50785f06078cc0221ca0a472036","reviewed":true},
+      "de": {"text":"Secret behalten","sourceRevision":"a30623825202c0eb0b620516b44f55c7be4ee50785f06078cc0221ca0a472036","reviewed":true},
       "es": {"text":"Conservar secreto","sourceRevision":"a30623825202c0eb0b620516b44f55c7be4ee50785f06078cc0221ca0a472036","reviewed":true},
       "pt": {"text":"Manter segredo","sourceRevision":"a30623825202c0eb0b620516b44f55c7be4ee50785f06078cc0221ca0a472036","reviewed":true}
     }
@@ -1409,6 +1509,7 @@
       "ko": {"text":"에 의해","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true},
       "fr": {"text":"Mise à jour au","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true},
       "tr": {"text":"Güncellenme zamanı","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true},
+      "de": {"text":"Aktualisiert am","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true},
       "es": {"text":"Actualizado el","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true},
       "pt": {"text":"Atualizado em","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true}
     }
@@ -1423,6 +1524,7 @@
       "ko": {"text":"사용자 ID","sourceRevision":"107957840ef77f095a474d248b55a985370a39fe688b5a49173988dc720794ef","reviewed":true},
       "fr": {"text":"ID utilisateur","sourceRevision":"107957840ef77f095a474d248b55a985370a39fe688b5a49173988dc720794ef","reviewed":true},
       "tr": {"text":"Kullanıcı kimliği","sourceRevision":"107957840ef77f095a474d248b55a985370a39fe688b5a49173988dc720794ef","reviewed":true},
+      "de": {"text":"Benutzer-ID","sourceRevision":"107957840ef77f095a474d248b55a985370a39fe688b5a49173988dc720794ef","reviewed":true},
       "es": {"text":"ID de usuario","sourceRevision":"107957840ef77f095a474d248b55a985370a39fe688b5a49173988dc720794ef","reviewed":true},
       "pt": {"text":"ID do usuário","sourceRevision":"107957840ef77f095a474d248b55a985370a39fe688b5a49173988dc720794ef","reviewed":true}
     }
