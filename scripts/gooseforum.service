@@ -1,0 +1,19 @@
+# Example systemd unit. Install:
+#   sudo cp scripts/gooseforum.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now gooseforum
+# Adjust User and WorkingDirectory; config.toml and storage/ live in WorkingDirectory.
+[Unit]
+Description=GooseForum
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=gooseforum
+WorkingDirectory=/opt/gooseforum
+ExecStart=/opt/gooseforum/gooseforum serve
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
