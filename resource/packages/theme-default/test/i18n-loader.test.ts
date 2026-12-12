@@ -19,6 +19,11 @@ describe("on-demand C translations", () => {
       it: { invalidFile: "Tipo di file non supportato o nome/contenuto non valido.", upload: "Allega un file" },
       ko: { invalidFile: "지원하지 않는 파일 형식이거나 파일 이름 또는 내용이 올바르지 않습니다.", upload: "파일 첨부" },
       fr: { invalidFile: "Format de fichier non pris en charge, ou nom ou contenu du fichier non valide.", upload: "Joindre un fichier" },
+      tr: { invalidFile: "Desteklenmeyen dosya türü veya geçersiz dosya adı/içeriği.", upload: "Ek yükle" },
+      de: { invalidFile: "Dateityp nicht unterstützt oder Dateiname bzw. Inhalt ungültig.", upload: "Anhang hochladen" },
+      es: { invalidFile: "Tipo de archivo no admitido o nombre o contenido no válidos.", upload: "Subir archivo adjunto" },
+      pt: { invalidFile: "Tipo de arquivo não suportado ou nome/conteúdo do arquivo inválido.", upload: "Enviar anexo" },
+      ar: { invalidFile: "نوع الملف غير مدعوم أو اسم الملف أو محتواه غير صالح.", upload: "رفع مرفق" },
     }[locale];
     expect(resources["shared.serverMessages"]).toMatchObject({ "attachment.invalidFile": expected.invalidFile });
     expect(resources["site.publish"]).toMatchObject({ attachmentUpload: expected.upload });

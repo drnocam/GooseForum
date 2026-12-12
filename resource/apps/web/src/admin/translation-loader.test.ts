@@ -22,6 +22,11 @@ describe("on-demand admin translations", () => {
       ru: "Вложения",
       ko: "파일 첨부",
       fr: "Pièces jointes",
+      tr: "Ekler",
+      de: "Anhänge",
+      es: "Archivos adjuntos",
+      pt: "Anexos",
+      ar: "المرفقات",
     }[locale]);
     const { createTrustSettingsText } = await import("./trust-settings-i18n");
     expect(createTrustSettingsText(locale)("orderInvalid", { higher: "H", lower: "L", field: "F" })).not.toMatch(/\{\w+\}/);
