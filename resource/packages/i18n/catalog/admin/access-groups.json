@@ -8,7 +8,8 @@
       "ru": {"text":"Действия","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "ko": {"text":"작업","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "fr": {"text":"Actions","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
-      "tr": {"text":"İşlemler","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
+      "tr": {"text":"İşlemler","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "pt": {"text":"Ações","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
   },
   "active": {
@@ -20,7 +21,8 @@
       "ru": {"text":"Активен","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
       "ko": {"text":"활성","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
       "fr": {"text":"Actif","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
-      "tr": {"text":"Normal","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true}
+      "tr": {"text":"Normal","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
+      "pt": {"text":"Ativo","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true}
     }
   },
   "addMember": {
@@ -32,7 +34,8 @@
       "ru": {"text":"Добавить участника","sourceRevision":"f975438e715d90308a8a4b36236fd826259fe092dd857ef3c20c95dc80c9d23e","reviewed":true},
       "ko": {"text":"회원 추가","sourceRevision":"f975438e715d90308a8a4b36236fd826259fe092dd857ef3c20c95dc80c9d23e","reviewed":true},
       "fr": {"text":"Ajouter un membre","sourceRevision":"f975438e715d90308a8a4b36236fd826259fe092dd857ef3c20c95dc80c9d23e","reviewed":true},
-      "tr": {"text":"Üye ekle","sourceRevision":"f975438e715d90308a8a4b36236fd826259fe092dd857ef3c20c95dc80c9d23e","reviewed":true}
+      "tr": {"text":"Üye ekle","sourceRevision":"f975438e715d90308a8a4b36236fd826259fe092dd857ef3c20c95dc80c9d23e","reviewed":true},
+      "pt": {"text":"Adicionar membro","sourceRevision":"f975438e715d90308a8a4b36236fd826259fe092dd857ef3c20c95dc80c9d23e","reviewed":true}
     }
   },
   "allCategories": {
@@ -45,7 +48,8 @@
       "ru": {"text":"Все категории","sourceRevision":"ad7bc38156b25462a97eafc0d03ee6f5124ab6e83ce148f82963ef70a1d4a03b","reviewed":true},
       "ko": {"text":"모든 카테고리","sourceRevision":"ad7bc38156b25462a97eafc0d03ee6f5124ab6e83ce148f82963ef70a1d4a03b","reviewed":true},
       "fr": {"text":"Toutes les catégories","sourceRevision":"ad7bc38156b25462a97eafc0d03ee6f5124ab6e83ce148f82963ef70a1d4a03b","reviewed":true},
-      "tr": {"text":"Tüm kategoriler","sourceRevision":"ad7bc38156b25462a97eafc0d03ee6f5124ab6e83ce148f82963ef70a1d4a03b","reviewed":true}
+      "tr": {"text":"Tüm kategoriler","sourceRevision":"ad7bc38156b25462a97eafc0d03ee6f5124ab6e83ce148f82963ef70a1d4a03b","reviewed":true},
+      "pt": {"text":"Todas as categorias","sourceRevision":"ad7bc38156b25462a97eafc0d03ee6f5124ab6e83ce148f82963ef70a1d4a03b","reviewed":true}
     }
   },
   "application": {
@@ -57,7 +61,8 @@
       "ru": {"text":"По заявке","sourceRevision":"771f70a7de7ff2969cb64b75411023d151bd151b18ba7d66a8d5ee68ad5aae6b","reviewed":true},
       "ko": {"text":"제품 설명","sourceRevision":"771f70a7de7ff2969cb64b75411023d151bd151b18ba7d66a8d5ee68ad5aae6b","reviewed":true},
       "fr": {"text":"Demande","sourceRevision":"771f70a7de7ff2969cb64b75411023d151bd151b18ba7d66a8d5ee68ad5aae6b","reviewed":true},
-      "tr": {"text":"Katılma başvurusu","sourceRevision":"771f70a7de7ff2969cb64b75411023d151bd151b18ba7d66a8d5ee68ad5aae6b","reviewed":true}
+      "tr": {"text":"Katılma başvurusu","sourceRevision":"771f70a7de7ff2969cb64b75411023d151bd151b18ba7d66a8d5ee68ad5aae6b","reviewed":true},
+      "pt": {"text":"Solicitação de entrada","sourceRevision":"771f70a7de7ff2969cb64b75411023d151bd151b18ba7d66a8d5ee68ad5aae6b","reviewed":true}
     }
   },
   "applicationApproved": {
@@ -69,7 +74,8 @@
       "ru": {"text":"Заявка одобрена","sourceRevision":"b208b4cd6b119c56d1b776e5e7052bc867c68a6c1406214fb7331b8afb44671e","reviewed":true},
       "ko": {"text":"승인되는","sourceRevision":"b208b4cd6b119c56d1b776e5e7052bc867c68a6c1406214fb7331b8afb44671e","reviewed":true},
       "fr": {"text":"Demande approuvée","sourceRevision":"b208b4cd6b119c56d1b776e5e7052bc867c68a6c1406214fb7331b8afb44671e","reviewed":true},
-      "tr": {"text":"Başvuru onaylandı","sourceRevision":"b208b4cd6b119c56d1b776e5e7052bc867c68a6c1406214fb7331b8afb44671e","reviewed":true}
+      "tr": {"text":"Başvuru onaylandı","sourceRevision":"b208b4cd6b119c56d1b776e5e7052bc867c68a6c1406214fb7331b8afb44671e","reviewed":true},
+      "pt": {"text":"Solicitação aprovada","sourceRevision":"b208b4cd6b119c56d1b776e5e7052bc867c68a6c1406214fb7331b8afb44671e","reviewed":true}
     }
   },
   "applicationRejected": {
@@ -81,7 +87,8 @@
       "ru": {"text":"Заявка отклонена","sourceRevision":"89cda8ac5423139fb73495b786315ea548154fc666f2fa82c1c34ce6fd108635","reviewed":true},
       "ko": {"text":"신청 거부","sourceRevision":"89cda8ac5423139fb73495b786315ea548154fc666f2fa82c1c34ce6fd108635","reviewed":true},
       "fr": {"text":"Demande rejetée","sourceRevision":"89cda8ac5423139fb73495b786315ea548154fc666f2fa82c1c34ce6fd108635","reviewed":true},
-      "tr": {"text":"Başvuru reddedildi","sourceRevision":"89cda8ac5423139fb73495b786315ea548154fc666f2fa82c1c34ce6fd108635","reviewed":true}
+      "tr": {"text":"Başvuru reddedildi","sourceRevision":"89cda8ac5423139fb73495b786315ea548154fc666f2fa82c1c34ce6fd108635","reviewed":true},
+      "pt": {"text":"Solicitação recusada","sourceRevision":"89cda8ac5423139fb73495b786315ea548154fc666f2fa82c1c34ce6fd108635","reviewed":true}
     }
   },
   "approve": {
@@ -93,7 +100,8 @@
       "ru": {"text":"Одобрить","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true},
       "ko": {"text":"승인","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true},
       "fr": {"text":"Approuver","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true},
-      "tr": {"text":"Onayla","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true}
+      "tr": {"text":"Onayla","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true},
+      "pt": {"text":"Aprovar","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true}
     }
   },
   "cancel": {
@@ -105,7 +113,8 @@
       "ru": {"text":"Отмена","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "ko": {"text":"취소","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "fr": {"text":"Annuler","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
-      "tr": {"text":"İptal","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true}
+      "tr": {"text":"İptal","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
+      "pt": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true}
     }
   },
   "capability": {
@@ -117,7 +126,8 @@
       "ru": {"text":"Возможность","sourceRevision":"ee65fda6207f60875f72ae5eac85bdf1b2c41ba0de06f6e2a5ac1acbec7cba3e","reviewed":true},
       "ko": {"text":"기능 제품","sourceRevision":"ee65fda6207f60875f72ae5eac85bdf1b2c41ba0de06f6e2a5ac1acbec7cba3e","reviewed":true},
       "fr": {"text":"Capacité","sourceRevision":"ee65fda6207f60875f72ae5eac85bdf1b2c41ba0de06f6e2a5ac1acbec7cba3e","reviewed":true},
-      "tr": {"text":"Yetki düzeyi","sourceRevision":"ee65fda6207f60875f72ae5eac85bdf1b2c41ba0de06f6e2a5ac1acbec7cba3e","reviewed":true}
+      "tr": {"text":"Yetki düzeyi","sourceRevision":"ee65fda6207f60875f72ae5eac85bdf1b2c41ba0de06f6e2a5ac1acbec7cba3e","reviewed":true},
+      "pt": {"text":"Nível de permissão","sourceRevision":"ee65fda6207f60875f72ae5eac85bdf1b2c41ba0de06f6e2a5ac1acbec7cba3e","reviewed":true}
     }
   },
   "category": {
@@ -129,7 +139,8 @@
       "ru": {"text":"Категория","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true},
       "ko": {"text":"분류","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true},
       "fr": {"text":"Catégorie","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true},
-      "tr": {"text":"Kategori","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true}
+      "tr": {"text":"Kategori","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true},
+      "pt": {"text":"Categoria","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true}
     }
   },
   "categoryPermissions": {
@@ -141,7 +152,8 @@
       "ru": {"text":"Права по категориям","sourceRevision":"1731ec1388d08e91c5d9b4e37bd98f72f07952ecfffa0c5e4c6d0921d917cfb6","reviewed":true},
       "ko": {"text":"분류 권한","sourceRevision":"1731ec1388d08e91c5d9b4e37bd98f72f07952ecfffa0c5e4c6d0921d917cfb6","reviewed":true},
       "fr": {"text":"Autorisations de catégorie","sourceRevision":"1731ec1388d08e91c5d9b4e37bd98f72f07952ecfffa0c5e4c6d0921d917cfb6","reviewed":true},
-      "tr": {"text":"Kategori yetkileri","sourceRevision":"1731ec1388d08e91c5d9b4e37bd98f72f07952ecfffa0c5e4c6d0921d917cfb6","reviewed":true}
+      "tr": {"text":"Kategori yetkileri","sourceRevision":"1731ec1388d08e91c5d9b4e37bd98f72f07952ecfffa0c5e4c6d0921d917cfb6","reviewed":true},
+      "pt": {"text":"Permissões de categoria","sourceRevision":"1731ec1388d08e91c5d9b4e37bd98f72f07952ecfffa0c5e4c6d0921d917cfb6","reviewed":true}
     }
   },
   "categoryVisibility": {
@@ -154,7 +166,8 @@
       "ru": {"text":"Видимость категории","sourceRevision":"769c06e1e498c80cc86f6a9f492c5944a486eb3ae220d8407b0f8dca970f776f","reviewed":true},
       "ko": {"text":"카테고리 공개 범위","sourceRevision":"769c06e1e498c80cc86f6a9f492c5944a486eb3ae220d8407b0f8dca970f776f","reviewed":true},
       "fr": {"text":"Visibilité de la catégorie","sourceRevision":"769c06e1e498c80cc86f6a9f492c5944a486eb3ae220d8407b0f8dca970f776f","reviewed":true},
-      "tr": {"text":"Kategori görünürlüğü","sourceRevision":"769c06e1e498c80cc86f6a9f492c5944a486eb3ae220d8407b0f8dca970f776f","reviewed":true}
+      "tr": {"text":"Kategori görünürlüğü","sourceRevision":"769c06e1e498c80cc86f6a9f492c5944a486eb3ae220d8407b0f8dca970f776f","reviewed":true},
+      "pt": {"text":"Visibilidade da categoria","sourceRevision":"769c06e1e498c80cc86f6a9f492c5944a486eb3ae220d8407b0f8dca970f776f","reviewed":true}
     }
   },
   "communityLeaderAndAbove": {
@@ -166,7 +179,8 @@
       "ru": {"text":"Лидер сообщества и выше","sourceRevision":"560f7562b0a7a9ffeca70089c10374c6192a870c7b4aa1d5af263473ab7b212b","reviewed":true},
       "ko": {"text":"커뮤니티 리더 및 위","sourceRevision":"560f7562b0a7a9ffeca70089c10374c6192a870c7b4aa1d5af263473ab7b212b","reviewed":true},
       "fr": {"text":"Leader communautaire et au-dessus","sourceRevision":"560f7562b0a7a9ffeca70089c10374c6192a870c7b4aa1d5af263473ab7b212b","reviewed":true},
-      "tr": {"text":"Topluluk lideri ve üstü","sourceRevision":"560f7562b0a7a9ffeca70089c10374c6192a870c7b4aa1d5af263473ab7b212b","reviewed":true}
+      "tr": {"text":"Topluluk lideri ve üstü","sourceRevision":"560f7562b0a7a9ffeca70089c10374c6192a870c7b4aa1d5af263473ab7b212b","reviewed":true},
+      "pt": {"text":"Líder da comunidade e acima","sourceRevision":"560f7562b0a7a9ffeca70089c10374c6192a870c7b4aa1d5af263473ab7b212b","reviewed":true}
     }
   },
   "create": {
@@ -178,7 +192,8 @@
       "ru": {"text":"Новая группа","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true},
       "ko": {"text":"새로운 그룹","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true},
       "fr": {"text":"Nouveau groupe","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true},
-      "tr": {"text":"Yeni grup","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true}
+      "tr": {"text":"Yeni grup","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true},
+      "pt": {"text":"Novo grupo","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true}
     }
   },
   "createGroup": {
@@ -190,7 +205,8 @@
       "ru": {"text":"Создать группу доступа","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true},
       "ko": {"text":"접속 그룹 만들기","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true},
       "fr": {"text":"Créer un groupe d’accès","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true},
-      "tr": {"text":"Erişim grubu oluştur","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true}
+      "tr": {"text":"Erişim grubu oluştur","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true},
+      "pt": {"text":"Criar grupo de acesso","sourceRevision":"a16a909d4e6ad1254f4a7dd44445a7861f253c3a903ff94a20bf44cd2919cbed","reviewed":true}
     }
   },
   "createTopics": {
@@ -202,7 +218,8 @@
       "ru": {"text":"Создание тем","sourceRevision":"eb3df7b924319a1cc82786784318e92ca6b03bdc3bed94428202ef99b8bccbac","reviewed":true},
       "ko": {"text":"글 쓰기","sourceRevision":"eb3df7b924319a1cc82786784318e92ca6b03bdc3bed94428202ef99b8bccbac","reviewed":true},
       "fr": {"text":"Créer des sujets","sourceRevision":"eb3df7b924319a1cc82786784318e92ca6b03bdc3bed94428202ef99b8bccbac","reviewed":true},
-      "tr": {"text":"Konu oluşturma","sourceRevision":"eb3df7b924319a1cc82786784318e92ca6b03bdc3bed94428202ef99b8bccbac","reviewed":true}
+      "tr": {"text":"Konu oluşturma","sourceRevision":"eb3df7b924319a1cc82786784318e92ca6b03bdc3bed94428202ef99b8bccbac","reviewed":true},
+      "pt": {"text":"Criar tópicos","sourceRevision":"eb3df7b924319a1cc82786784318e92ca6b03bdc3bed94428202ef99b8bccbac","reviewed":true}
     }
   },
   "customGroups": {
@@ -215,7 +232,8 @@
       "ru": {"text":"Пользовательские группы","sourceRevision":"abdd5035a4d64de01f003e413f9c1d80f6d74065c15b517a5e4d8cb9504722aa","reviewed":true},
       "ko": {"text":"사용자 지정 그룹","sourceRevision":"abdd5035a4d64de01f003e413f9c1d80f6d74065c15b517a5e4d8cb9504722aa","reviewed":true},
       "fr": {"text":"Groupes personnalisés","sourceRevision":"abdd5035a4d64de01f003e413f9c1d80f6d74065c15b517a5e4d8cb9504722aa","reviewed":true},
-      "tr": {"text":"Özel gruplar","sourceRevision":"abdd5035a4d64de01f003e413f9c1d80f6d74065c15b517a5e4d8cb9504722aa","reviewed":true}
+      "tr": {"text":"Özel gruplar","sourceRevision":"abdd5035a4d64de01f003e413f9c1d80f6d74065c15b517a5e4d8cb9504722aa","reviewed":true},
+      "pt": {"text":"Grupos personalizados","sourceRevision":"abdd5035a4d64de01f003e413f9c1d80f6d74065c15b517a5e4d8cb9504722aa","reviewed":true}
     }
   },
   "delete": {
@@ -227,7 +245,8 @@
       "ru": {"text":"Удалить","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "ko": {"text":"삭제","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "fr": {"text":"Supprimer","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
-      "tr": {"text":"Sil","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true}
+      "tr": {"text":"Sil","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
+      "pt": {"text":"Excluir","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true}
     }
   },
   "deleteFailed": {
@@ -239,7 +258,8 @@
       "ru": {"text":"Не удалось удалить","sourceRevision":"2a60fb92d5ef35737881c51ba0d4fd66ee5736e2e3b14b2ac8ed0ddf82844404","reviewed":true},
       "ko": {"text":"삭제 실패","sourceRevision":"2a60fb92d5ef35737881c51ba0d4fd66ee5736e2e3b14b2ac8ed0ddf82844404","reviewed":true},
       "fr": {"text":"Supprime l’échec","sourceRevision":"2a60fb92d5ef35737881c51ba0d4fd66ee5736e2e3b14b2ac8ed0ddf82844404","reviewed":true},
-      "tr": {"text":"Silme başarısız","sourceRevision":"2a60fb92d5ef35737881c51ba0d4fd66ee5736e2e3b14b2ac8ed0ddf82844404","reviewed":true}
+      "tr": {"text":"Silme başarısız","sourceRevision":"2a60fb92d5ef35737881c51ba0d4fd66ee5736e2e3b14b2ac8ed0ddf82844404","reviewed":true},
+      "pt": {"text":"Falha ao excluir","sourceRevision":"2a60fb92d5ef35737881c51ba0d4fd66ee5736e2e3b14b2ac8ed0ddf82844404","reviewed":true}
     }
   },
   "deleteGroupConfirm": {
@@ -251,7 +271,8 @@
       "ru": {"text":"Удалить эту группу доступа? Все выданные права и членства будут удалены.","sourceRevision":"125e7508c63da68a5ff74602e331735581c73b2e16ca5165ffd436dcdc8caead","reviewed":true},
       "ko": {"text":"이 액세스 그룹을 삭제? 그것의 보조금 및 회원은 제거됩니다.","sourceRevision":"125e7508c63da68a5ff74602e331735581c73b2e16ca5165ffd436dcdc8caead","reviewed":true},
       "fr": {"text":"Supprimer ce groupe d’accès ? Ses subventions et ses adhésions seront supprimées.","sourceRevision":"125e7508c63da68a5ff74602e331735581c73b2e16ca5165ffd436dcdc8caead","reviewed":true},
-      "tr": {"text":"Bu erişim grubu silinsin mi? Bu gruba ait yetkiler ve üyelikler de kaldırılacak.","sourceRevision":"125e7508c63da68a5ff74602e331735581c73b2e16ca5165ffd436dcdc8caead","reviewed":true}
+      "tr": {"text":"Bu erişim grubu silinsin mi? Bu gruba ait yetkiler ve üyelikler de kaldırılacak.","sourceRevision":"125e7508c63da68a5ff74602e331735581c73b2e16ca5165ffd436dcdc8caead","reviewed":true},
+      "pt": {"text":"Excluir este grupo de acesso? As concessões e as participações também serão removidas.","sourceRevision":"125e7508c63da68a5ff74602e331735581c73b2e16ca5165ffd436dcdc8caead","reviewed":true}
     }
   },
   "deleteGroupTitle": {
@@ -263,7 +284,8 @@
       "ru": {"text":"Удалить группу доступа","sourceRevision":"f05cae014ab014e187dad17669cd5526060ea4a67b1cc67bdcadc35163e66698","reviewed":true},
       "ko": {"text":"액세스 그룹 삭제","sourceRevision":"f05cae014ab014e187dad17669cd5526060ea4a67b1cc67bdcadc35163e66698","reviewed":true},
       "fr": {"text":"Supprimer le groupe d’accès","sourceRevision":"f05cae014ab014e187dad17669cd5526060ea4a67b1cc67bdcadc35163e66698","reviewed":true},
-      "tr": {"text":"Erişim grubunu sil","sourceRevision":"f05cae014ab014e187dad17669cd5526060ea4a67b1cc67bdcadc35163e66698","reviewed":true}
+      "tr": {"text":"Erişim grubunu sil","sourceRevision":"f05cae014ab014e187dad17669cd5526060ea4a67b1cc67bdcadc35163e66698","reviewed":true},
+      "pt": {"text":"Excluir grupo de acesso","sourceRevision":"f05cae014ab014e187dad17669cd5526060ea4a67b1cc67bdcadc35163e66698","reviewed":true}
     }
   },
   "description": {
@@ -275,7 +297,8 @@
       "ru": {"text":"Управляйте видимостью категорий и членством с помощью переиспользуемых групп.","sourceRevision":"a1e55904c98e644579a4d99c927194e598a0218ba8ff22ed7e176b3c71c922a4","reviewed":true},
       "ko": {"text":"Reusable 그룹과 함께 분류 가시성 및 회원을 제어하십시오.","sourceRevision":"a1e55904c98e644579a4d99c927194e598a0218ba8ff22ed7e176b3c71c922a4","reviewed":true},
       "fr": {"text":"Visibilité de la catégorie de contrôle et adhésion à des groupes réutilisables.","sourceRevision":"a1e55904c98e644579a4d99c927194e598a0218ba8ff22ed7e176b3c71c922a4","reviewed":true},
-      "tr": {"text":"Yeniden kullanılabilir kullanıcı grupları ile kategori görünürlüğünü ve üyeleri yönetin.","sourceRevision":"a1e55904c98e644579a4d99c927194e598a0218ba8ff22ed7e176b3c71c922a4","reviewed":true}
+      "tr": {"text":"Yeniden kullanılabilir kullanıcı grupları ile kategori görünürlüğünü ve üyeleri yönetin.","sourceRevision":"a1e55904c98e644579a4d99c927194e598a0218ba8ff22ed7e176b3c71c922a4","reviewed":true},
+      "pt": {"text":"Controle a visibilidade das categorias e os membros por meio de grupos reutilizáveis.","sourceRevision":"a1e55904c98e644579a4d99c927194e598a0218ba8ff22ed7e176b3c71c922a4","reviewed":true}
     }
   },
   "disabled": {
@@ -287,7 +310,8 @@
       "ru": {"text":"Отключена","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true},
       "ko": {"text":"비활성","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true},
       "fr": {"text":"Désactivé","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true},
-      "tr": {"text":"Devre dışı","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true}
+      "tr": {"text":"Devre dışı","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true},
+      "pt": {"text":"Desativar","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true}
     }
   },
   "edit": {
@@ -299,7 +323,8 @@
       "ru": {"text":"Редактировать","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "ko": {"text":"편집","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "fr": {"text":"Modifier","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
-      "tr": {"text":"Düzenle","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true}
+      "tr": {"text":"Düzenle","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
+      "pt": {"text":"Editar","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true}
     }
   },
   "editGroup": {
@@ -311,7 +336,8 @@
       "ru": {"text":"Редактировать группу доступа","sourceRevision":"3897d4f607f21bd82ef7cdce6f97183f56f4c32a8713d6f018cc38fd06f13367","reviewed":true},
       "ko": {"text":"액세스 그룹 편집","sourceRevision":"3897d4f607f21bd82ef7cdce6f97183f56f4c32a8713d6f018cc38fd06f13367","reviewed":true},
       "fr": {"text":"Modifier le groupe d’accès","sourceRevision":"3897d4f607f21bd82ef7cdce6f97183f56f4c32a8713d6f018cc38fd06f13367","reviewed":true},
-      "tr": {"text":"Erişim grubunu düzenle","sourceRevision":"3897d4f607f21bd82ef7cdce6f97183f56f4c32a8713d6f018cc38fd06f13367","reviewed":true}
+      "tr": {"text":"Erişim grubunu düzenle","sourceRevision":"3897d4f607f21bd82ef7cdce6f97183f56f4c32a8713d6f018cc38fd06f13367","reviewed":true},
+      "pt": {"text":"Editar grupo de acesso","sourceRevision":"3897d4f607f21bd82ef7cdce6f97183f56f4c32a8713d6f018cc38fd06f13367","reviewed":true}
     }
   },
   "enabled": {
@@ -323,7 +349,8 @@
       "ru": {"text":"Включена","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "ko": {"text":"활성","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "fr": {"text":"Activé","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
-      "tr": {"text":"Etkin","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true}
+      "tr": {"text":"Etkin","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
+      "pt": {"text":"Ativar","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true}
     }
   },
   "enabledHint": {
@@ -335,7 +362,8 @@
       "ru": {"text":"Отключённые группы больше не предоставляют доступ.","sourceRevision":"0ef5f12ba02e29320b706bee6ab1a0f6ebae3dc69d842005527f129b64a1d590","reviewed":true},
       "ko": {"text":"장애인 그룹은 더 이상 보조금 액세스를 부여하지 않습니다.","sourceRevision":"0ef5f12ba02e29320b706bee6ab1a0f6ebae3dc69d842005527f129b64a1d590","reviewed":true},
       "fr": {"text":"Les groupes handicapés n’accordent plus d’accès.","sourceRevision":"0ef5f12ba02e29320b706bee6ab1a0f6ebae3dc69d842005527f129b64a1d590","reviewed":true},
-      "tr": {"text":"Devre dışı bırakılan gruplar artık erişim vermez.","sourceRevision":"0ef5f12ba02e29320b706bee6ab1a0f6ebae3dc69d842005527f129b64a1d590","reviewed":true}
+      "tr": {"text":"Devre dışı bırakılan gruplar artık erişim vermez.","sourceRevision":"0ef5f12ba02e29320b706bee6ab1a0f6ebae3dc69d842005527f129b64a1d590","reviewed":true},
+      "pt": {"text":"Grupos desativados não concedem mais acesso.","sourceRevision":"0ef5f12ba02e29320b706bee6ab1a0f6ebae3dc69d842005527f129b64a1d590","reviewed":true}
     }
   },
   "grantCount": {
@@ -347,7 +375,8 @@
       "ru": {"text":"выданных прав по категориям","sourceRevision":"785aeeb034ddb162e0c92e48240bd0661cdbcc269c85cc9f1bcc61e1c1d95f9a","reviewed":true},
       "ko": {"text":"분류 교부금","sourceRevision":"785aeeb034ddb162e0c92e48240bd0661cdbcc269c85cc9f1bcc61e1c1d95f9a","reviewed":true},
       "fr": {"text":"subventions de catégorie","sourceRevision":"785aeeb034ddb162e0c92e48240bd0661cdbcc269c85cc9f1bcc61e1c1d95f9a","reviewed":true},
-      "tr": {"text":"kategori yetkisi","sourceRevision":"785aeeb034ddb162e0c92e48240bd0661cdbcc269c85cc9f1bcc61e1c1d95f9a","reviewed":true}
+      "tr": {"text":"kategori yetkisi","sourceRevision":"785aeeb034ddb162e0c92e48240bd0661cdbcc269c85cc9f1bcc61e1c1d95f9a","reviewed":true},
+      "pt": {"text":"concessões de categoria","sourceRevision":"785aeeb034ddb162e0c92e48240bd0661cdbcc269c85cc9f1bcc61e1c1d95f9a","reviewed":true}
     }
   },
   "grantedCategories": {
@@ -360,7 +389,8 @@
       "ru": {"text":"Категории с разрешением","sourceRevision":"2ae30eb9d9943ec4307dee01934996be1257729f678ed7b51f07f2e6142d6daf","reviewed":true},
       "ko": {"text":"권한이 부여된 카테고리","sourceRevision":"2ae30eb9d9943ec4307dee01934996be1257729f678ed7b51f07f2e6142d6daf","reviewed":true},
       "fr": {"text":"Catégories autorisées","sourceRevision":"2ae30eb9d9943ec4307dee01934996be1257729f678ed7b51f07f2e6142d6daf","reviewed":true},
-      "tr": {"text":"Yetkilendirilen kategoriler","sourceRevision":"2ae30eb9d9943ec4307dee01934996be1257729f678ed7b51f07f2e6142d6daf","reviewed":true}
+      "tr": {"text":"Yetkilendirilen kategoriler","sourceRevision":"2ae30eb9d9943ec4307dee01934996be1257729f678ed7b51f07f2e6142d6daf","reviewed":true},
+      "pt": {"text":"Categorias concedidas","sourceRevision":"2ae30eb9d9943ec4307dee01934996be1257729f678ed7b51f07f2e6142d6daf","reviewed":true}
     }
   },
   "groupDeleted": {
@@ -372,7 +402,8 @@
       "ru": {"text":"Группа доступа удалена","sourceRevision":"df901fa83e89f003b59f1cfefa2f6ac017b7c161cdc5452eba37a783c4f2021d","reviewed":true},
       "ko": {"text":"Access 그룹 삭제","sourceRevision":"df901fa83e89f003b59f1cfefa2f6ac017b7c161cdc5452eba37a783c4f2021d","reviewed":true},
       "fr": {"text":"Groupe d’accès supprimé","sourceRevision":"df901fa83e89f003b59f1cfefa2f6ac017b7c161cdc5452eba37a783c4f2021d","reviewed":true},
-      "tr": {"text":"Erişim grubu silindi","sourceRevision":"df901fa83e89f003b59f1cfefa2f6ac017b7c161cdc5452eba37a783c4f2021d","reviewed":true}
+      "tr": {"text":"Erişim grubu silindi","sourceRevision":"df901fa83e89f003b59f1cfefa2f6ac017b7c161cdc5452eba37a783c4f2021d","reviewed":true},
+      "pt": {"text":"Grupo de acesso excluído","sourceRevision":"df901fa83e89f003b59f1cfefa2f6ac017b7c161cdc5452eba37a783c4f2021d","reviewed":true}
     }
   },
   "groupFormHint": {
@@ -384,7 +415,8 @@
       "ru": {"text":"Выберите, как пользователи могут попасть в эту группу.","sourceRevision":"da4bc54abf2e9c68813fa1bbf63e9689fc028e40ed4023d7bd0eea2ce8d9c004","reviewed":true},
       "ko": {"text":"사용자가 이 그룹에 가입하는 방식을 선택하세요.","sourceRevision":"da4bc54abf2e9c68813fa1bbf63e9689fc028e40ed4023d7bd0eea2ce8d9c004","reviewed":true},
       "fr": {"text":"Choisissez comment les utilisateurs peuvent rejoindre ce groupe.","sourceRevision":"da4bc54abf2e9c68813fa1bbf63e9689fc028e40ed4023d7bd0eea2ce8d9c004","reviewed":true},
-      "tr": {"text":"Kullanıcıların bu gruba nasıl katılacağını seçin.","sourceRevision":"da4bc54abf2e9c68813fa1bbf63e9689fc028e40ed4023d7bd0eea2ce8d9c004","reviewed":true}
+      "tr": {"text":"Kullanıcıların bu gruba nasıl katılacağını seçin.","sourceRevision":"da4bc54abf2e9c68813fa1bbf63e9689fc028e40ed4023d7bd0eea2ce8d9c004","reviewed":true},
+      "pt": {"text":"Defina como os usuários entram neste grupo.","sourceRevision":"da4bc54abf2e9c68813fa1bbf63e9689fc028e40ed4023d7bd0eea2ce8d9c004","reviewed":true}
     }
   },
   "groupGrant": {
@@ -397,7 +429,8 @@
       "ru": {"text":"Разрешение группы","sourceRevision":"61f565c9f1ea55c876536bfd5572ae1df7c7a1b8fd53ada794a6e80735f376dd","reviewed":true},
       "ko": {"text":"그룹 권한","sourceRevision":"61f565c9f1ea55c876536bfd5572ae1df7c7a1b8fd53ada794a6e80735f376dd","reviewed":true},
       "fr": {"text":"Droit accordé au groupe","sourceRevision":"61f565c9f1ea55c876536bfd5572ae1df7c7a1b8fd53ada794a6e80735f376dd","reviewed":true},
-      "tr": {"text":"Grup yetkisi","sourceRevision":"61f565c9f1ea55c876536bfd5572ae1df7c7a1b8fd53ada794a6e80735f376dd","reviewed":true}
+      "tr": {"text":"Grup yetkisi","sourceRevision":"61f565c9f1ea55c876536bfd5572ae1df7c7a1b8fd53ada794a6e80735f376dd","reviewed":true},
+      "pt": {"text":"Concessão do grupo","sourceRevision":"61f565c9f1ea55c876536bfd5572ae1df7c7a1b8fd53ada794a6e80735f376dd","reviewed":true}
     }
   },
   "groupName": {
@@ -409,7 +442,8 @@
       "ru": {"text":"Название группы","sourceRevision":"2a2e867fc3a8b546cf598f0d0dbc66cb9959eb6b5506d02376e6cec97316356d","reviewed":true},
       "ko": {"text":"그룹 이름","sourceRevision":"2a2e867fc3a8b546cf598f0d0dbc66cb9959eb6b5506d02376e6cec97316356d","reviewed":true},
       "fr": {"text":"Nom du groupe","sourceRevision":"2a2e867fc3a8b546cf598f0d0dbc66cb9959eb6b5506d02376e6cec97316356d","reviewed":true},
-      "tr": {"text":"Erişim grubu adı","sourceRevision":"2a2e867fc3a8b546cf598f0d0dbc66cb9959eb6b5506d02376e6cec97316356d","reviewed":true}
+      "tr": {"text":"Erişim grubu adı","sourceRevision":"2a2e867fc3a8b546cf598f0d0dbc66cb9959eb6b5506d02376e6cec97316356d","reviewed":true},
+      "pt": {"text":"Nome do grupo de acesso","sourceRevision":"2a2e867fc3a8b546cf598f0d0dbc66cb9959eb6b5506d02376e6cec97316356d","reviewed":true}
     }
   },
   "groupNamePlaceholder": {
@@ -421,7 +455,8 @@
       "ru": {"text":"Например: Основные участники","sourceRevision":"39ac26cbf9aac01f2ba6f51271e6be90ae9c09c31d33ae0ea3642a15a2397b1f","reviewed":true},
       "ko": {"text":"예를 들면: 핵심 일원","sourceRevision":"39ac26cbf9aac01f2ba6f51271e6be90ae9c09c31d33ae0ea3642a15a2397b1f","reviewed":true},
       "fr": {"text":"Par exemple : Membres principaux","sourceRevision":"39ac26cbf9aac01f2ba6f51271e6be90ae9c09c31d33ae0ea3642a15a2397b1f","reviewed":true},
-      "tr": {"text":"Örneğin: Çekirdek üyeler","sourceRevision":"39ac26cbf9aac01f2ba6f51271e6be90ae9c09c31d33ae0ea3642a15a2397b1f","reviewed":true}
+      "tr": {"text":"Örneğin: Çekirdek üyeler","sourceRevision":"39ac26cbf9aac01f2ba6f51271e6be90ae9c09c31d33ae0ea3642a15a2397b1f","reviewed":true},
+      "pt": {"text":"Por exemplo: Membros principais","sourceRevision":"39ac26cbf9aac01f2ba6f51271e6be90ae9c09c31d33ae0ea3642a15a2397b1f","reviewed":true}
     }
   },
   "groupNameRequired": {
@@ -433,7 +468,8 @@
       "ru": {"text":"Введите название группы","sourceRevision":"5ec29abf15261e5b469534bbc88cedf4fda7246c906b801056881f50a2d4bd05","reviewed":true},
       "ko": {"text":"그룹 이름 입력","sourceRevision":"5ec29abf15261e5b469534bbc88cedf4fda7246c906b801056881f50a2d4bd05","reviewed":true},
       "fr": {"text":"Saisissez un nom de groupe","sourceRevision":"5ec29abf15261e5b469534bbc88cedf4fda7246c906b801056881f50a2d4bd05","reviewed":true},
-      "tr": {"text":"Lütfen bir grup adı girin","sourceRevision":"5ec29abf15261e5b469534bbc88cedf4fda7246c906b801056881f50a2d4bd05","reviewed":true}
+      "tr": {"text":"Lütfen bir grup adı girin","sourceRevision":"5ec29abf15261e5b469534bbc88cedf4fda7246c906b801056881f50a2d4bd05","reviewed":true},
+      "pt": {"text":"Digite o nome do grupo","sourceRevision":"5ec29abf15261e5b469534bbc88cedf4fda7246c906b801056881f50a2d4bd05","reviewed":true}
     }
   },
   "groupSaved": {
@@ -445,7 +481,8 @@
       "ru": {"text":"Группа доступа сохранена","sourceRevision":"f2c842878f23ac2fd1af3b9aac1eeebde9a9b10ec96aa893b09888ac801a39d0","reviewed":true},
       "ko": {"text":"액세스 그룹 저장된","sourceRevision":"f2c842878f23ac2fd1af3b9aac1eeebde9a9b10ec96aa893b09888ac801a39d0","reviewed":true},
       "fr": {"text":"Groupe d’accès sauvegardé","sourceRevision":"f2c842878f23ac2fd1af3b9aac1eeebde9a9b10ec96aa893b09888ac801a39d0","reviewed":true},
-      "tr": {"text":"Erişim grubu kaydedildi","sourceRevision":"f2c842878f23ac2fd1af3b9aac1eeebde9a9b10ec96aa893b09888ac801a39d0","reviewed":true}
+      "tr": {"text":"Erişim grubu kaydedildi","sourceRevision":"f2c842878f23ac2fd1af3b9aac1eeebde9a9b10ec96aa893b09888ac801a39d0","reviewed":true},
+      "pt": {"text":"Grupo de acesso salvo","sourceRevision":"f2c842878f23ac2fd1af3b9aac1eeebde9a9b10ec96aa893b09888ac801a39d0","reviewed":true}
     }
   },
   "groups": {
@@ -457,7 +494,8 @@
       "ru": {"text":"Группы","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
       "ko": {"text":"그룹 :","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
       "fr": {"text":"Groupes","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
-      "tr": {"text":"Erişim grupları","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true}
+      "tr": {"text":"Erişim grupları","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
+      "pt": {"text":"Grupos de acesso","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true}
     }
   },
   "inviteOnly": {
@@ -469,7 +507,8 @@
       "ru": {"text":"Только по приглашению","sourceRevision":"b2654e9dc19bc55c74034d19b9a5a7a970507d6c19cddd99ccc52e3dfdc5ac84","reviewed":true},
       "ko": {"text":"초대 전용","sourceRevision":"b2654e9dc19bc55c74034d19b9a5a7a970507d6c19cddd99ccc52e3dfdc5ac84","reviewed":true},
       "fr": {"text":"Sur invitation","sourceRevision":"b2654e9dc19bc55c74034d19b9a5a7a970507d6c19cddd99ccc52e3dfdc5ac84","reviewed":true},
-      "tr": {"text":"Yalnızca davetle","sourceRevision":"b2654e9dc19bc55c74034d19b9a5a7a970507d6c19cddd99ccc52e3dfdc5ac84","reviewed":true}
+      "tr": {"text":"Yalnızca davetle","sourceRevision":"b2654e9dc19bc55c74034d19b9a5a7a970507d6c19cddd99ccc52e3dfdc5ac84","reviewed":true},
+      "pt": {"text":"Somente por convite","sourceRevision":"b2654e9dc19bc55c74034d19b9a5a7a970507d6c19cddd99ccc52e3dfdc5ac84","reviewed":true}
     }
   },
   "joinApplicationDescription": {
@@ -481,7 +520,8 @@
       "ru": {"text":"Пользователи могут подать заявку на вступление; менеджеры рассматривают заявки.","sourceRevision":"4a1f01ed488f021246af5f099deb671f0456d5cb855c5f35f873e3cc9b4df412","reviewed":true},
       "ko": {"text":"사용자는 가입에 적용 할 수 있습니다. 관리자 리뷰 응용 프로그램.","sourceRevision":"4a1f01ed488f021246af5f099deb671f0456d5cb855c5f35f873e3cc9b4df412","reviewed":true},
       "fr": {"text":"Les utilisateurs peuvent présenter une demande d’adhésion ; les gestionnaires examinent les demandes.","sourceRevision":"4a1f01ed488f021246af5f099deb671f0456d5cb855c5f35f873e3cc9b4df412","reviewed":true},
-      "tr": {"text":"Kullanıcılar katılmak için başvurabilir; yöneticiler başvuruları inceler.","sourceRevision":"4a1f01ed488f021246af5f099deb671f0456d5cb855c5f35f873e3cc9b4df412","reviewed":true}
+      "tr": {"text":"Kullanıcılar katılmak için başvurabilir; yöneticiler başvuruları inceler.","sourceRevision":"4a1f01ed488f021246af5f099deb671f0456d5cb855c5f35f873e3cc9b4df412","reviewed":true},
+      "pt": {"text":"Os usuários podem solicitar entrada; os gestores analisam as solicitações.","sourceRevision":"4a1f01ed488f021246af5f099deb671f0456d5cb855c5f35f873e3cc9b4df412","reviewed":true}
     }
   },
   "joinInviteDescription": {
@@ -493,7 +533,8 @@
       "ru": {"text":"Добавлять участников могут только администраторы и менеджеры группы.","sourceRevision":"96924d2b8b1721cdd802e5fb18486a1e6cb60faee361106763e45ded221e5906","reviewed":true},
       "ko": {"text":"관리자 및 그룹 관리자 만 회원을 추가 할 수 있습니다.","sourceRevision":"96924d2b8b1721cdd802e5fb18486a1e6cb60faee361106763e45ded221e5906","reviewed":true},
       "fr": {"text":"Seuls les administrateurs et les gestionnaires de groupe peuvent ajouter des membres.","sourceRevision":"96924d2b8b1721cdd802e5fb18486a1e6cb60faee361106763e45ded221e5906","reviewed":true},
-      "tr": {"text":"Üye yalnızca yöneticiler ve erişim grubu yöneticileri tarafından eklenebilir.","sourceRevision":"96924d2b8b1721cdd802e5fb18486a1e6cb60faee361106763e45ded221e5906","reviewed":true}
+      "tr": {"text":"Üye yalnızca yöneticiler ve erişim grubu yöneticileri tarafından eklenebilir.","sourceRevision":"96924d2b8b1721cdd802e5fb18486a1e6cb60faee361106763e45ded221e5906","reviewed":true},
+      "pt": {"text":"Somente administradores e gestores do grupo podem adicionar membros.","sourceRevision":"96924d2b8b1721cdd802e5fb18486a1e6cb60faee361106763e45ded221e5906","reviewed":true}
     }
   },
   "joinMode": {
@@ -505,7 +546,8 @@
       "ru": {"text":"Режим вступления","sourceRevision":"b2e2bb9bd02a2ac4c8dfbe61b6a4bff553399703eb7516999a0c5fe86e9d0149","reviewed":true},
       "ko": {"text":"가입 방식","sourceRevision":"b2e2bb9bd02a2ac4c8dfbe61b6a4bff553399703eb7516999a0c5fe86e9d0149","reviewed":true},
       "fr": {"text":"Mode d’adhésion","sourceRevision":"b2e2bb9bd02a2ac4c8dfbe61b6a4bff553399703eb7516999a0c5fe86e9d0149","reviewed":true},
-      "tr": {"text":"Katılım yöntemi","sourceRevision":"b2e2bb9bd02a2ac4c8dfbe61b6a4bff553399703eb7516999a0c5fe86e9d0149","reviewed":true}
+      "tr": {"text":"Katılım yöntemi","sourceRevision":"b2e2bb9bd02a2ac4c8dfbe61b6a4bff553399703eb7516999a0c5fe86e9d0149","reviewed":true},
+      "pt": {"text":"Modo de entrada","sourceRevision":"b2e2bb9bd02a2ac4c8dfbe61b6a4bff553399703eb7516999a0c5fe86e9d0149","reviewed":true}
     }
   },
   "loadFailed": {
@@ -517,7 +559,8 @@
       "ru": {"text":"Не удалось загрузить группы доступа","sourceRevision":"e0b1e53b7bd2ca4b3cf3e9afa97a0e2829ee88ab2ceaf5083d01bcb3a4e61dd7","reviewed":true},
       "ko": {"text":"액세스 그룹을로드 실패","sourceRevision":"e0b1e53b7bd2ca4b3cf3e9afa97a0e2829ee88ab2ceaf5083d01bcb3a4e61dd7","reviewed":true},
       "fr": {"text":"Impossible de charger les groupes d’accès","sourceRevision":"e0b1e53b7bd2ca4b3cf3e9afa97a0e2829ee88ab2ceaf5083d01bcb3a4e61dd7","reviewed":true},
-      "tr": {"text":"Erişim grupları yüklenemedi","sourceRevision":"e0b1e53b7bd2ca4b3cf3e9afa97a0e2829ee88ab2ceaf5083d01bcb3a4e61dd7","reviewed":true}
+      "tr": {"text":"Erişim grupları yüklenemedi","sourceRevision":"e0b1e53b7bd2ca4b3cf3e9afa97a0e2829ee88ab2ceaf5083d01bcb3a4e61dd7","reviewed":true},
+      "pt": {"text":"Falha ao carregar os grupos de acesso","sourceRevision":"e0b1e53b7bd2ca4b3cf3e9afa97a0e2829ee88ab2ceaf5083d01bcb3a4e61dd7","reviewed":true}
     }
   },
   "loading": {
@@ -529,7 +572,8 @@
       "ru": {"text":"Загрузка…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "ko": {"text":"불러오는 중…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "fr": {"text":"Chargement…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
-      "tr": {"text":"Yükleniyor…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
+      "tr": {"text":"Yükleniyor…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
+      "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
     }
   },
   "manage": {
@@ -541,7 +585,8 @@
       "ru": {"text":"Управление","sourceRevision":"64e65579d4e042dc8484b18994e43e4a92121887a2deee5653d29e430bcaccec","reviewed":true},
       "ko": {"text":"관리","sourceRevision":"64e65579d4e042dc8484b18994e43e4a92121887a2deee5653d29e430bcaccec","reviewed":true},
       "fr": {"text":"Gérer","sourceRevision":"64e65579d4e042dc8484b18994e43e4a92121887a2deee5653d29e430bcaccec","reviewed":true},
-      "tr": {"text":"Yönet","sourceRevision":"64e65579d4e042dc8484b18994e43e4a92121887a2deee5653d29e430bcaccec","reviewed":true}
+      "tr": {"text":"Yönet","sourceRevision":"64e65579d4e042dc8484b18994e43e4a92121887a2deee5653d29e430bcaccec","reviewed":true},
+      "pt": {"text":"Gerenciar","sourceRevision":"64e65579d4e042dc8484b18994e43e4a92121887a2deee5653d29e430bcaccec","reviewed":true}
     }
   },
   "manageCategoryPermissions": {
@@ -553,7 +598,8 @@
       "ru": {"text":"Настроить права по категориям","sourceRevision":"084f795029be2f435f20451cfdd150e99c8422788645e4093a67997418401f3b","reviewed":true},
       "ko": {"text":"분류 권한 관리","sourceRevision":"084f795029be2f435f20451cfdd150e99c8422788645e4093a67997418401f3b","reviewed":true},
       "fr": {"text":"Gérer les autorisations de catégorie","sourceRevision":"084f795029be2f435f20451cfdd150e99c8422788645e4093a67997418401f3b","reviewed":true},
-      "tr": {"text":"Kategori yetkilerini yönet","sourceRevision":"084f795029be2f435f20451cfdd150e99c8422788645e4093a67997418401f3b","reviewed":true}
+      "tr": {"text":"Kategori yetkilerini yönet","sourceRevision":"084f795029be2f435f20451cfdd150e99c8422788645e4093a67997418401f3b","reviewed":true},
+      "pt": {"text":"Gerenciar permissões de categoria","sourceRevision":"084f795029be2f435f20451cfdd150e99c8422788645e4093a67997418401f3b","reviewed":true}
     }
   },
   "member": {
@@ -565,7 +611,8 @@
       "ru": {"text":"Участник","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
       "ko": {"text":"회원","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
       "fr": {"text":"Membre","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
-      "tr": {"text":"Üye","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true}
+      "tr": {"text":"Üye","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
+      "pt": {"text":"Membro","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true}
     }
   },
   "memberAndAbove": {
@@ -577,7 +624,8 @@
       "ru": {"text":"Участник и выше","sourceRevision":"207ebb714974216f7c26fb82af9c1254e132fc022ff3f281b4ff9760b088f1b2","reviewed":true},
       "ko": {"text":"회원 및 위","sourceRevision":"207ebb714974216f7c26fb82af9c1254e132fc022ff3f281b4ff9760b088f1b2","reviewed":true},
       "fr": {"text":"Membres et fonctionnaires de rang supérieur","sourceRevision":"207ebb714974216f7c26fb82af9c1254e132fc022ff3f281b4ff9760b088f1b2","reviewed":true},
-      "tr": {"text":"Üye ve üstü","sourceRevision":"207ebb714974216f7c26fb82af9c1254e132fc022ff3f281b4ff9760b088f1b2","reviewed":true}
+      "tr": {"text":"Üye ve üstü","sourceRevision":"207ebb714974216f7c26fb82af9c1254e132fc022ff3f281b4ff9760b088f1b2","reviewed":true},
+      "pt": {"text":"Membro e acima","sourceRevision":"207ebb714974216f7c26fb82af9c1254e132fc022ff3f281b4ff9760b088f1b2","reviewed":true}
     }
   },
   "memberCount": {
@@ -589,7 +637,8 @@
       "ru": {"text":"участников","sourceRevision":"819d870729821af7cceeb605a056e49a47b28b178896c0ba2f61d711b4825221","reviewed":true},
       "ko": {"text":"명","sourceRevision":"819d870729821af7cceeb605a056e49a47b28b178896c0ba2f61d711b4825221","reviewed":true},
       "fr": {"text":"membres","sourceRevision":"819d870729821af7cceeb605a056e49a47b28b178896c0ba2f61d711b4825221","reviewed":true},
-      "tr": {"text":"üye","sourceRevision":"819d870729821af7cceeb605a056e49a47b28b178896c0ba2f61d711b4825221","reviewed":true}
+      "tr": {"text":"üye","sourceRevision":"819d870729821af7cceeb605a056e49a47b28b178896c0ba2f61d711b4825221","reviewed":true},
+      "pt": {"text":"membros","sourceRevision":"819d870729821af7cceeb605a056e49a47b28b178896c0ba2f61d711b4825221","reviewed":true}
     }
   },
   "memberDeleted": {
@@ -601,7 +650,8 @@
       "ru": {"text":"Участник удалён","sourceRevision":"c21154617910c8fdf199be90606b5a46e63de6e98d446aef66958eb11acc0cf5","reviewed":true},
       "ko": {"text":"회원 제거","sourceRevision":"c21154617910c8fdf199be90606b5a46e63de6e98d446aef66958eb11acc0cf5","reviewed":true},
       "fr": {"text":"Membre retiré","sourceRevision":"c21154617910c8fdf199be90606b5a46e63de6e98d446aef66958eb11acc0cf5","reviewed":true},
-      "tr": {"text":"Üye kaldırıldı","sourceRevision":"c21154617910c8fdf199be90606b5a46e63de6e98d446aef66958eb11acc0cf5","reviewed":true}
+      "tr": {"text":"Üye kaldırıldı","sourceRevision":"c21154617910c8fdf199be90606b5a46e63de6e98d446aef66958eb11acc0cf5","reviewed":true},
+      "pt": {"text":"Membro removido","sourceRevision":"c21154617910c8fdf199be90606b5a46e63de6e98d446aef66958eb11acc0cf5","reviewed":true}
     }
   },
   "memberHint": {
@@ -613,7 +663,8 @@
       "ru": {"text":"Добавьте участников напрямую или рассмотрите заявки на вступление.","sourceRevision":"4e81ebd79c2468835d554a64973ccfbb9fe2f7905dba85456d88dd57c4900c0d","reviewed":true},
       "ko": {"text":"직접 회원을 추가하거나 출원 종료를 검토하십시오.","sourceRevision":"4e81ebd79c2468835d554a64973ccfbb9fe2f7905dba85456d88dd57c4900c0d","reviewed":true},
       "fr": {"text":"Ajouter les membres directement ou examiner les demandes en attente.","sourceRevision":"4e81ebd79c2468835d554a64973ccfbb9fe2f7905dba85456d88dd57c4900c0d","reviewed":true},
-      "tr": {"text":"Üyeleri doğrudan ekleyin veya kullanıcıların katılma başvurularını inceleyin.","sourceRevision":"4e81ebd79c2468835d554a64973ccfbb9fe2f7905dba85456d88dd57c4900c0d","reviewed":true}
+      "tr": {"text":"Üyeleri doğrudan ekleyin veya kullanıcıların katılma başvurularını inceleyin.","sourceRevision":"4e81ebd79c2468835d554a64973ccfbb9fe2f7905dba85456d88dd57c4900c0d","reviewed":true},
+      "pt": {"text":"Adicione membros diretamente ou analise as solicitações de entrada.","sourceRevision":"4e81ebd79c2468835d554a64973ccfbb9fe2f7905dba85456d88dd57c4900c0d","reviewed":true}
     }
   },
   "memberSaved": {
@@ -625,7 +676,8 @@
       "ru": {"text":"Участник сохранён","sourceRevision":"07495b2ec37a11856e626941b5f84cdf8fead698332cbaa79d319ceb5811fe40","reviewed":true},
       "ko": {"text":"회원 저장","sourceRevision":"07495b2ec37a11856e626941b5f84cdf8fead698332cbaa79d319ceb5811fe40","reviewed":true},
       "fr": {"text":"Membre sauvé","sourceRevision":"07495b2ec37a11856e626941b5f84cdf8fead698332cbaa79d319ceb5811fe40","reviewed":true},
-      "tr": {"text":"Üye kaydedildi","sourceRevision":"07495b2ec37a11856e626941b5f84cdf8fead698332cbaa79d319ceb5811fe40","reviewed":true}
+      "tr": {"text":"Üye kaydedildi","sourceRevision":"07495b2ec37a11856e626941b5f84cdf8fead698332cbaa79d319ceb5811fe40","reviewed":true},
+      "pt": {"text":"Membro salvo","sourceRevision":"07495b2ec37a11856e626941b5f84cdf8fead698332cbaa79d319ceb5811fe40","reviewed":true}
     }
   },
   "members": {
@@ -637,7 +689,8 @@
       "ru": {"text":"Участники","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
       "ko": {"text":"회원","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
       "fr": {"text":"Membres","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
-      "tr": {"text":"Üyeler","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true}
+      "tr": {"text":"Üyeler","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
+      "pt": {"text":"Membros","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true}
     }
   },
   "noCategories": {
@@ -650,7 +703,8 @@
       "ru": {"text":"Нет категорий","sourceRevision":"f44137499525cb9f081519e5906ec038d0c7ee8452fe9b9036865323a43ae878","reviewed":true},
       "ko": {"text":"카테고리 없음","sourceRevision":"f44137499525cb9f081519e5906ec038d0c7ee8452fe9b9036865323a43ae878","reviewed":true},
       "fr": {"text":"Aucune catégorie","sourceRevision":"f44137499525cb9f081519e5906ec038d0c7ee8452fe9b9036865323a43ae878","reviewed":true},
-      "tr": {"text":"Kategori yok","sourceRevision":"f44137499525cb9f081519e5906ec038d0c7ee8452fe9b9036865323a43ae878","reviewed":true}
+      "tr": {"text":"Kategori yok","sourceRevision":"f44137499525cb9f081519e5906ec038d0c7ee8452fe9b9036865323a43ae878","reviewed":true},
+      "pt": {"text":"Nenhuma categoria","sourceRevision":"f44137499525cb9f081519e5906ec038d0c7ee8452fe9b9036865323a43ae878","reviewed":true}
     }
   },
   "noGrant": {
@@ -663,7 +717,8 @@
       "ru": {"text":"Нет явного разрешения","sourceRevision":"e80b6a502268015393b1406177c302f5b23eb07e7c5db93cad8ec8b3345c513e","reviewed":true},
       "ko": {"text":"명시적 권한 없음","sourceRevision":"e80b6a502268015393b1406177c302f5b23eb07e7c5db93cad8ec8b3345c513e","reviewed":true},
       "fr": {"text":"Aucun droit explicite","sourceRevision":"e80b6a502268015393b1406177c302f5b23eb07e7c5db93cad8ec8b3345c513e","reviewed":true},
-      "tr": {"text":"Ayrıca yetkilendirilmemiş","sourceRevision":"e80b6a502268015393b1406177c302f5b23eb07e7c5db93cad8ec8b3345c513e","reviewed":true}
+      "tr": {"text":"Ayrıca yetkilendirilmemiş","sourceRevision":"e80b6a502268015393b1406177c302f5b23eb07e7c5db93cad8ec8b3345c513e","reviewed":true},
+      "pt": {"text":"Sem concessão específica","sourceRevision":"e80b6a502268015393b1406177c302f5b23eb07e7c5db93cad8ec8b3345c513e","reviewed":true}
     }
   },
   "noGrantedCategories": {
@@ -676,7 +731,8 @@
       "ru": {"text":"У группы нет разрешений для категорий","sourceRevision":"b6fb4b35cfd0296c339e2ced0f8214c23bb88881611d841143220a0fd5ef185a","reviewed":true},
       "ko": {"text":"이 그룹에 부여된 카테고리 권한이 없습니다","sourceRevision":"b6fb4b35cfd0296c339e2ced0f8214c23bb88881611d841143220a0fd5ef185a","reviewed":true},
       "fr": {"text":"Aucun droit sur les catégories pour ce groupe","sourceRevision":"b6fb4b35cfd0296c339e2ced0f8214c23bb88881611d841143220a0fd5ef185a","reviewed":true},
-      "tr": {"text":"Bu grubun kategori yetkisi yok","sourceRevision":"b6fb4b35cfd0296c339e2ced0f8214c23bb88881611d841143220a0fd5ef185a","reviewed":true}
+      "tr": {"text":"Bu grubun kategori yetkisi yok","sourceRevision":"b6fb4b35cfd0296c339e2ced0f8214c23bb88881611d841143220a0fd5ef185a","reviewed":true},
+      "pt": {"text":"Este grupo não tem concessões de categoria","sourceRevision":"b6fb4b35cfd0296c339e2ced0f8214c23bb88881611d841143220a0fd5ef185a","reviewed":true}
     }
   },
   "noGroups": {
@@ -688,7 +744,8 @@
       "ru": {"text":"Нет групп доступа","sourceRevision":"7d95f1e2b5886167e1ce18c90f8b3eb147283528414aa865a711d75e34316671","reviewed":true},
       "ko": {"text":"액세스 그룹 없음","sourceRevision":"7d95f1e2b5886167e1ce18c90f8b3eb147283528414aa865a711d75e34316671","reviewed":true},
       "fr": {"text":"Pas de groupes d’accès","sourceRevision":"7d95f1e2b5886167e1ce18c90f8b3eb147283528414aa865a711d75e34316671","reviewed":true},
-      "tr": {"text":"Erişim grubu yok","sourceRevision":"7d95f1e2b5886167e1ce18c90f8b3eb147283528414aa865a711d75e34316671","reviewed":true}
+      "tr": {"text":"Erişim grubu yok","sourceRevision":"7d95f1e2b5886167e1ce18c90f8b3eb147283528414aa865a711d75e34316671","reviewed":true},
+      "pt": {"text":"Nenhum grupo de acesso","sourceRevision":"7d95f1e2b5886167e1ce18c90f8b3eb147283528414aa865a711d75e34316671","reviewed":true}
     }
   },
   "noMatchingGroups": {
@@ -700,7 +757,8 @@
       "ru": {"text":"Подходящих групп не найдено","sourceRevision":"709a29be47d2db8b9d0be46892962b3e2849a432a71d4fdb3fb8362a04ac0a97","reviewed":true},
       "ko": {"text":"일치하는 그룹 없음","sourceRevision":"709a29be47d2db8b9d0be46892962b3e2849a432a71d4fdb3fb8362a04ac0a97","reviewed":true},
       "fr": {"text":"Pas de groupes correspondants","sourceRevision":"709a29be47d2db8b9d0be46892962b3e2849a432a71d4fdb3fb8362a04ac0a97","reviewed":true},
-      "tr": {"text":"Eşleşen grup yok","sourceRevision":"709a29be47d2db8b9d0be46892962b3e2849a432a71d4fdb3fb8362a04ac0a97","reviewed":true}
+      "tr": {"text":"Eşleşen grup yok","sourceRevision":"709a29be47d2db8b9d0be46892962b3e2849a432a71d4fdb3fb8362a04ac0a97","reviewed":true},
+      "pt": {"text":"Nenhum grupo corresponde à busca","sourceRevision":"709a29be47d2db8b9d0be46892962b3e2849a432a71d4fdb3fb8362a04ac0a97","reviewed":true}
     }
   },
   "noMembers": {
@@ -712,7 +770,8 @@
       "ru": {"text":"В этой группе нет участников","sourceRevision":"7878c43e9d930280615703d4fa868e2ab7b9f6573d216542842f45c07c6a6873","reviewed":true},
       "ko": {"text":"이 그룹에 회원 없음","sourceRevision":"7878c43e9d930280615703d4fa868e2ab7b9f6573d216542842f45c07c6a6873","reviewed":true},
       "fr": {"text":"Aucun membre de ce groupe","sourceRevision":"7878c43e9d930280615703d4fa868e2ab7b9f6573d216542842f45c07c6a6873","reviewed":true},
-      "tr": {"text":"Bu erişim grubunda üye yok","sourceRevision":"7878c43e9d930280615703d4fa868e2ab7b9f6573d216542842f45c07c6a6873","reviewed":true}
+      "tr": {"text":"Bu erişim grubunda üye yok","sourceRevision":"7878c43e9d930280615703d4fa868e2ab7b9f6573d216542842f45c07c6a6873","reviewed":true},
+      "pt": {"text":"Este grupo de acesso não tem membros","sourceRevision":"7878c43e9d930280615703d4fa868e2ab7b9f6573d216542842f45c07c6a6873","reviewed":true}
     }
   },
   "none": {
@@ -724,7 +783,8 @@
       "ru": {"text":"Нет доступа","sourceRevision":"a547162a4f57c933dd6ff6249d055550637dcf9896f6f7d7eec2384d45cee524","reviewed":true},
       "ko": {"text":"없음","sourceRevision":"a547162a4f57c933dd6ff6249d055550637dcf9896f6f7d7eec2384d45cee524","reviewed":true},
       "fr": {"text":"Aucun","sourceRevision":"a547162a4f57c933dd6ff6249d055550637dcf9896f6f7d7eec2384d45cee524","reviewed":true},
-      "tr": {"text":"Yok","sourceRevision":"a547162a4f57c933dd6ff6249d055550637dcf9896f6f7d7eec2384d45cee524","reviewed":true}
+      "tr": {"text":"Yok","sourceRevision":"a547162a4f57c933dd6ff6249d055550637dcf9896f6f7d7eec2384d45cee524","reviewed":true},
+      "pt": {"text":"Sem permissão","sourceRevision":"a547162a4f57c933dd6ff6249d055550637dcf9896f6f7d7eec2384d45cee524","reviewed":true}
     }
   },
   "pending": {
@@ -736,7 +796,8 @@
       "ru": {"text":"На рассмотрении","sourceRevision":"b92b29f30f194b4475bb0bb6c5b56d789136b18e66c537fdffaccc15a8ee904c","reviewed":true},
       "ko": {"text":"대기 중","sourceRevision":"b92b29f30f194b4475bb0bb6c5b56d789136b18e66c537fdffaccc15a8ee904c","reviewed":true},
       "fr": {"text":"En attente","sourceRevision":"b92b29f30f194b4475bb0bb6c5b56d789136b18e66c537fdffaccc15a8ee904c","reviewed":true},
-      "tr": {"text":"Bekliyor","sourceRevision":"b92b29f30f194b4475bb0bb6c5b56d789136b18e66c537fdffaccc15a8ee904c","reviewed":true}
+      "tr": {"text":"Bekliyor","sourceRevision":"b92b29f30f194b4475bb0bb6c5b56d789136b18e66c537fdffaccc15a8ee904c","reviewed":true},
+      "pt": {"text":"Pendente","sourceRevision":"b92b29f30f194b4475bb0bb6c5b56d789136b18e66c537fdffaccc15a8ee904c","reviewed":true}
     }
   },
   "pendingCount": {
@@ -748,7 +809,8 @@
       "ru": {"text":"на рассмотрении","sourceRevision":"773c8c097b3923b4d9ad7a1dabd41aa01098f7ec1716a1f75aa510ec9569b660","reviewed":true},
       "ko": {"text":"대기 중","sourceRevision":"773c8c097b3923b4d9ad7a1dabd41aa01098f7ec1716a1f75aa510ec9569b660","reviewed":true},
       "fr": {"text":"en attente","sourceRevision":"773c8c097b3923b4d9ad7a1dabd41aa01098f7ec1716a1f75aa510ec9569b660","reviewed":true},
-      "tr": {"text":"bekleyen","sourceRevision":"773c8c097b3923b4d9ad7a1dabd41aa01098f7ec1716a1f75aa510ec9569b660","reviewed":true}
+      "tr": {"text":"bekleyen","sourceRevision":"773c8c097b3923b4d9ad7a1dabd41aa01098f7ec1716a1f75aa510ec9569b660","reviewed":true},
+      "pt": {"text":"pendentes","sourceRevision":"773c8c097b3923b4d9ad7a1dabd41aa01098f7ec1716a1f75aa510ec9569b660","reviewed":true}
     }
   },
   "permissionSummaryHint": {
@@ -760,7 +822,8 @@
       "ru": {"text":"Итоговые права для этой группы настраиваются отдельно по каждой категории.","sourceRevision":"5dfe87eec1a26c899110df3bdc15da67b7d32f7754f1bc5d7f0d646b43a68910","reviewed":true},
       "ko": {"text":"이 그룹에 대한 효과적인 허가는 분류로 구성됩니다.","sourceRevision":"5dfe87eec1a26c899110df3bdc15da67b7d32f7754f1bc5d7f0d646b43a68910","reviewed":true},
       "fr": {"text":"Les permissions effectives pour ce groupe sont configurées par catégorie.","sourceRevision":"5dfe87eec1a26c899110df3bdc15da67b7d32f7754f1bc5d7f0d646b43a68910","reviewed":true},
-      "tr": {"text":"Bu grubun her kategorideki etkin yetkileri kategoriye göre ayarlanır.","sourceRevision":"5dfe87eec1a26c899110df3bdc15da67b7d32f7754f1bc5d7f0d646b43a68910","reviewed":true}
+      "tr": {"text":"Bu grubun her kategorideki etkin yetkileri kategoriye göre ayarlanır.","sourceRevision":"5dfe87eec1a26c899110df3bdc15da67b7d32f7754f1bc5d7f0d646b43a68910","reviewed":true},
+      "pt": {"text":"As permissões efetivas deste grupo são configuradas por categoria.","sourceRevision":"5dfe87eec1a26c899110df3bdc15da67b7d32f7754f1bc5d7f0d646b43a68910","reviewed":true}
     }
   },
   "public": {
@@ -772,7 +835,8 @@
       "ru": {"text":"Публично","sourceRevision":"a42dd3c83fad5625e60e50f4666567fd63bd6b6b18dfb523c664c7b2e1b62c54","reviewed":true},
       "ko": {"text":"공개","sourceRevision":"a42dd3c83fad5625e60e50f4666567fd63bd6b6b18dfb523c664c7b2e1b62c54","reviewed":true},
       "fr": {"text":"Public","sourceRevision":"a42dd3c83fad5625e60e50f4666567fd63bd6b6b18dfb523c664c7b2e1b62c54","reviewed":true},
-      "tr": {"text":"Herkese açık","sourceRevision":"a42dd3c83fad5625e60e50f4666567fd63bd6b6b18dfb523c664c7b2e1b62c54","reviewed":true}
+      "tr": {"text":"Herkese açık","sourceRevision":"a42dd3c83fad5625e60e50f4666567fd63bd6b6b18dfb523c664c7b2e1b62c54","reviewed":true},
+      "pt": {"text":"Público","sourceRevision":"a42dd3c83fad5625e60e50f4666567fd63bd6b6b18dfb523c664c7b2e1b62c54","reviewed":true}
     }
   },
   "read": {
@@ -784,7 +848,8 @@
       "ru": {"text":"Чтение","sourceRevision":"c5b509a5d3fd887a12f0fa3d633ec9b1ba61f0a003f470748de5a1ea66e8e409","reviewed":true},
       "ko": {"text":"열람","sourceRevision":"c5b509a5d3fd887a12f0fa3d633ec9b1ba61f0a003f470748de5a1ea66e8e409","reviewed":true},
       "fr": {"text":"Lecture","sourceRevision":"c5b509a5d3fd887a12f0fa3d633ec9b1ba61f0a003f470748de5a1ea66e8e409","reviewed":true},
-      "tr": {"text":"Görüntüleme","sourceRevision":"c5b509a5d3fd887a12f0fa3d633ec9b1ba61f0a003f470748de5a1ea66e8e409","reviewed":true}
+      "tr": {"text":"Görüntüleme","sourceRevision":"c5b509a5d3fd887a12f0fa3d633ec9b1ba61f0a003f470748de5a1ea66e8e409","reviewed":true},
+      "pt": {"text":"Ver","sourceRevision":"c5b509a5d3fd887a12f0fa3d633ec9b1ba61f0a003f470748de5a1ea66e8e409","reviewed":true}
     }
   },
   "refresh": {
@@ -796,7 +861,8 @@
       "ru": {"text":"Обновить","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "ko": {"text":"새로 고침","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "fr": {"text":"Actualiser","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
-      "tr": {"text":"Yenile","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true}
+      "tr": {"text":"Yenile","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
+      "pt": {"text":"Atualizar","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true}
     }
   },
   "regularAndAbove": {
@@ -808,7 +874,8 @@
       "ru": {"text":"Постоянный участник и выше","sourceRevision":"d017627bf24ca890478d003e0897f87dadbbd548b1ba6beb1ae66a3b31dcb0a5","reviewed":true},
       "ko": {"text":"정상과 위","sourceRevision":"d017627bf24ca890478d003e0897f87dadbbd548b1ba6beb1ae66a3b31dcb0a5","reviewed":true},
       "fr": {"text":"Régulière et supérieure","sourceRevision":"d017627bf24ca890478d003e0897f87dadbbd548b1ba6beb1ae66a3b31dcb0a5","reviewed":true},
-      "tr": {"text":"Düzenli üye ve üstü","sourceRevision":"d017627bf24ca890478d003e0897f87dadbbd548b1ba6beb1ae66a3b31dcb0a5","reviewed":true}
+      "tr": {"text":"Düzenli üye ve üstü","sourceRevision":"d017627bf24ca890478d003e0897f87dadbbd548b1ba6beb1ae66a3b31dcb0a5","reviewed":true},
+      "pt": {"text":"Membro regular e acima","sourceRevision":"d017627bf24ca890478d003e0897f87dadbbd548b1ba6beb1ae66a3b31dcb0a5","reviewed":true}
     }
   },
   "reject": {
@@ -820,7 +887,8 @@
       "ru": {"text":"Отклонить","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
       "ko": {"text":"거절","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
       "fr": {"text":"Refuser","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
-      "tr": {"text":"Reddet","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true}
+      "tr": {"text":"Reddet","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
+      "pt": {"text":"Recusar","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true}
     }
   },
   "removeMember": {
@@ -832,7 +900,8 @@
       "ru": {"text":"Удалить участника","sourceRevision":"60d955f14558ac9ac1e4d94959ea2aa40d91865fbf9a8bd07ea42c76fd663b4e","reviewed":true},
       "ko": {"text":"회원 삭제","sourceRevision":"60d955f14558ac9ac1e4d94959ea2aa40d91865fbf9a8bd07ea42c76fd663b4e","reviewed":true},
       "fr": {"text":"Supprimer le membre","sourceRevision":"60d955f14558ac9ac1e4d94959ea2aa40d91865fbf9a8bd07ea42c76fd663b4e","reviewed":true},
-      "tr": {"text":"Üyeyi kaldır","sourceRevision":"60d955f14558ac9ac1e4d94959ea2aa40d91865fbf9a8bd07ea42c76fd663b4e","reviewed":true}
+      "tr": {"text":"Üyeyi kaldır","sourceRevision":"60d955f14558ac9ac1e4d94959ea2aa40d91865fbf9a8bd07ea42c76fd663b4e","reviewed":true},
+      "pt": {"text":"Remover membro","sourceRevision":"60d955f14558ac9ac1e4d94959ea2aa40d91865fbf9a8bd07ea42c76fd663b4e","reviewed":true}
     }
   },
   "removeMemberConfirm": {
@@ -844,7 +913,8 @@
       "ru": {"text":"Удалить этого участника из группы?","sourceRevision":"b9a4e01e19ae08528ef4eb9d3f970578440fd0920155cad983c3df76627b0fb8","reviewed":true},
       "ko": {"text":"그룹에서이 회원을 제거?","sourceRevision":"b9a4e01e19ae08528ef4eb9d3f970578440fd0920155cad983c3df76627b0fb8","reviewed":true},
       "fr": {"text":"Enlevez ce membre du groupe ?","sourceRevision":"b9a4e01e19ae08528ef4eb9d3f970578440fd0920155cad983c3df76627b0fb8","reviewed":true},
-      "tr": {"text":"Bu üye gruptan çıkarılsın mı?","sourceRevision":"b9a4e01e19ae08528ef4eb9d3f970578440fd0920155cad983c3df76627b0fb8","reviewed":true}
+      "tr": {"text":"Bu üye gruptan çıkarılsın mı?","sourceRevision":"b9a4e01e19ae08528ef4eb9d3f970578440fd0920155cad983c3df76627b0fb8","reviewed":true},
+      "pt": {"text":"Remover este membro do grupo?","sourceRevision":"b9a4e01e19ae08528ef4eb9d3f970578440fd0920155cad983c3df76627b0fb8","reviewed":true}
     }
   },
   "removeMemberTitle": {
@@ -856,7 +926,8 @@
       "ru": {"text":"Удалить участника из группы","sourceRevision":"d2e41108f5af14d7e5113bb51326611baf3de7c5d2eb4897f9bde58cfed435eb","reviewed":true},
       "ko": {"text":"그룹 멤버 제거","sourceRevision":"d2e41108f5af14d7e5113bb51326611baf3de7c5d2eb4897f9bde58cfed435eb","reviewed":true},
       "fr": {"text":"Supprimer le membre du groupe","sourceRevision":"d2e41108f5af14d7e5113bb51326611baf3de7c5d2eb4897f9bde58cfed435eb","reviewed":true},
-      "tr": {"text":"Grup üyesini kaldır","sourceRevision":"d2e41108f5af14d7e5113bb51326611baf3de7c5d2eb4897f9bde58cfed435eb","reviewed":true}
+      "tr": {"text":"Grup üyesini kaldır","sourceRevision":"d2e41108f5af14d7e5113bb51326611baf3de7c5d2eb4897f9bde58cfed435eb","reviewed":true},
+      "pt": {"text":"Remover membro do grupo","sourceRevision":"d2e41108f5af14d7e5113bb51326611baf3de7c5d2eb4897f9bde58cfed435eb","reviewed":true}
     }
   },
   "reply": {
@@ -868,7 +939,8 @@
       "ru": {"text":"Ответ","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "ko": {"text":"답글","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "fr": {"text":"Réponse","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
-      "tr": {"text":"Yanıt","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
+      "tr": {"text":"Yanıt","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
+      "pt": {"text":"Responder","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
     }
   },
   "restricted": {
@@ -880,7 +952,8 @@
       "ru": {"text":"Ограниченно","sourceRevision":"59244cc9eb202b2f710c54455f60ef4e0a2bb41a53508813f548df4b6ecfe8cc","reviewed":true},
       "ko": {"text":"제한 사항","sourceRevision":"59244cc9eb202b2f710c54455f60ef4e0a2bb41a53508813f548df4b6ecfe8cc","reviewed":true},
       "fr": {"text":"Restricté","sourceRevision":"59244cc9eb202b2f710c54455f60ef4e0a2bb41a53508813f548df4b6ecfe8cc","reviewed":true},
-      "tr": {"text":"Kısıtlı","sourceRevision":"59244cc9eb202b2f710c54455f60ef4e0a2bb41a53508813f548df4b6ecfe8cc","reviewed":true}
+      "tr": {"text":"Kısıtlı","sourceRevision":"59244cc9eb202b2f710c54455f60ef4e0a2bb41a53508813f548df4b6ecfe8cc","reviewed":true},
+      "pt": {"text":"Restrito","sourceRevision":"59244cc9eb202b2f710c54455f60ef4e0a2bb41a53508813f548df4b6ecfe8cc","reviewed":true}
     }
   },
   "retry": {
@@ -892,7 +965,8 @@
       "ru": {"text":"Повторить","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "ko": {"text":"다시 시도","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "fr": {"text":"Réessayer","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
-      "tr": {"text":"Yeniden dene","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
+      "tr": {"text":"Yeniden dene","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
+      "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
     }
   },
   "role": {
@@ -904,7 +978,8 @@
       "ru": {"text":"Роль","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "ko": {"text":"역할","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "fr": {"text":"Rôle","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
-      "tr": {"text":"Rol","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true}
+      "tr": {"text":"Rol","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
+      "pt": {"text":"Função","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true}
     }
   },
   "roleManager": {
@@ -916,7 +991,8 @@
       "ru": {"text":"Менеджер","sourceRevision":"3785a9358c6eb656118b32d810b2d8e986851dbf6bcda08e5ba41a2f53feed79","reviewed":true},
       "ko": {"text":"관리자","sourceRevision":"3785a9358c6eb656118b32d810b2d8e986851dbf6bcda08e5ba41a2f53feed79","reviewed":true},
       "fr": {"text":"Gestionnaire","sourceRevision":"3785a9358c6eb656118b32d810b2d8e986851dbf6bcda08e5ba41a2f53feed79","reviewed":true},
-      "tr": {"text":"Yönetici","sourceRevision":"3785a9358c6eb656118b32d810b2d8e986851dbf6bcda08e5ba41a2f53feed79","reviewed":true}
+      "tr": {"text":"Yönetici","sourceRevision":"3785a9358c6eb656118b32d810b2d8e986851dbf6bcda08e5ba41a2f53feed79","reviewed":true},
+      "pt": {"text":"Gestor","sourceRevision":"3785a9358c6eb656118b32d810b2d8e986851dbf6bcda08e5ba41a2f53feed79","reviewed":true}
     }
   },
   "roleMember": {
@@ -928,7 +1004,8 @@
       "ru": {"text":"Участник","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
       "ko": {"text":"회원","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
       "fr": {"text":"Membre","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
-      "tr": {"text":"Üye","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true}
+      "tr": {"text":"Üye","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
+      "pt": {"text":"Membro","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true}
     }
   },
   "save": {
@@ -940,7 +1017,8 @@
       "ru": {"text":"Сохранить","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "ko": {"text":"저장","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "fr": {"text":"Enregistrer","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
-      "tr": {"text":"Kaydet","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true}
+      "tr": {"text":"Kaydet","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
+      "pt": {"text":"Salvar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true}
     }
   },
   "saveFailed": {
@@ -952,7 +1030,8 @@
       "ru": {"text":"Не удалось сохранить","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true},
       "ko": {"text":"저장 실패","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true},
       "fr": {"text":"Enregistrer a échoué","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true},
-      "tr": {"text":"Kaydetme başarısız","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true}
+      "tr": {"text":"Kaydetme başarısız","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true},
+      "pt": {"text":"Falha ao salvar","sourceRevision":"766db787b83f4470a9b40f6e498d418ac5b042ef78f0442f2d6e238e6eea04ad","reviewed":true}
     }
   },
   "saving": {
@@ -964,7 +1043,8 @@
       "ru": {"text":"Сохранение…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "ko": {"text":"저장 중…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "fr": {"text":"Enregistrement…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
-      "tr": {"text":"Kaydediliyor…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
+      "tr": {"text":"Kaydediliyor…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
+      "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
     }
   },
   "searchGroups": {
@@ -976,7 +1056,8 @@
       "ru": {"text":"Поиск групп…","sourceRevision":"94967c0615c302afa8a567fa4f54a0b04c3f75b0fa3fcb2f7732be03d558c2c3","reviewed":true},
       "ko": {"text":"검색 그룹...","sourceRevision":"94967c0615c302afa8a567fa4f54a0b04c3f75b0fa3fcb2f7732be03d558c2c3","reviewed":true},
       "fr": {"text":"Groupes de recherche...","sourceRevision":"94967c0615c302afa8a567fa4f54a0b04c3f75b0fa3fcb2f7732be03d558c2c3","reviewed":true},
-      "tr": {"text":"Erişim grubu ara…","sourceRevision":"94967c0615c302afa8a567fa4f54a0b04c3f75b0fa3fcb2f7732be03d558c2c3","reviewed":true}
+      "tr": {"text":"Erişim grubu ara…","sourceRevision":"94967c0615c302afa8a567fa4f54a0b04c3f75b0fa3fcb2f7732be03d558c2c3","reviewed":true},
+      "pt": {"text":"Buscar grupos de acesso…","sourceRevision":"94967c0615c302afa8a567fa4f54a0b04c3f75b0fa3fcb2f7732be03d558c2c3","reviewed":true}
     }
   },
   "selectGroup": {
@@ -988,7 +1069,8 @@
       "ru": {"text":"Выберите группу, чтобы продолжить.","sourceRevision":"23ecc0cc6d75180679d9f7cb0e683e30f32743cd62f9c76e36f0be44d98bfc4a","reviewed":true},
       "ko": {"text":"그룹을 선택하여 계속합니다.","sourceRevision":"23ecc0cc6d75180679d9f7cb0e683e30f32743cd62f9c76e36f0be44d98bfc4a","reviewed":true},
       "fr": {"text":"Sélectionnez un groupe pour continuer.","sourceRevision":"23ecc0cc6d75180679d9f7cb0e683e30f32743cd62f9c76e36f0be44d98bfc4a","reviewed":true},
-      "tr": {"text":"Devam etmek için bir erişim grubu seçin.","sourceRevision":"23ecc0cc6d75180679d9f7cb0e683e30f32743cd62f9c76e36f0be44d98bfc4a","reviewed":true}
+      "tr": {"text":"Devam etmek için bir erişim grubu seçin.","sourceRevision":"23ecc0cc6d75180679d9f7cb0e683e30f32743cd62f9c76e36f0be44d98bfc4a","reviewed":true},
+      "pt": {"text":"Selecione um grupo para continuar.","sourceRevision":"23ecc0cc6d75180679d9f7cb0e683e30f32743cd62f9c76e36f0be44d98bfc4a","reviewed":true}
     }
   },
   "status": {
@@ -1000,7 +1082,8 @@
       "ru": {"text":"Статус","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
       "ko": {"text":"상태","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
       "fr": {"text":"État","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
-      "tr": {"text":"Durum","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true}
+      "tr": {"text":"Durum","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
+      "pt": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true}
     }
   },
   "systemEveryone": {
@@ -1012,7 +1095,8 @@
       "ru": {"text":"Все","sourceRevision":"b93bed89a8add9bde5a5ca3c3a97ac3587b7eb2529501c10ad96666893ca1902","reviewed":true},
       "ko": {"text":"모든 사용자","sourceRevision":"b93bed89a8add9bde5a5ca3c3a97ac3587b7eb2529501c10ad96666893ca1902","reviewed":true},
       "fr": {"text":"Tout le monde","sourceRevision":"b93bed89a8add9bde5a5ca3c3a97ac3587b7eb2529501c10ad96666893ca1902","reviewed":true},
-      "tr": {"text":"Herkes","sourceRevision":"b93bed89a8add9bde5a5ca3c3a97ac3587b7eb2529501c10ad96666893ca1902","reviewed":true}
+      "tr": {"text":"Herkes","sourceRevision":"b93bed89a8add9bde5a5ca3c3a97ac3587b7eb2529501c10ad96666893ca1902","reviewed":true},
+      "pt": {"text":"Todos","sourceRevision":"b93bed89a8add9bde5a5ca3c3a97ac3587b7eb2529501c10ad96666893ca1902","reviewed":true}
     }
   },
   "systemGroup": {
@@ -1024,7 +1108,8 @@
       "ru": {"text":"Системная группа","sourceRevision":"17ba2b2b752dbd5fbefe82704cdf127a72a73c9d53f34643ef52287c800fcb23","reviewed":true},
       "ko": {"text":"시스템 그룹","sourceRevision":"17ba2b2b752dbd5fbefe82704cdf127a72a73c9d53f34643ef52287c800fcb23","reviewed":true},
       "fr": {"text":"Groupe système","sourceRevision":"17ba2b2b752dbd5fbefe82704cdf127a72a73c9d53f34643ef52287c800fcb23","reviewed":true},
-      "tr": {"text":"Sistem grubu","sourceRevision":"17ba2b2b752dbd5fbefe82704cdf127a72a73c9d53f34643ef52287c800fcb23","reviewed":true}
+      "tr": {"text":"Sistem grubu","sourceRevision":"17ba2b2b752dbd5fbefe82704cdf127a72a73c9d53f34643ef52287c800fcb23","reviewed":true},
+      "pt": {"text":"Grupo do sistema","sourceRevision":"17ba2b2b752dbd5fbefe82704cdf127a72a73c9d53f34643ef52287c800fcb23","reviewed":true}
     }
   },
   "systemGroupHint": {
@@ -1036,7 +1121,8 @@
       "ru": {"text":"Системные группы управляются GooseForum.","sourceRevision":"75b6181252e41583582701cf55a98fd93079b6be56b11d5fd519045cac1a4d16","reviewed":true},
       "ko": {"text":"시스템 그룹은 GooseForum에 의해 관리됩니다.","sourceRevision":"75b6181252e41583582701cf55a98fd93079b6be56b11d5fd519045cac1a4d16","reviewed":true},
       "fr": {"text":"Les groupes système sont gérés par GooseForum.","sourceRevision":"75b6181252e41583582701cf55a98fd93079b6be56b11d5fd519045cac1a4d16","reviewed":true},
-      "tr": {"text":"Sistem erişim grupları GooseForum tarafından otomatik yönetilir.","sourceRevision":"75b6181252e41583582701cf55a98fd93079b6be56b11d5fd519045cac1a4d16","reviewed":true}
+      "tr": {"text":"Sistem erişim grupları GooseForum tarafından otomatik yönetilir.","sourceRevision":"75b6181252e41583582701cf55a98fd93079b6be56b11d5fd519045cac1a4d16","reviewed":true},
+      "pt": {"text":"Os grupos de acesso do sistema são mantidos automaticamente pelo GooseForum.","sourceRevision":"75b6181252e41583582701cf55a98fd93079b6be56b11d5fd519045cac1a4d16","reviewed":true}
     }
   },
   "systemImmutable": {
@@ -1048,7 +1134,8 @@
       "ru": {"text":"Эту системную группу нельзя редактировать или вручную управлять её участниками.","sourceRevision":"0d2bb9905e67cd42cd85c9c2dde9f6bb766e79b34decfe7fd432040ac2dc79f5","reviewed":true},
       "ko": {"text":"이 시스템 그룹은 수동으로 편집하거나 회원이있을 수 없습니다.","sourceRevision":"0d2bb9905e67cd42cd85c9c2dde9f6bb766e79b34decfe7fd432040ac2dc79f5","reviewed":true},
       "fr": {"text":"Ce groupe système ne peut pas être modifié ou avoir des membres gérés manuellement.","sourceRevision":"0d2bb9905e67cd42cd85c9c2dde9f6bb766e79b34decfe7fd432040ac2dc79f5","reviewed":true},
-      "tr": {"text":"Bu sistem grubu düzenlenemez ve üyeleri elle yönetilemez.","sourceRevision":"0d2bb9905e67cd42cd85c9c2dde9f6bb766e79b34decfe7fd432040ac2dc79f5","reviewed":true}
+      "tr": {"text":"Bu sistem grubu düzenlenemez ve üyeleri elle yönetilemez.","sourceRevision":"0d2bb9905e67cd42cd85c9c2dde9f6bb766e79b34decfe7fd432040ac2dc79f5","reviewed":true},
+      "pt": {"text":"Este grupo do sistema não pode ser editado nem ter membros gerenciados manualmente.","sourceRevision":"0d2bb9905e67cd42cd85c9c2dde9f6bb766e79b34decfe7fd432040ac2dc79f5","reviewed":true}
     }
   },
   "systemRegistered": {
@@ -1060,7 +1147,8 @@
       "ru": {"text":"Зарегистрированные пользователи","sourceRevision":"ea8b20222c25163ff8f332518ec05154fe3015461cb1070afe490aa6dcb77fff","reviewed":true},
       "ko": {"text":"등록된 사용자","sourceRevision":"ea8b20222c25163ff8f332518ec05154fe3015461cb1070afe490aa6dcb77fff","reviewed":true},
       "fr": {"text":"Utilisateurs enregistrés","sourceRevision":"ea8b20222c25163ff8f332518ec05154fe3015461cb1070afe490aa6dcb77fff","reviewed":true},
-      "tr": {"text":"Kayıtlı kullanıcılar","sourceRevision":"ea8b20222c25163ff8f332518ec05154fe3015461cb1070afe490aa6dcb77fff","reviewed":true}
+      "tr": {"text":"Kayıtlı kullanıcılar","sourceRevision":"ea8b20222c25163ff8f332518ec05154fe3015461cb1070afe490aa6dcb77fff","reviewed":true},
+      "pt": {"text":"Usuários cadastrados","sourceRevision":"ea8b20222c25163ff8f332518ec05154fe3015461cb1070afe490aa6dcb77fff","reviewed":true}
     }
   },
   "title": {
@@ -1072,7 +1160,8 @@
       "ru": {"text":"Группы доступа","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
       "ko": {"text":"권한 그룹","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
       "fr": {"text":"Groupes d’accès","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
-      "tr": {"text":"Erişim grupları","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true}
+      "tr": {"text":"Erişim grupları","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
+      "pt": {"text":"Grupos de acesso","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true}
     }
   },
   "username": {
@@ -1084,7 +1173,8 @@
       "ru": {"text":"Имя пользователя или ID","sourceRevision":"6f009039a68d0337bb7683290692d095ea9acbb6d1e79ffcbb660e000a7696f7","reviewed":true},
       "ko": {"text":"사용자 이름 또는 사용자 ID","sourceRevision":"6f009039a68d0337bb7683290692d095ea9acbb6d1e79ffcbb660e000a7696f7","reviewed":true},
       "fr": {"text":"Nom d’utilisateur ou ID utilisateur","sourceRevision":"6f009039a68d0337bb7683290692d095ea9acbb6d1e79ffcbb660e000a7696f7","reviewed":true},
-      "tr": {"text":"Kullanıcı adı veya kullanıcı kimliği","sourceRevision":"6f009039a68d0337bb7683290692d095ea9acbb6d1e79ffcbb660e000a7696f7","reviewed":true}
+      "tr": {"text":"Kullanıcı adı veya kullanıcı kimliği","sourceRevision":"6f009039a68d0337bb7683290692d095ea9acbb6d1e79ffcbb660e000a7696f7","reviewed":true},
+      "pt": {"text":"Nome de usuário ou ID do usuário","sourceRevision":"6f009039a68d0337bb7683290692d095ea9acbb6d1e79ffcbb660e000a7696f7","reviewed":true}
     }
   },
   "usernamePlaceholder": {
@@ -1096,7 +1186,8 @@
       "ru": {"text":"Найдите и выберите пользователя","sourceRevision":"8860b701bcd2b9df1ee798e746122e9aca6ddc50cf53109998b14168c29123e2","reviewed":true},
       "ko": {"text":"사용자 검색 및 선택","sourceRevision":"8860b701bcd2b9df1ee798e746122e9aca6ddc50cf53109998b14168c29123e2","reviewed":true},
       "fr": {"text":"Rechercher et sélectionner un utilisateur","sourceRevision":"8860b701bcd2b9df1ee798e746122e9aca6ddc50cf53109998b14168c29123e2","reviewed":true},
-      "tr": {"text":"Kullanıcı arayıp seçin","sourceRevision":"8860b701bcd2b9df1ee798e746122e9aca6ddc50cf53109998b14168c29123e2","reviewed":true}
+      "tr": {"text":"Kullanıcı arayıp seçin","sourceRevision":"8860b701bcd2b9df1ee798e746122e9aca6ddc50cf53109998b14168c29123e2","reviewed":true},
+      "pt": {"text":"Busque e selecione um usuário","sourceRevision":"8860b701bcd2b9df1ee798e746122e9aca6ddc50cf53109998b14168c29123e2","reviewed":true}
     }
   },
   "visibility": {
@@ -1108,7 +1199,8 @@
       "ru": {"text":"Видимость","sourceRevision":"ee4e22b5f382122ed55645b926bd2feff4a257fbb3f15b7851b5b6d6a06b49e3","reviewed":true},
       "ko": {"text":"공개 범위","sourceRevision":"ee4e22b5f382122ed55645b926bd2feff4a257fbb3f15b7851b5b6d6a06b49e3","reviewed":true},
       "fr": {"text":"Visibilité","sourceRevision":"ee4e22b5f382122ed55645b926bd2feff4a257fbb3f15b7851b5b6d6a06b49e3","reviewed":true},
-      "tr": {"text":"Görünürlük","sourceRevision":"ee4e22b5f382122ed55645b926bd2feff4a257fbb3f15b7851b5b6d6a06b49e3","reviewed":true}
+      "tr": {"text":"Görünürlük","sourceRevision":"ee4e22b5f382122ed55645b926bd2feff4a257fbb3f15b7851b5b6d6a06b49e3","reviewed":true},
+      "pt": {"text":"Visibilidade","sourceRevision":"ee4e22b5f382122ed55645b926bd2feff4a257fbb3f15b7851b5b6d6a06b49e3","reviewed":true}
     }
   }
 }
