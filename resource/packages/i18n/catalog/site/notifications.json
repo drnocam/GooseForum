@@ -9,6 +9,7 @@
       "ko": {"text":"사용자","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
       "fr": {"text":"Utilisateur","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
       "tr": {"text":"Kullanıcı","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
+      "es": {"text":"Usuario","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
       "pt": {"text":"Usuário","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true}
     }
   },
@@ -22,6 +23,7 @@
       "ko": {"text":"‘{badge}’ 배지를 받았습니다.","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true},
       "fr": {"text":"Vous avez reçu le badge « {badge} ».","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true},
       "tr": {"text":"“{badge}” rozetini kazandı","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true},
+      "es": {"text":"Has obtenido la insignia “{badge}”","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true},
       "pt": {"text":"Conquistou o selo “{badge}”","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true}
     }
   },
@@ -35,6 +37,7 @@
       "ko": {"text":"새 답글, 좋아요, 팔로우 알림이 여기에 표시됩니다.","sourceRevision":"092fe6bf78f2914912640b0b279595fa6fca397fe67b250a75877785dc12458b","reviewed":true},
       "fr": {"text":"Les réponses, les mentions « J’aime » et les nouveaux abonnements apparaîtront ici.","sourceRevision":"092fe6bf78f2914912640b0b279595fa6fca397fe67b250a75877785dc12458b","reviewed":true},
       "tr": {"text":"Yeni yanıtlar, beğeniler ve takipler burada görünür.","sourceRevision":"092fe6bf78f2914912640b0b279595fa6fca397fe67b250a75877785dc12458b","reviewed":true},
+      "es": {"text":"Aquí aparecerán las respuestas, los me gusta y los seguimientos.","sourceRevision":"092fe6bf78f2914912640b0b279595fa6fca397fe67b250a75877785dc12458b","reviewed":true},
       "pt": {"text":"Novas respostas, curtidas e seguidores aparecerão aqui.","sourceRevision":"092fe6bf78f2914912640b0b279595fa6fca397fe67b250a75877785dc12458b","reviewed":true}
     }
   },
@@ -48,6 +51,7 @@
       "ko": {"text":"알림이 없습니다","sourceRevision":"ae3c2e0e83c5c9b1d25ecb6bd72b28f853eec76417731d05842d51cc75ac0d2e","reviewed":true},
       "fr": {"text":"Aucune notification","sourceRevision":"ae3c2e0e83c5c9b1d25ecb6bd72b28f853eec76417731d05842d51cc75ac0d2e","reviewed":true},
       "tr": {"text":"Bildirim yok","sourceRevision":"ae3c2e0e83c5c9b1d25ecb6bd72b28f853eec76417731d05842d51cc75ac0d2e","reviewed":true},
+      "es": {"text":"No hay notificaciones","sourceRevision":"ae3c2e0e83c5c9b1d25ecb6bd72b28f853eec76417731d05842d51cc75ac0d2e","reviewed":true},
       "pt": {"text":"Nenhuma notificação","sourceRevision":"ae3c2e0e83c5c9b1d25ecb6bd72b28f853eec76417731d05842d51cc75ac0d2e","reviewed":true}
     }
   },
@@ -61,6 +65,7 @@
       "ko": {"text":"알림 보기","sourceRevision":"93485260d892e5aa5f39d867db38d4062416dc48dcc1b4fc247650599c1159a8","reviewed":true},
       "fr": {"text":"Afficher la notification","sourceRevision":"93485260d892e5aa5f39d867db38d4062416dc48dcc1b4fc247650599c1159a8","reviewed":true},
       "tr": {"text":"Bildirim ayrıntısını görüntüle","sourceRevision":"93485260d892e5aa5f39d867db38d4062416dc48dcc1b4fc247650599c1159a8","reviewed":true},
+      "es": {"text":"Ver notificación","sourceRevision":"93485260d892e5aa5f39d867db38d4062416dc48dcc1b4fc247650599c1159a8","reviewed":true},
       "pt": {"text":"Ver detalhes da notificação","sourceRevision":"93485260d892e5aa5f39d867db38d4062416dc48dcc1b4fc247650599c1159a8","reviewed":true}
     }
   },
@@ -74,6 +79,7 @@
       "ko": {"text":"{actor} 님이 회원님을 팔로우하기 시작했습니다.","sourceRevision":"001f715b913bb6435d46e81767c1ec680d8ea178f2c0bd4f78dbf7a7452f93e9","reviewed":true},
       "fr": {"text":"{actor} vous suit désormais.","sourceRevision":"001f715b913bb6435d46e81767c1ec680d8ea178f2c0bd4f78dbf7a7452f93e9","reviewed":true},
       "tr": {"text":"{actor} sizi takip etti","sourceRevision":"001f715b913bb6435d46e81767c1ec680d8ea178f2c0bd4f78dbf7a7452f93e9","reviewed":true},
+      "es": {"text":"{actor} te ha seguido","sourceRevision":"001f715b913bb6435d46e81767c1ec680d8ea178f2c0bd4f78dbf7a7452f93e9","reviewed":true},
       "pt": {"text":"{actor} seguiu você","sourceRevision":"001f715b913bb6435d46e81767c1ec680d8ea178f2c0bd4f78dbf7a7452f93e9","reviewed":true}
     }
   },
@@ -87,6 +93,7 @@
       "ko": {"text":"알림을 불러오지 못했습니다.","sourceRevision":"5cf4c34133a702a28f062b3450864913fdfb2e11916b42c079a283128a7ed9bb","reviewed":true},
       "fr": {"text":"Impossible de charger les notifications.","sourceRevision":"5cf4c34133a702a28f062b3450864913fdfb2e11916b42c079a283128a7ed9bb","reviewed":true},
       "tr": {"text":"Bildirimler yüklenemedi.","sourceRevision":"5cf4c34133a702a28f062b3450864913fdfb2e11916b42c079a283128a7ed9bb","reviewed":true},
+      "es": {"text":"No se pudieron cargar las notificaciones.","sourceRevision":"5cf4c34133a702a28f062b3450864913fdfb2e11916b42c079a283128a7ed9bb","reviewed":true},
       "pt": {"text":"Falha ao carregar as notificações.","sourceRevision":"5cf4c34133a702a28f062b3450864913fdfb2e11916b42c079a283128a7ed9bb","reviewed":true}
     }
   },
@@ -100,6 +107,7 @@
       "ko": {"text":"더 불러오기","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
       "fr": {"text":"Charger la suite","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
       "tr": {"text":"Daha fazla yükle","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
+      "es": {"text":"Cargar más","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
       "pt": {"text":"Carregar mais","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true}
     }
   },
@@ -113,6 +121,7 @@
       "ko": {"text":"불러오는 중…","sourceRevision":"3aa2e67cfcce4867030c59ec592a37d34bbb6e894cc4984e21a1670395c7c1ab","reviewed":true},
       "fr": {"text":"Chargement…","sourceRevision":"3aa2e67cfcce4867030c59ec592a37d34bbb6e894cc4984e21a1670395c7c1ab","reviewed":true},
       "tr": {"text":"Yükleniyor…","sourceRevision":"3aa2e67cfcce4867030c59ec592a37d34bbb6e894cc4984e21a1670395c7c1ab","reviewed":true},
+      "es": {"text":"Cargando…","sourceRevision":"3aa2e67cfcce4867030c59ec592a37d34bbb6e894cc4984e21a1670395c7c1ab","reviewed":true},
       "pt": {"text":"Carregando…","sourceRevision":"3aa2e67cfcce4867030c59ec592a37d34bbb6e894cc4984e21a1670395c7c1ab","reviewed":true}
     }
   },
@@ -126,6 +135,7 @@
       "ko": {"text":"모두 읽음으로 표시","sourceRevision":"58edd604e95f8ccc95b1255ad5e71a838a2923f3193374f0223e32311c737e7a","reviewed":true},
       "fr": {"text":"Tout marquer comme lu","sourceRevision":"58edd604e95f8ccc95b1255ad5e71a838a2923f3193374f0223e32311c737e7a","reviewed":true},
       "tr": {"text":"Tümünü okundu işaretle","sourceRevision":"58edd604e95f8ccc95b1255ad5e71a838a2923f3193374f0223e32311c737e7a","reviewed":true},
+      "es": {"text":"Marcar todo como leído","sourceRevision":"58edd604e95f8ccc95b1255ad5e71a838a2923f3193374f0223e32311c737e7a","reviewed":true},
       "pt": {"text":"Marcar tudo como lido","sourceRevision":"58edd604e95f8ccc95b1255ad5e71a838a2923f3193374f0223e32311c737e7a","reviewed":true}
     }
   },
@@ -139,6 +149,7 @@
       "ko": {"text":"알림을 모두 읽음으로 표시하지 못했습니다.","sourceRevision":"b4452129b7cf3cec9bb9e7f48d655d2f6d4a1b60526b34d5e76ab4b797c8cd48","reviewed":true},
       "fr": {"text":"Impossible de marquer toutes les notifications comme lues.","sourceRevision":"b4452129b7cf3cec9bb9e7f48d655d2f6d4a1b60526b34d5e76ab4b797c8cd48","reviewed":true},
       "tr": {"text":"Bildirimler okundu olarak işaretlenemedi.","sourceRevision":"b4452129b7cf3cec9bb9e7f48d655d2f6d4a1b60526b34d5e76ab4b797c8cd48","reviewed":true},
+      "es": {"text":"No se pudieron marcar las notificaciones como leídas.","sourceRevision":"b4452129b7cf3cec9bb9e7f48d655d2f6d4a1b60526b34d5e76ab4b797c8cd48","reviewed":true},
       "pt": {"text":"Falha ao marcar as notificações como lidas.","sourceRevision":"b4452129b7cf3cec9bb9e7f48d655d2f6d4a1b60526b34d5e76ab4b797c8cd48","reviewed":true}
     }
   },
@@ -152,6 +163,7 @@
       "ko": {"text":"읽음으로 표시","sourceRevision":"b842e19f6b20639d0a59c74dbce0b1d6a6004512d1eab29da9fb5dfad39c0b18","reviewed":true},
       "fr": {"text":"Marquer comme lu","sourceRevision":"b842e19f6b20639d0a59c74dbce0b1d6a6004512d1eab29da9fb5dfad39c0b18","reviewed":true},
       "tr": {"text":"Okundu olarak işaretle","sourceRevision":"b842e19f6b20639d0a59c74dbce0b1d6a6004512d1eab29da9fb5dfad39c0b18","reviewed":true},
+      "es": {"text":"Marcar como leída","sourceRevision":"b842e19f6b20639d0a59c74dbce0b1d6a6004512d1eab29da9fb5dfad39c0b18","reviewed":true},
       "pt": {"text":"Marcar como lida","sourceRevision":"b842e19f6b20639d0a59c74dbce0b1d6a6004512d1eab29da9fb5dfad39c0b18","reviewed":true}
     }
   },
@@ -165,6 +177,7 @@
       "ko": {"text":"더 이상 알림이 없습니다","sourceRevision":"d768290a9776e2592097f9fde59569f86e08e26a08d3f621baee6d74695d4d3e","reviewed":true},
       "fr": {"text":"Il n’y a pas d’autres notifications","sourceRevision":"d768290a9776e2592097f9fde59569f86e08e26a08d3f621baee6d74695d4d3e","reviewed":true},
       "tr": {"text":"Başka bildirim yok","sourceRevision":"d768290a9776e2592097f9fde59569f86e08e26a08d3f621baee6d74695d4d3e","reviewed":true},
+      "es": {"text":"No hay más notificaciones","sourceRevision":"d768290a9776e2592097f9fde59569f86e08e26a08d3f621baee6d74695d4d3e","reviewed":true},
       "pt": {"text":"Não há mais notificações","sourceRevision":"d768290a9776e2592097f9fde59569f86e08e26a08d3f621baee6d74695d4d3e","reviewed":true}
     }
   },
@@ -178,6 +191,7 @@
       "ko": {"text":"알림","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
       "fr": {"text":"Notification","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
       "tr": {"text":"Bildirim","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
+      "es": {"text":"Notificación","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
       "pt": {"text":"Notificação","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true}
     }
   },
@@ -191,6 +205,7 @@
       "ko": {"text":"알림 {total}개를 불러왔습니다. 답글, 좋아요, 팔로우, 시스템 알림을 여기에서 확인할 수 있습니다.","sourceRevision":"153ce14c39522dd0a1aa0abf4de0bc24ab9cb00acf80b44fb2c516d612e12c9f","reviewed":true},
       "fr": {"text":"Notifications chargées : {total}. Retrouvez ici vos réponses, vos mentions « J’aime », vos nouveaux abonnés et les messages du site.","sourceRevision":"153ce14c39522dd0a1aa0abf4de0bc24ab9cb00acf80b44fb2c516d612e12c9f","reviewed":true},
       "tr": {"text":"{total} bildirim yüklendi; yanıtlar, beğeniler, takipler ve sistem mesajları burada toplu olarak gösterilir.","sourceRevision":"153ce14c39522dd0a1aa0abf4de0bc24ab9cb00acf80b44fb2c516d612e12c9f","reviewed":true},
+      "es": {"text":"{total} cargadas, incluidas respuestas, me gusta, seguimientos y mensajes del sistema.","sourceRevision":"153ce14c39522dd0a1aa0abf4de0bc24ab9cb00acf80b44fb2c516d612e12c9f","reviewed":true},
       "pt": {"text":"{total} carregadas, incluindo respostas, curtidas, seguidores e mensagens do sistema.","sourceRevision":"153ce14c39522dd0a1aa0abf4de0bc24ab9cb00acf80b44fb2c516d612e12c9f","reviewed":true}
     }
   },
@@ -204,6 +219,7 @@
       "ko": {"text":"전체","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true},
       "fr": {"text":"Tout","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true},
       "tr": {"text":"Tümü","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true},
+      "es": {"text":"Todas","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true},
       "pt": {"text":"Todas","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true}
     }
   },
@@ -217,6 +233,7 @@
       "ko": {"text":"읽지 않음","sourceRevision":"7e4780e07bc99f343600a017f3a74c7c87299f457bca6b0f08a8be5fffe94555","reviewed":true},
       "fr": {"text":"Non lu","sourceRevision":"7e4780e07bc99f343600a017f3a74c7c87299f457bca6b0f08a8be5fffe94555","reviewed":true},
       "tr": {"text":"Okunmamış","sourceRevision":"7e4780e07bc99f343600a017f3a74c7c87299f457bca6b0f08a8be5fffe94555","reviewed":true},
+      "es": {"text":"No leídas","sourceRevision":"7e4780e07bc99f343600a017f3a74c7c87299f457bca6b0f08a8be5fffe94555","reviewed":true},
       "pt": {"text":"Não lidas","sourceRevision":"7e4780e07bc99f343600a017f3a74c7c87299f457bca6b0f08a8be5fffe94555","reviewed":true}
     }
   },
@@ -230,6 +247,7 @@
       "ko": {"text":"‘{badge}’ 배지를 받았습니다","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true},
       "fr": {"text":"Vous avez reçu le badge « {badge} »","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true},
       "tr": {"text":"“{badge}” rozetini kazandı","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true},
+      "es": {"text":"obtuvo la insignia “{badge}”","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true},
       "pt": {"text":"conquistou o selo “{badge}”","sourceRevision":"a4adbc3d14c2f2f413dc228728460bd41123e592674036e0923eaa21cc7206c0","reviewed":true}
     }
   },
@@ -243,6 +261,7 @@
       "ko": {"text":"회원님의 글에 댓글을 남겼습니다","sourceRevision":"8f34551ecc99486fcb20a25ea3a166961431cf61973d862cfd5bc4ee7a708de1","reviewed":true},
       "fr": {"text":"a répondu à votre sujet","sourceRevision":"8f34551ecc99486fcb20a25ea3a166961431cf61973d862cfd5bc4ee7a708de1","reviewed":true},
       "tr": {"text":"konunuza yorum yaptı","sourceRevision":"8f34551ecc99486fcb20a25ea3a166961431cf61973d862cfd5bc4ee7a708de1","reviewed":true},
+      "es": {"text":"comentó en tu tema","sourceRevision":"8f34551ecc99486fcb20a25ea3a166961431cf61973d862cfd5bc4ee7a708de1","reviewed":true},
       "pt": {"text":"comentou no seu tópico","sourceRevision":"8f34551ecc99486fcb20a25ea3a166961431cf61973d862cfd5bc4ee7a708de1","reviewed":true}
     }
   },
@@ -256,6 +275,7 @@
       "ko": {"text":"회원님을 팔로우했습니다","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true},
       "fr": {"text":"vous suit désormais","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true},
       "tr": {"text":"sizi takip etti","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true},
+      "es": {"text":"te ha seguido","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true},
       "pt": {"text":"seguiu você","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true}
     }
   },
@@ -269,6 +289,7 @@
       "ko": {"text":"회원님을 언급했습니다","sourceRevision":"55d108bd93e3547f2bdc4b10ad202fd07982698397229785db32b08879ed5bef","reviewed":true},
       "fr": {"text":"vous a mentionné","sourceRevision":"55d108bd93e3547f2bdc4b10ad202fd07982698397229785db32b08879ed5bef","reviewed":true},
       "tr": {"text":"sizden bahsetti","sourceRevision":"55d108bd93e3547f2bdc4b10ad202fd07982698397229785db32b08879ed5bef","reviewed":true},
+      "es": {"text":"te ha mencionado","sourceRevision":"55d108bd93e3547f2bdc4b10ad202fd07982698397229785db32b08879ed5bef","reviewed":true},
       "pt": {"text":"mencionou você","sourceRevision":"55d108bd93e3547f2bdc4b10ad202fd07982698397229785db32b08879ed5bef","reviewed":true}
     }
   },
@@ -282,6 +303,7 @@
       "ko": {"text":"회원님에게 답글을 남겼습니다","sourceRevision":"423dbd05b45c1a38bcc6472b8040a4236b9dcce86691f76d20a33a5ceb7a88fa","reviewed":true},
       "fr": {"text":"vous a répondu","sourceRevision":"423dbd05b45c1a38bcc6472b8040a4236b9dcce86691f76d20a33a5ceb7a88fa","reviewed":true},
       "tr": {"text":"size yanıt verdi","sourceRevision":"423dbd05b45c1a38bcc6472b8040a4236b9dcce86691f76d20a33a5ceb7a88fa","reviewed":true},
+      "es": {"text":"te ha respondido","sourceRevision":"423dbd05b45c1a38bcc6472b8040a4236b9dcce86691f76d20a33a5ceb7a88fa","reviewed":true},
       "pt": {"text":"respondeu a você","sourceRevision":"423dbd05b45c1a38bcc6472b8040a4236b9dcce86691f76d20a33a5ceb7a88fa","reviewed":true}
     }
   },
@@ -295,6 +317,7 @@
       "ko": {"text":"팔로우 중인 글에 새 내용을 올렸습니다","sourceRevision":"319b6f81883aa24e51789d2c2f5acb8dde3c81ac223fdaae7ee9835efbea8018","reviewed":true},
       "fr": {"text":"a publié dans un sujet que vous suivez","sourceRevision":"319b6f81883aa24e51789d2c2f5acb8dde3c81ac223fdaae7ee9835efbea8018","reviewed":true},
       "tr": {"text":"takip ettiğiniz bir konuda yeni içerik paylaştı","sourceRevision":"319b6f81883aa24e51789d2c2f5acb8dde3c81ac223fdaae7ee9835efbea8018","reviewed":true},
+      "es": {"text":"publicó en un tema que sigues","sourceRevision":"319b6f81883aa24e51789d2c2f5acb8dde3c81ac223fdaae7ee9835efbea8018","reviewed":true},
       "pt": {"text":"publicou em um tópico que você acompanha","sourceRevision":"319b6f81883aa24e51789d2c2f5acb8dde3c81ac223fdaae7ee9835efbea8018","reviewed":true}
     }
   },
@@ -308,6 +331,7 @@
       "ko": {"text":"신뢰 등급이 ‘{level}’(으)로 올랐습니다. 이용 권한과 한도를 확인하세요.","sourceRevision":"94e75bcf94368cc18471fe5fb740689fc911355220370d045879c0463279f083","reviewed":true},
       "fr": {"text":"Votre niveau de confiance est passé à « {level} ». Consultez vos nouveaux droits et limites.","sourceRevision":"94e75bcf94368cc18471fe5fb740689fc911355220370d045879c0463279f083","reviewed":true},
       "tr": {"text":"“{level}” seviyesine yükseltildiniz. Mevcut yetki ve limitlerinizi görüntüleyin","sourceRevision":"94e75bcf94368cc18471fe5fb740689fc911355220370d045879c0463279f083","reviewed":true},
+      "es": {"text":"Ascendido a {level}. Consulta tus permisos y límites","sourceRevision":"94e75bcf94368cc18471fe5fb740689fc911355220370d045879c0463279f083","reviewed":true},
       "pt": {"text":"Você foi promovido a “{level}”. Veja suas permissões e limites","sourceRevision":"94e75bcf94368cc18471fe5fb740689fc911355220370d045879c0463279f083","reviewed":true}
     }
   },
@@ -321,6 +345,7 @@
       "ko": {"text":"시간","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "fr": {"text":"Heure","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "tr": {"text":"Zaman","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
+      "es": {"text":"Hora","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "pt": {"text":"Horário","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true}
     }
   },
@@ -334,6 +359,7 @@
       "ko": {"text":"알림","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
       "fr": {"text":"Notifications","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
       "tr": {"text":"Bildirimler","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
+      "es": {"text":"Notificaciones","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
       "pt": {"text":"Notificações","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true}
     }
   },
@@ -347,6 +373,7 @@
       "ko": {"text":"신뢰 등급","sourceRevision":"525f0b9340360db9ce895c026d4f8beff4f5de1d725d2ab5575e57c846f30ad3","reviewed":true},
       "fr": {"text":"Niveau de confiance","sourceRevision":"525f0b9340360db9ce895c026d4f8beff4f5de1d725d2ab5575e57c846f30ad3","reviewed":true},
       "tr": {"text":"Güven düzeyi","sourceRevision":"525f0b9340360db9ce895c026d4f8beff4f5de1d725d2ab5575e57c846f30ad3","reviewed":true},
+      "es": {"text":"Nivel de confianza","sourceRevision":"525f0b9340360db9ce895c026d4f8beff4f5de1d725d2ab5575e57c846f30ad3","reviewed":true},
       "pt": {"text":"Nível de confiança","sourceRevision":"525f0b9340360db9ce895c026d4f8beff4f5de1d725d2ab5575e57c846f30ad3","reviewed":true}
     }
   },
@@ -360,6 +387,7 @@
       "ko": {"text":"읽지 않은 알림 {count}개","sourceRevision":"f7f94614ae0a858569ae8c331a98a3025f9ed7f25a870cc341de26a20c51bc95","reviewed":true},
       "fr": {"text":"Non lues : {count}","sourceRevision":"f7f94614ae0a858569ae8c331a98a3025f9ed7f25a870cc341de26a20c51bc95","reviewed":true},
       "tr": {"text":"{count} okunmamış","sourceRevision":"f7f94614ae0a858569ae8c331a98a3025f9ed7f25a870cc341de26a20c51bc95","reviewed":true},
+      "es": {"text":"{count} sin leer","sourceRevision":"f7f94614ae0a858569ae8c331a98a3025f9ed7f25a870cc341de26a20c51bc95","reviewed":true},
       "pt": {"text":"{count} não lidas","sourceRevision":"f7f94614ae0a858569ae8c331a98a3025f9ed7f25a870cc341de26a20c51bc95","reviewed":true}
     }
   },
@@ -373,6 +401,7 @@
       "ko": {"text":"새 알림이 오면 여기에 표시됩니다.","sourceRevision":"a82368e52d83af5432a2a55048df19618ab1531288af83433c7d85d9fe687f67","reviewed":true},
       "fr": {"text":"Vos nouvelles notifications s’afficheront ici.","sourceRevision":"a82368e52d83af5432a2a55048df19618ab1531288af83433c7d85d9fe687f67","reviewed":true},
       "tr": {"text":"Yeni okunmamış bildirimler burada görünür.","sourceRevision":"a82368e52d83af5432a2a55048df19618ab1531288af83433c7d85d9fe687f67","reviewed":true},
+      "es": {"text":"Aquí aparecerán las nuevas notificaciones sin leer.","sourceRevision":"a82368e52d83af5432a2a55048df19618ab1531288af83433c7d85d9fe687f67","reviewed":true},
       "pt": {"text":"Novas notificações não lidas aparecerão aqui.","sourceRevision":"a82368e52d83af5432a2a55048df19618ab1531288af83433c7d85d9fe687f67","reviewed":true}
     }
   },
@@ -386,6 +415,7 @@
       "ko": {"text":"읽지 않은 알림이 없습니다.","sourceRevision":"0d493aeb848030686e38b3c75fc99340dc90b2c25859c45e13d9dbb5f13dd6c2","reviewed":true},
       "fr": {"text":"Aucune notification non lue","sourceRevision":"0d493aeb848030686e38b3c75fc99340dc90b2c25859c45e13d9dbb5f13dd6c2","reviewed":true},
       "tr": {"text":"Okunmamış bildirim yok","sourceRevision":"0d493aeb848030686e38b3c75fc99340dc90b2c25859c45e13d9dbb5f13dd6c2","reviewed":true},
+      "es": {"text":"No hay notificaciones sin leer","sourceRevision":"0d493aeb848030686e38b3c75fc99340dc90b2c25859c45e13d9dbb5f13dd6c2","reviewed":true},
       "pt": {"text":"Nenhuma notificação não lida","sourceRevision":"0d493aeb848030686e38b3c75fc99340dc90b2c25859c45e13d9dbb5f13dd6c2","reviewed":true}
     }
   },
@@ -399,6 +429,7 @@
       "ko": {"text":"댓글을 남겼습니다","sourceRevision":"b85859df2a7289750de805b24c8689998f35d44874fda1f5c838790f6d7f4247","reviewed":true},
       "fr": {"text":"a commenté","sourceRevision":"b85859df2a7289750de805b24c8689998f35d44874fda1f5c838790f6d7f4247","reviewed":true},
       "tr": {"text":"yorum yaptı","sourceRevision":"b85859df2a7289750de805b24c8689998f35d44874fda1f5c838790f6d7f4247","reviewed":true},
+      "es": {"text":"comentó en","sourceRevision":"b85859df2a7289750de805b24c8689998f35d44874fda1f5c838790f6d7f4247","reviewed":true},
       "pt": {"text":"comentou em","sourceRevision":"b85859df2a7289750de805b24c8689998f35d44874fda1f5c838790f6d7f4247","reviewed":true}
     }
   },
@@ -412,6 +443,7 @@
       "ko": {"text":"회원님을 팔로우했습니다","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true},
       "fr": {"text":"vous suit désormais","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true},
       "tr": {"text":"sizi takip etti","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true},
+      "es": {"text":"te ha seguido","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true},
       "pt": {"text":"seguiu você","sourceRevision":"200f5292061f5b42134d53ae7a2f2f42b33df6274cdac8adc0c959e7451087ce","reviewed":true}
     }
   },
@@ -425,6 +457,7 @@
       "ko": {"text":"답글을 남겼습니다","sourceRevision":"232fb710eac8fcf5c2bede419213cd1410be831196a1820cb861b66891cc866c","reviewed":true},
       "fr": {"text":"a répondu","sourceRevision":"232fb710eac8fcf5c2bede419213cd1410be831196a1820cb861b66891cc866c","reviewed":true},
       "tr": {"text":"yanıt verdi","sourceRevision":"232fb710eac8fcf5c2bede419213cd1410be831196a1820cb861b66891cc866c","reviewed":true},
+      "es": {"text":"respondió a","sourceRevision":"232fb710eac8fcf5c2bede419213cd1410be831196a1820cb861b66891cc866c","reviewed":true},
       "pt": {"text":"respondeu a","sourceRevision":"232fb710eac8fcf5c2bede419213cd1410be831196a1820cb861b66891cc866c","reviewed":true}
     }
   },
@@ -438,6 +471,7 @@
       "ko": {"text":"프로필 보기","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true},
       "fr": {"text":"Voir le profil","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true},
       "tr": {"text":"Profili görüntüle","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true},
+      "es": {"text":"Ver perfil","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true},
       "pt": {"text":"Ver perfil","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true}
     }
   }

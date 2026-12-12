@@ -9,6 +9,7 @@
       "ko": {"text":"마지막 활동: {time}","sourceRevision":"aee45c6813224f0fd41e20e9d1d108b6f4fec4a1d2e63340556a0f55ac9ca587","reviewed":true},
       "fr": {"text":"Dernière activité : {time}","sourceRevision":"aee45c6813224f0fd41e20e9d1d108b6f4fec4a1d2e63340556a0f55ac9ca587","reviewed":true},
       "tr": {"text":"Son etkinlik: {time}","sourceRevision":"aee45c6813224f0fd41e20e9d1d108b6f4fec4a1d2e63340556a0f55ac9ca587","reviewed":true},
+      "es": {"text":"Última actividad {time}","sourceRevision":"aee45c6813224f0fd41e20e9d1d108b6f4fec4a1d2e63340556a0f55ac9ca587","reviewed":true},
       "pt": {"text":"Última atividade {time}","sourceRevision":"aee45c6813224f0fd41e20e9d1d108b6f4fec4a1d2e63340556a0f55ac9ca587","reviewed":true}
     }
   },
@@ -22,6 +23,7 @@
       "ko": {"text":"팔로잉","sourceRevision":"1010c7e312869287fef23f1ecca971bc0c9c3818c8a0f062b8593ba24bf2f69b","reviewed":true},
       "fr": {"text":"Suivi","sourceRevision":"1010c7e312869287fef23f1ecca971bc0c9c3818c8a0f062b8593ba24bf2f69b","reviewed":true},
       "tr": {"text":"Takip ediliyor","sourceRevision":"1010c7e312869287fef23f1ecca971bc0c9c3818c8a0f062b8593ba24bf2f69b","reviewed":true},
+      "es": {"text":"Siguiendo","sourceRevision":"1010c7e312869287fef23f1ecca971bc0c9c3818c8a0f062b8593ba24bf2f69b","reviewed":true},
       "pt": {"text":"Seguindo","sourceRevision":"1010c7e312869287fef23f1ecca971bc0c9c3818c8a0f062b8593ba24bf2f69b","reviewed":true}
     }
   },
@@ -35,6 +37,7 @@
       "ko": {"text":"가입 {date}","sourceRevision":"9feec23aa42680678bb6e86bc77564277ea7629ad042a0b51add00915b164365","reviewed":true},
       "fr": {"text":"Membre depuis {date}","sourceRevision":"9feec23aa42680678bb6e86bc77564277ea7629ad042a0b51add00915b164365","reviewed":true},
       "tr": {"text":"{date} tarihinde katıldı","sourceRevision":"9feec23aa42680678bb6e86bc77564277ea7629ad042a0b51add00915b164365","reviewed":true},
+      "es": {"text":"Se unió el {date}","sourceRevision":"9feec23aa42680678bb6e86bc77564277ea7629ad042a0b51add00915b164365","reviewed":true},
       "pt": {"text":"Entrou em {date}","sourceRevision":"9feec23aa42680678bb6e86bc77564277ea7629ad042a0b51add00915b164365","reviewed":true}
     }
   },
@@ -48,6 +51,7 @@
       "ko": {"text":"사용자 프로필","sourceRevision":"6c36ff00c22e5b07f9f6248adac4e9abeab6d65d91a729e48848dcb882d8ee25","reviewed":true},
       "fr": {"text":"Chargement du profil utilisateur","sourceRevision":"6c36ff00c22e5b07f9f6248adac4e9abeab6d65d91a729e48848dcb882d8ee25","reviewed":true},
       "tr": {"text":"Kullanıcı profili yükleniyor","sourceRevision":"6c36ff00c22e5b07f9f6248adac4e9abeab6d65d91a729e48848dcb882d8ee25","reviewed":true},
+      "es": {"text":"Cargando perfil de usuario","sourceRevision":"6c36ff00c22e5b07f9f6248adac4e9abeab6d65d91a729e48848dcb882d8ee25","reviewed":true},
       "pt": {"text":"Carregando perfil do usuário","sourceRevision":"6c36ff00c22e5b07f9f6248adac4e9abeab6d65d91a729e48848dcb882d8ee25","reviewed":true}
     }
   },
@@ -61,6 +65,7 @@
       "ko": {"text":"최근 활동","sourceRevision":"68d86d2f8501b2c4092eac22bd9088d924c3fb44b8391ceb1e9b0918ac85e0b5","reviewed":true},
       "fr": {"text":"Activité récente","sourceRevision":"68d86d2f8501b2c4092eac22bd9088d924c3fb44b8391ceb1e9b0918ac85e0b5","reviewed":true},
       "tr": {"text":"Yakın zamanda aktif","sourceRevision":"68d86d2f8501b2c4092eac22bd9088d924c3fb44b8391ceb1e9b0918ac85e0b5","reviewed":true},
+      "es": {"text":"Activo recientemente","sourceRevision":"68d86d2f8501b2c4092eac22bd9088d924c3fb44b8391ceb1e9b0918ac85e0b5","reviewed":true},
       "pt": {"text":"Ativo recentemente","sourceRevision":"68d86d2f8501b2c4092eac22bd9088d924c3fb44b8391ceb1e9b0918ac85e0b5","reviewed":true}
     }
   },
@@ -74,6 +79,7 @@
       "ko": {"text":"팔로워","sourceRevision":"92c695d12a3d7691feaaa94825ca2258ea9fcc35688a425f8e970befcf52ba3f","reviewed":true},
       "fr": {"text":"Abonnés","sourceRevision":"92c695d12a3d7691feaaa94825ca2258ea9fcc35688a425f8e970befcf52ba3f","reviewed":true},
       "tr": {"text":"Takipçi","sourceRevision":"92c695d12a3d7691feaaa94825ca2258ea9fcc35688a425f8e970befcf52ba3f","reviewed":true},
+      "es": {"text":"Seguidores","sourceRevision":"92c695d12a3d7691feaaa94825ca2258ea9fcc35688a425f8e970befcf52ba3f","reviewed":true},
       "pt": {"text":"Seguidores","sourceRevision":"92c695d12a3d7691feaaa94825ca2258ea9fcc35688a425f8e970befcf52ba3f","reviewed":true}
     }
   },
@@ -87,6 +93,7 @@
       "ko": {"text":"좋아요","sourceRevision":"46c262b6742310046d46956f398485572b867dc35f0247c33af1d80e26a7bbd3","reviewed":true},
       "fr": {"text":"Mentions J’aime","sourceRevision":"46c262b6742310046d46956f398485572b867dc35f0247c33af1d80e26a7bbd3","reviewed":true},
       "tr": {"text":"Beğeni","sourceRevision":"46c262b6742310046d46956f398485572b867dc35f0247c33af1d80e26a7bbd3","reviewed":true},
+      "es": {"text":"Me gusta","sourceRevision":"46c262b6742310046d46956f398485572b867dc35f0247c33af1d80e26a7bbd3","reviewed":true},
       "pt": {"text":"Curtidas","sourceRevision":"46c262b6742310046d46956f398485572b867dc35f0247c33af1d80e26a7bbd3","reviewed":true}
     }
   },
@@ -100,6 +107,7 @@
       "ko": {"text":"답글","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "fr": {"text":"Réponses","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "tr": {"text":"Yanıt","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
+      "es": {"text":"Respuestas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "pt": {"text":"Respostas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
     }
   },
@@ -113,6 +121,7 @@
       "ko": {"text":"게시글","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "fr": {"text":"Sujets","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "tr": {"text":"Konu","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
+      "es": {"text":"Temas","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "pt": {"text":"Tópicos","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true}
     }
   },
@@ -126,6 +135,7 @@
       "ko": {"text":"사용자 프로필은 일시적으로 사용할 수 없습니다.","sourceRevision":"c43418734c9a166efa19258d2b42e73719b5eac7f2a060a175469318707f14a6","reviewed":true},
       "fr": {"text":"Le profil utilisateur est temporairement indisponible","sourceRevision":"c43418734c9a166efa19258d2b42e73719b5eac7f2a060a175469318707f14a6","reviewed":true},
       "tr": {"text":"Kullanıcı profili geçici olarak kullanılamıyor","sourceRevision":"c43418734c9a166efa19258d2b42e73719b5eac7f2a060a175469318707f14a6","reviewed":true},
+      "es": {"text":"El perfil de usuario no está disponible temporalmente","sourceRevision":"c43418734c9a166efa19258d2b42e73719b5eac7f2a060a175469318707f14a6","reviewed":true},
       "pt": {"text":"O perfil do usuário está temporariamente indisponível","sourceRevision":"c43418734c9a166efa19258d2b42e73719b5eac7f2a060a175469318707f14a6","reviewed":true}
     }
   },
@@ -139,6 +149,7 @@
       "ko": {"text":"프로필 보기","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true},
       "fr": {"text":"Voir le profil","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true},
       "tr": {"text":"Profili görüntüle","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true},
+      "es": {"text":"Ver perfil","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true},
       "pt": {"text":"Ver perfil","sourceRevision":"b4f3239adef4cb7dfc38906f488c71237f3cdb894a408822384bdd99ce59dfc9","reviewed":true}
     }
   }

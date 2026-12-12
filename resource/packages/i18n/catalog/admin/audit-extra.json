@@ -9,6 +9,7 @@
       "ko": {"text":"앱로드","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true},
       "fr": {"text":"approuver","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true},
       "tr": {"text":"onayla","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true},
+      "es": {"text":"aprobar","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true},
       "pt": {"text":"aprovar","sourceRevision":"7c8aff23008a1ec54ad79155732052abb03f7fe9009575aa04b994f3f58d55ba","reviewed":true}
     }
   },
@@ -22,6 +23,7 @@
       "ko": {"text":"재확인","sourceRevision":"631db5aefbd781885a0c9a242fef1199edc0243ddbbf33f640a6f149b7b455de","reviewed":true},
       "fr": {"text":"revérifier","sourceRevision":"631db5aefbd781885a0c9a242fef1199edc0243ddbbf33f640a6f149b7b455de","reviewed":true},
       "tr": {"text":"yeniden denetle","sourceRevision":"631db5aefbd781885a0c9a242fef1199edc0243ddbbf33f640a6f149b7b455de","reviewed":true},
+      "es": {"text":"revisar de nuevo","sourceRevision":"631db5aefbd781885a0c9a242fef1199edc0243ddbbf33f640a6f149b7b455de","reviewed":true},
       "pt": {"text":"reavaliar","sourceRevision":"631db5aefbd781885a0c9a242fef1199edc0243ddbbf33f640a6f149b7b455de","reviewed":true}
     }
   },
@@ -35,6 +37,7 @@
       "ko": {"text":"관련 제품","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
       "fr": {"text":"rejeter","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
       "tr": {"text":"reddet","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
+      "es": {"text":"rechazar","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true},
       "pt": {"text":"rejeitar","sourceRevision":"1589091ee1f24e8cf0235578086de647a61c854370f414627b9d97bc4b914594","reviewed":true}
     }
   },
@@ -48,6 +51,7 @@
       "ko": {"text":"답글","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "fr": {"text":"réponse","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "tr": {"text":"yanıt","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
+      "es": {"text":"respuesta","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "pt": {"text":"resposta","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
     }
   },
@@ -61,6 +65,7 @@
       "ko": {"text":"게시글","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "fr": {"text":"sujet","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "tr": {"text":"konu","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
+      "es": {"text":"tema","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "pt": {"text":"tópico","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true}
     }
   },
@@ -74,6 +79,7 @@
       "ko": {"text":"활성화 상태","sourceRevision":"8a8c423e626c69574e743b23575f0f8f74f01f39ab2ee189cedb5f7852568daf","reviewed":true},
       "fr": {"text":"état d’activation","sourceRevision":"8a8c423e626c69574e743b23575f0f8f74f01f39ab2ee189cedb5f7852568daf","reviewed":true},
       "tr": {"text":"etkinleştirme durumu","sourceRevision":"8a8c423e626c69574e743b23575f0f8f74f01f39ab2ee189cedb5f7852568daf","reviewed":true},
+      "es": {"text":"estado de activación","sourceRevision":"8a8c423e626c69574e743b23575f0f8f74f01f39ab2ee189cedb5f7852568daf","reviewed":true},
       "pt": {"text":"status de ativação","sourceRevision":"8a8c423e626c69574e743b23575f0f8f74f01f39ab2ee189cedb5f7852568daf","reviewed":true}
     }
   },
@@ -87,6 +93,7 @@
       "ko": {"text":"역할","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "fr": {"text":"rôle","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "tr": {"text":"rol","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
+      "es": {"text":"rol","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "pt": {"text":"função","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true}
     }
   },
@@ -100,6 +107,7 @@
       "ko": {"text":"계정 상태","sourceRevision":"bca86cc88092ca5110e147d540e82309b19d98aa3e3a1695ff873c824d4b2805","reviewed":true},
       "fr": {"text":"état du compte","sourceRevision":"bca86cc88092ca5110e147d540e82309b19d98aa3e3a1695ff873c824d4b2805","reviewed":true},
       "tr": {"text":"hesap durumu","sourceRevision":"bca86cc88092ca5110e147d540e82309b19d98aa3e3a1695ff873c824d4b2805","reviewed":true},
+      "es": {"text":"estado de la cuenta","sourceRevision":"bca86cc88092ca5110e147d540e82309b19d98aa3e3a1695ff873c824d4b2805","reviewed":true},
       "pt": {"text":"status da conta","sourceRevision":"bca86cc88092ca5110e147d540e82309b19d98aa3e3a1695ff873c824d4b2805","reviewed":true}
     }
   },
@@ -113,6 +121,7 @@
       "ko": {"text":"보조 배지 “{badgeName}” ({badgeCode}): {reason}","sourceRevision":"dd5c407e46a4cc9b7782db575c3a231ffc255086845b61c256d5e8a12a2f367f","reviewed":true},
       "fr": {"text":"Insigne délivré -{badgeName}-Z ({badgeCode}) : {reason}","sourceRevision":"dd5c407e46a4cc9b7782db575c3a231ffc255086845b61c256d5e8a12a2f367f","reviewed":true},
       "tr": {"text":"“{badgeName}” ({badgeCode}) rozeti verildi: {reason}","sourceRevision":"dd5c407e46a4cc9b7782db575c3a231ffc255086845b61c256d5e8a12a2f367f","reviewed":true},
+      "es": {"text":"Concedió la insignia “{badgeName}” ({badgeCode}): {reason}","sourceRevision":"dd5c407e46a4cc9b7782db575c3a231ffc255086845b61c256d5e8a12a2f367f","reviewed":true},
       "pt": {"text":"Concedeu o distintivo “{badgeName}” ({badgeCode}): {reason}","sourceRevision":"dd5c407e46a4cc9b7782db575c3a231ffc255086845b61c256d5e8a12a2f367f","reviewed":true}
     }
   },
@@ -126,6 +135,7 @@
       "ko": {"text":"의 배지 “{badgeName}” ({badgeCode}): {reason}","sourceRevision":"d46222a1d531769b7c3060fd31e039816a94ed6fbb3506bbd41a450f0a33fd0a","reviewed":true},
       "fr": {"text":"Insigne annulé : {badgeName} ({badgeCode}) : {reason}","sourceRevision":"d46222a1d531769b7c3060fd31e039816a94ed6fbb3506bbd41a450f0a33fd0a","reviewed":true},
       "tr": {"text":"“{badgeName}” ({badgeCode}) rozeti iptal edildi: {reason}","sourceRevision":"d46222a1d531769b7c3060fd31e039816a94ed6fbb3506bbd41a450f0a33fd0a","reviewed":true},
+      "es": {"text":"Revocó la insignia “{badgeName}” ({badgeCode}): {reason}","sourceRevision":"d46222a1d531769b7c3060fd31e039816a94ed6fbb3506bbd41a450f0a33fd0a","reviewed":true},
       "pt": {"text":"Revogou o distintivo “{badgeName}” ({badgeCode}): {reason}","sourceRevision":"d46222a1d531769b7c3060fd31e039816a94ed6fbb3506bbd41a450f0a33fd0a","reviewed":true}
     }
   },
@@ -139,6 +149,7 @@
       "ko": {"text":"추가 모더레이터 {username}분류에 \"{categoryName}\"","sourceRevision":"1f6d1614ac3e9f6401899acc57cbf464ccb9e058a2bf4cbd9b3ee7d8413e9d1e","reviewed":true},
       "fr": {"text":"Ajouté modérateur {username} dans la catégorie \"{categoryName}\"","sourceRevision":"1f6d1614ac3e9f6401899acc57cbf464ccb9e058a2bf4cbd9b3ee7d8413e9d1e","reviewed":true},
       "tr": {"text":"“{categoryName}” kategorisine moderatör {username} eklendi","sourceRevision":"1f6d1614ac3e9f6401899acc57cbf464ccb9e058a2bf4cbd9b3ee7d8413e9d1e","reviewed":true},
+      "es": {"text":"Añadió al moderador {username} a la categoría “{categoryName}”","sourceRevision":"1f6d1614ac3e9f6401899acc57cbf464ccb9e058a2bf4cbd9b3ee7d8413e9d1e","reviewed":true},
       "pt": {"text":"Adicionou o moderador {username} à categoria “{categoryName}”","sourceRevision":"1f6d1614ac3e9f6401899acc57cbf464ccb9e058a2bf4cbd9b3ee7d8413e9d1e","reviewed":true}
     }
   },
@@ -152,6 +163,7 @@
       "ko": {"text":"분류에서 제거 된 모더레이터 {userId} \"{categoryName}\"","sourceRevision":"1ff8e872fb3580d23362ebc6b5f0c1c08a9b33c72848c493b26a35126b571ac6","reviewed":true},
       "fr": {"text":"Enlever le modérateur {userId} de la catégorie \"{categoryName}\"","sourceRevision":"1ff8e872fb3580d23362ebc6b5f0c1c08a9b33c72848c493b26a35126b571ac6","reviewed":true},
       "tr": {"text":"“{categoryName}” kategorisinden moderatör {userId} kaldırıldı","sourceRevision":"1ff8e872fb3580d23362ebc6b5f0c1c08a9b33c72848c493b26a35126b571ac6","reviewed":true},
+      "es": {"text":"Eliminó al moderador {userId} de la categoría “{categoryName}”","sourceRevision":"1ff8e872fb3580d23362ebc6b5f0c1c08a9b33c72848c493b26a35126b571ac6","reviewed":true},
       "pt": {"text":"Removeu o moderador {userId} da categoria “{categoryName}”","sourceRevision":"1ff8e872fb3580d23362ebc6b5f0c1c08a9b33c72848c493b26a35126b571ac6","reviewed":true}
     }
   },
@@ -165,6 +177,7 @@
       "ko": {"text":"검토 {type} #{subjectId} : {action}, 버전 {version} : {reason}","sourceRevision":"a87430b109dcd6cd01dd5d66682c65a6a612daf170db6de293960a3f4e67423d","reviewed":true},
       "fr": {"text":"Révisé {type} #{subjectId} : {action}, version {version} : {reason}","sourceRevision":"a87430b109dcd6cd01dd5d66682c65a6a612daf170db6de293960a3f4e67423d","reviewed":true},
       "tr": {"text":"{type} #{subjectId} incelendi: {action}, sürüm {version}: {reason}","sourceRevision":"a87430b109dcd6cd01dd5d66682c65a6a612daf170db6de293960a3f4e67423d","reviewed":true},
+      "es": {"text":"Revisó {type} #{subjectId}: {action}, versión {version}: {reason}","sourceRevision":"a87430b109dcd6cd01dd5d66682c65a6a612daf170db6de293960a3f4e67423d","reviewed":true},
       "pt": {"text":"Revisou {type} #{subjectId}: {action}, versão {version}: {reason}","sourceRevision":"a87430b109dcd6cd01dd5d66682c65a6a612daf170db6de293960a3f4e67423d","reviewed":true}
     }
   },
@@ -178,6 +191,7 @@
       "ko": {"text":"Moderator 변경된 게시글 \"{title}\"에 {status}","sourceRevision":"ef0dbaa15dd676c922c357fbd66fa627d624caf82f1bc7379880b2ef44595c72","reviewed":true},
       "fr": {"text":"Modérateur a changé le sujet \"{title}\" à {status}","sourceRevision":"ef0dbaa15dd676c922c357fbd66fa627d624caf82f1bc7379880b2ef44595c72","reviewed":true},
       "tr": {"text":"Moderatör “{title}” konusunun durumunu {status} olarak değiştirdi","sourceRevision":"ef0dbaa15dd676c922c357fbd66fa627d624caf82f1bc7379880b2ef44595c72","reviewed":true},
+      "es": {"text":"Un moderador cambió el tema “{title}” a {status}","sourceRevision":"ef0dbaa15dd676c922c357fbd66fa627d624caf82f1bc7379880b2ef44595c72","reviewed":true},
       "pt": {"text":"O moderador alterou o tópico “{title}” para {status}","sourceRevision":"ef0dbaa15dd676c922c357fbd66fa627d624caf82f1bc7379880b2ef44595c72","reviewed":true}
     }
   },
@@ -191,6 +205,7 @@
       "ko": {"text":"게시글 \"{title}\" 분류 {oldCategoryIds} -> {categoryIds}","sourceRevision":"722449c78b115058530c0755f409adeedf4ad84739afeabd07a56277f461ddf9","reviewed":true},
       "fr": {"text":"Thème \"{title}\" catégories {oldCategoryIds} -> {categoryIds}","sourceRevision":"722449c78b115058530c0755f409adeedf4ad84739afeabd07a56277f461ddf9","reviewed":true},
       "tr": {"text":"“{title}” konusunun kategorileri {oldCategoryIds} -> {categoryIds}","sourceRevision":"722449c78b115058530c0755f409adeedf4ad84739afeabd07a56277f461ddf9","reviewed":true},
+      "es": {"text":"Categorías del tema “{title}” {oldCategoryIds} -> {categoryIds}","sourceRevision":"722449c78b115058530c0755f409adeedf4ad84739afeabd07a56277f461ddf9","reviewed":true},
       "pt": {"text":"Categorias do tópico “{title}” {oldCategoryIds} -> {categoryIds}","sourceRevision":"722449c78b115058530c0755f409adeedf4ad84739afeabd07a56277f461ddf9","reviewed":true}
     }
   },
@@ -204,6 +219,7 @@
       "ko": {"text":"게시글 삭제 \"{title}\"","sourceRevision":"91c7e4127b5a300a03429e0862e23437c9915274fa990dff9cb3a5b1e3fc1bda","reviewed":true},
       "fr": {"text":"Supprimé le sujet \"{title}\"","sourceRevision":"91c7e4127b5a300a03429e0862e23437c9915274fa990dff9cb3a5b1e3fc1bda","reviewed":true},
       "tr": {"text":"“{title}” konusu silindi","sourceRevision":"91c7e4127b5a300a03429e0862e23437c9915274fa990dff9cb3a5b1e3fc1bda","reviewed":true},
+      "es": {"text":"Eliminó el tema “{title}”","sourceRevision":"91c7e4127b5a300a03429e0862e23437c9915274fa990dff9cb3a5b1e3fc1bda","reviewed":true},
       "pt": {"text":"Excluiu o tópico “{title}”","sourceRevision":"91c7e4127b5a300a03429e0862e23437c9915274fa990dff9cb3a5b1e3fc1bda","reviewed":true}
     }
   },
@@ -217,6 +233,7 @@
       "ko": {"text":"게시글 \"{title}\" 핀 무게 {oldPinWeight} -> {pinWeight}","sourceRevision":"05d10f06ad73202e634f29a6954097b92c3c8051b54944a6a01a6ac5f0220f19","reviewed":true},
       "fr": {"text":"Thème \"{title}\" poids de la broche {oldPinWeight} -> {pinWeight}","sourceRevision":"05d10f06ad73202e634f29a6954097b92c3c8051b54944a6a01a6ac5f0220f19","reviewed":true},
       "tr": {"text":"“{title}” konusunun sabitleme ağırlığı {oldPinWeight} -> {pinWeight}","sourceRevision":"05d10f06ad73202e634f29a6954097b92c3c8051b54944a6a01a6ac5f0220f19","reviewed":true},
+      "es": {"text":"Peso de fijado del tema “{title}” {oldPinWeight} -> {pinWeight}","sourceRevision":"05d10f06ad73202e634f29a6954097b92c3c8051b54944a6a01a6ac5f0220f19","reviewed":true},
       "pt": {"text":"Peso de fixação do tópico “{title}” {oldPinWeight} -> {pinWeight}","sourceRevision":"05d10f06ad73202e634f29a6954097b92c3c8051b54944a6a01a6ac5f0220f19","reviewed":true}
     }
   },
@@ -230,6 +247,7 @@
       "ko": {"text":"게시글 \"{title}\"상태가 {status}으로 변경","sourceRevision":"20fe9a13b3daad72b50c25316f2dbf4b6a3324c9e1a7c2f6227532c00a1c032f","reviewed":true},
       "fr": {"text":"Sujet \"{title}\" changé à {status}","sourceRevision":"20fe9a13b3daad72b50c25316f2dbf4b6a3324c9e1a7c2f6227532c00a1c032f","reviewed":true},
       "tr": {"text":"“{title}” konusunun durumu {status} olarak değiştirildi","sourceRevision":"20fe9a13b3daad72b50c25316f2dbf4b6a3324c9e1a7c2f6227532c00a1c032f","reviewed":true},
+      "es": {"text":"Estado del tema “{title}” cambiado a {status}","sourceRevision":"20fe9a13b3daad72b50c25316f2dbf4b6a3324c9e1a7c2f6227532c00a1c032f","reviewed":true},
       "pt": {"text":"Status do tópico “{title}” alterado para {status}","sourceRevision":"20fe9a13b3daad72b50c25316f2dbf4b6a3324c9e1a7c2f6227532c00a1c032f","reviewed":true}
     }
   },
@@ -243,6 +261,7 @@
       "ko": {"text":"업데이트된 사용자 {userId}: {changedFields}","sourceRevision":"1de26c439073b328ba93dd45013668abb1cda9e62dd5f79fec36f76fad15420b","reviewed":true},
       "fr": {"text":"Utilisateur mis à jour {userId} : {changedFields}","sourceRevision":"1de26c439073b328ba93dd45013668abb1cda9e62dd5f79fec36f76fad15420b","reviewed":true},
       "tr": {"text":"{userId} kullanıcısı güncellendi: {changedFields}","sourceRevision":"1de26c439073b328ba93dd45013668abb1cda9e62dd5f79fec36f76fad15420b","reviewed":true},
+      "es": {"text":"Actualizó al usuario {userId}: {changedFields}","sourceRevision":"1de26c439073b328ba93dd45013668abb1cda9e62dd5f79fec36f76fad15420b","reviewed":true},
       "pt": {"text":"Atualizou o usuário {userId}: {changedFields}","sourceRevision":"1de26c439073b328ba93dd45013668abb1cda9e62dd5f79fec36f76fad15420b","reviewed":true}
     }
   },
@@ -256,6 +275,7 @@
       "ko": {"text":"숨김","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
       "fr": {"text":"bloqué","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
       "tr": {"text":"engellendi","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
+      "es": {"text":"bloqueado","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
       "pt": {"text":"bloqueado","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true}
     }
   },
@@ -269,6 +289,7 @@
       "ko": {"text":"일반 정보","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
       "fr": {"text":"normale","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
       "tr": {"text":"normal","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
+      "es": {"text":"normal","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
       "pt": {"text":"normal","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true}
     }
   }

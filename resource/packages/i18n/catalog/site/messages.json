@@ -9,6 +9,7 @@
       "ko": {"text":"뒤로","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
       "fr": {"text":"Retour","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
       "tr": {"text":"Geri","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
+      "es": {"text":"Volver","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
       "pt": {"text":"Voltar","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true}
     }
   },
@@ -22,6 +23,7 @@
       "ko": {"text":"닫기","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
       "fr": {"text":"Fermer","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
       "tr": {"text":"Kapat","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
+      "es": {"text":"Cerrar","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
       "pt": {"text":"Fechar","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true}
     }
   },
@@ -35,6 +37,7 @@
       "ko": {"text":"쪽지 대화","sourceRevision":"86e9de63962c3b39da9569c4f1bef9e6f1074b935034135398813b194089c25f","reviewed":true},
       "fr": {"text":"Conversation privée","sourceRevision":"86e9de63962c3b39da9569c4f1bef9e6f1074b935034135398813b194089c25f","reviewed":true},
       "tr": {"text":"Özel mesaj sohbeti","sourceRevision":"86e9de63962c3b39da9569c4f1bef9e6f1074b935034135398813b194089c25f","reviewed":true},
+      "es": {"text":"Conversación privada","sourceRevision":"86e9de63962c3b39da9569c4f1bef9e6f1074b935034135398813b194089c25f","reviewed":true},
       "pt": {"text":"Conversa privada","sourceRevision":"86e9de63962c3b39da9569c4f1bef9e6f1074b935034135398813b194089c25f","reviewed":true}
     }
   },
@@ -48,6 +51,7 @@
       "ko": {"text":"이모티콘","sourceRevision":"203f6ba6d50b681cec0cce6733ebd828e96a3e79b49529988f631ba7000c9ad8","reviewed":true},
       "fr": {"text":"Emoji","sourceRevision":"203f6ba6d50b681cec0cce6733ebd828e96a3e79b49529988f631ba7000c9ad8","reviewed":true},
       "tr": {"text":"Emoji","sourceRevision":"203f6ba6d50b681cec0cce6733ebd828e96a3e79b49529988f631ba7000c9ad8","reviewed":true},
+      "es": {"text":"Emoji","sourceRevision":"203f6ba6d50b681cec0cce6733ebd828e96a3e79b49529988f631ba7000c9ad8","reviewed":true},
       "pt": {"text":"Emoji","sourceRevision":"203f6ba6d50b681cec0cce6733ebd828e96a3e79b49529988f631ba7000c9ad8","reviewed":true}
     }
   },
@@ -61,6 +65,7 @@
       "ko": {"text":"쪽지를 보낼 상대를 선택하세요.","sourceRevision":"014dff13565da01b363bb6385733b20412a6d29a57441739fff02a5dd6c97c23","reviewed":true},
       "fr": {"text":"Choisissez une personne à qui envoyer un message privé.","sourceRevision":"014dff13565da01b363bb6385733b20412a6d29a57441739fff02a5dd6c97c23","reviewed":true},
       "tr": {"text":"Yeni bir özel mesaj sohbeti başlatın.","sourceRevision":"014dff13565da01b363bb6385733b20412a6d29a57441739fff02a5dd6c97c23","reviewed":true},
+      "es": {"text":"Inicia una conversación privada.","sourceRevision":"014dff13565da01b363bb6385733b20412a6d29a57441739fff02a5dd6c97c23","reviewed":true},
       "pt": {"text":"Comece uma conversa privada.","sourceRevision":"014dff13565da01b363bb6385733b20412a6d29a57441739fff02a5dd6c97c23","reviewed":true}
     }
   },
@@ -74,6 +79,7 @@
       "ko": {"text":"아직 대화가 없습니다","sourceRevision":"e7777c45659293d58ad809856efa9ce56b1bd0fc5a9022fd97d7593a66d9f535","reviewed":true},
       "fr": {"text":"Aucune conversation","sourceRevision":"e7777c45659293d58ad809856efa9ce56b1bd0fc5a9022fd97d7593a66d9f535","reviewed":true},
       "tr": {"text":"Henüz sohbet yok","sourceRevision":"e7777c45659293d58ad809856efa9ce56b1bd0fc5a9022fd97d7593a66d9f535","reviewed":true},
+      "es": {"text":"Sin conversaciones","sourceRevision":"e7777c45659293d58ad809856efa9ce56b1bd0fc5a9022fd97d7593a66d9f535","reviewed":true},
       "pt": {"text":"Nenhuma conversa","sourceRevision":"e7777c45659293d58ad809856efa9ce56b1bd0fc5a9022fd97d7593a66d9f535","reviewed":true}
     }
   },
@@ -87,6 +93,7 @@
       "ko": {"text":"Enter로 보내기, Shift + Enter로 줄 바꿈","sourceRevision":"0e3c86a93ae2a90be402e041af0559bbc41d3a7b4d4fdcde448e98a491c76e41","reviewed":true},
       "fr": {"text":"Entrée pour envoyer, Maj + Entrée pour passer à la ligne","sourceRevision":"0e3c86a93ae2a90be402e041af0559bbc41d3a7b4d4fdcde448e98a491c76e41","reviewed":true},
       "tr": {"text":"Göndermek için Enter, yeni satır için Shift + Enter","sourceRevision":"0e3c86a93ae2a90be402e041af0559bbc41d3a7b4d4fdcde448e98a491c76e41","reviewed":true},
+      "es": {"text":"Intro para enviar, Mayús + Intro para un salto de línea","sourceRevision":"0e3c86a93ae2a90be402e041af0559bbc41d3a7b4d4fdcde448e98a491c76e41","reviewed":true},
       "pt": {"text":"Enter para enviar, Shift + Enter para nova linha","sourceRevision":"0e3c86a93ae2a90be402e041af0559bbc41d3a7b4d4fdcde448e98a491c76e41","reviewed":true}
     }
   },
@@ -100,6 +107,7 @@
       "ko": {"text":"{user} 님에게 첫 쪽지를 보내 보세요.","sourceRevision":"1bf0bb6a2238036a4bf05522df66da433e6f5f53f0cd11783e7cc3b3c8c6c63e","reviewed":true},
       "fr": {"text":"Envoyez un premier message à {user}.","sourceRevision":"1bf0bb6a2238036a4bf05522df66da433e6f5f53f0cd11783e7cc3b3c8c6c63e","reviewed":true},
       "tr": {"text":"{user} kullanıcısına ilk mesajı gönderin.","sourceRevision":"1bf0bb6a2238036a4bf05522df66da433e6f5f53f0cd11783e7cc3b3c8c6c63e","reviewed":true},
+      "es": {"text":"Envía el primer mensaje a {user}.","sourceRevision":"1bf0bb6a2238036a4bf05522df66da433e6f5f53f0cd11783e7cc3b3c8c6c63e","reviewed":true},
       "pt": {"text":"Envie a primeira mensagem para {user}.","sourceRevision":"1bf0bb6a2238036a4bf05522df66da433e6f5f53f0cd11783e7cc3b3c8c6c63e","reviewed":true}
     }
   },
@@ -113,6 +121,7 @@
       "ko": {"text":"메시지를 입력하세요…","sourceRevision":"afcc0142c27ae5ce0312af998dc9dfe3fea285f940270cdf13ec23b98748b025","reviewed":true},
       "fr": {"text":"Écrivez un message…","sourceRevision":"afcc0142c27ae5ce0312af998dc9dfe3fea285f940270cdf13ec23b98748b025","reviewed":true},
       "tr": {"text":"Mesaj yazın…","sourceRevision":"afcc0142c27ae5ce0312af998dc9dfe3fea285f940270cdf13ec23b98748b025","reviewed":true},
+      "es": {"text":"Escribe un mensaje…","sourceRevision":"afcc0142c27ae5ce0312af998dc9dfe3fea285f940270cdf13ec23b98748b025","reviewed":true},
       "pt": {"text":"Digite uma mensagem…","sourceRevision":"afcc0142c27ae5ce0312af998dc9dfe3fea285f940270cdf13ec23b98748b025","reviewed":true}
     }
   },
@@ -126,6 +135,7 @@
       "ko": {"text":"쪽지를 불러오지 못했습니다.","sourceRevision":"4f7302b2eb105c0677509b92a905f09085d31cde8b2523653cb4fa07aa9c06bc","reviewed":true},
       "fr": {"text":"Impossible de charger les messages.","sourceRevision":"4f7302b2eb105c0677509b92a905f09085d31cde8b2523653cb4fa07aa9c06bc","reviewed":true},
       "tr": {"text":"Mesajlar yüklenemedi.","sourceRevision":"4f7302b2eb105c0677509b92a905f09085d31cde8b2523653cb4fa07aa9c06bc","reviewed":true},
+      "es": {"text":"No se pudieron cargar los mensajes.","sourceRevision":"4f7302b2eb105c0677509b92a905f09085d31cde8b2523653cb4fa07aa9c06bc","reviewed":true},
       "pt": {"text":"Não foi possível carregar as mensagens.","sourceRevision":"4f7302b2eb105c0677509b92a905f09085d31cde8b2523653cb4fa07aa9c06bc","reviewed":true}
     }
   },
@@ -139,6 +149,7 @@
       "ko": {"text":"이전 쪽지 불러오기","sourceRevision":"51b36bb145ace3ed4c3c4dd46bac7a5cca97ceaf9b22d95eedef5c50bcc100f9","reviewed":true},
       "fr": {"text":"Charger les messages précédents","sourceRevision":"51b36bb145ace3ed4c3c4dd46bac7a5cca97ceaf9b22d95eedef5c50bcc100f9","reviewed":true},
       "tr": {"text":"Daha önceki mesajları yükle","sourceRevision":"51b36bb145ace3ed4c3c4dd46bac7a5cca97ceaf9b22d95eedef5c50bcc100f9","reviewed":true},
+      "es": {"text":"Cargar mensajes anteriores","sourceRevision":"51b36bb145ace3ed4c3c4dd46bac7a5cca97ceaf9b22d95eedef5c50bcc100f9","reviewed":true},
       "pt": {"text":"Carregar mensagens anteriores","sourceRevision":"51b36bb145ace3ed4c3c4dd46bac7a5cca97ceaf9b22d95eedef5c50bcc100f9","reviewed":true}
     }
   },
@@ -152,6 +163,7 @@
       "ko": {"text":"쪽지를 불러오는 중…","sourceRevision":"83f9a0ea0b9f3470057e34740dede36828ed603b52e8033dd0f1817082141b2e","reviewed":true},
       "fr": {"text":"Chargement des messages…","sourceRevision":"83f9a0ea0b9f3470057e34740dede36828ed603b52e8033dd0f1817082141b2e","reviewed":true},
       "tr": {"text":"Mesajlar yükleniyor…","sourceRevision":"83f9a0ea0b9f3470057e34740dede36828ed603b52e8033dd0f1817082141b2e","reviewed":true},
+      "es": {"text":"Cargando mensajes…","sourceRevision":"83f9a0ea0b9f3470057e34740dede36828ed603b52e8033dd0f1817082141b2e","reviewed":true},
       "pt": {"text":"Carregando mensagens…","sourceRevision":"83f9a0ea0b9f3470057e34740dede36828ed603b52e8033dd0f1817082141b2e","reviewed":true}
     }
   },
@@ -165,6 +177,7 @@
       "ko": {"text":"더 보기","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
       "fr": {"text":"Plus","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
       "tr": {"text":"Daha fazla","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
+      "es": {"text":"Más","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
       "pt": {"text":"Mais","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true}
     }
   },
@@ -178,6 +191,7 @@
       "ko": {"text":"새 메시지","sourceRevision":"ae99aef16efb6ad9b603d3ca6db634a6c5d4aeee02d3540835a9047f9700cd03","reviewed":true},
       "fr": {"text":"Nouveau message","sourceRevision":"ae99aef16efb6ad9b603d3ca6db634a6c5d4aeee02d3540835a9047f9700cd03","reviewed":true},
       "tr": {"text":"Yeni mesaj","sourceRevision":"ae99aef16efb6ad9b603d3ca6db634a6c5d4aeee02d3540835a9047f9700cd03","reviewed":true},
+      "es": {"text":"Nuevo mensaje","sourceRevision":"ae99aef16efb6ad9b603d3ca6db634a6c5d4aeee02d3540835a9047f9700cd03","reviewed":true},
       "pt": {"text":"Nova mensagem","sourceRevision":"ae99aef16efb6ad9b603d3ca6db634a6c5d4aeee02d3540835a9047f9700cd03","reviewed":true}
     }
   },
@@ -191,6 +205,7 @@
       "ko": {"text":"쪽지를 보낼 수 있는 사용자가 없습니다.","sourceRevision":"d102ee6f5de7e800d3662cd2414a9b3d70bf42146bb72e58e8051591bed99c82","reviewed":true},
       "fr": {"text":"Aucun utilisateur à qui écrire.","sourceRevision":"d102ee6f5de7e800d3662cd2414a9b3d70bf42146bb72e58e8051591bed99c82","reviewed":true},
       "tr": {"text":"İletişime geçilebilecek kullanıcı yok.","sourceRevision":"d102ee6f5de7e800d3662cd2414a9b3d70bf42146bb72e58e8051591bed99c82","reviewed":true},
+      "es": {"text":"No hay usuarios con los que contactar.","sourceRevision":"d102ee6f5de7e800d3662cd2414a9b3d70bf42146bb72e58e8051591bed99c82","reviewed":true},
       "pt": {"text":"Nenhum usuário disponível para contato.","sourceRevision":"d102ee6f5de7e800d3662cd2414a9b3d70bf42146bb72e58e8051591bed99c82","reviewed":true}
     }
   },
@@ -204,6 +219,7 @@
       "ko": {"text":"아직 쪽지가 없습니다","sourceRevision":"14f0a8ad258798797653d2fe7d0cbeb65cd9ec79d7bf7bdc4606094c14e9e18e","reviewed":true},
       "fr": {"text":"Aucun message pour le moment","sourceRevision":"14f0a8ad258798797653d2fe7d0cbeb65cd9ec79d7bf7bdc4606094c14e9e18e","reviewed":true},
       "tr": {"text":"Henüz mesaj yok","sourceRevision":"14f0a8ad258798797653d2fe7d0cbeb65cd9ec79d7bf7bdc4606094c14e9e18e","reviewed":true},
+      "es": {"text":"Aún no hay mensajes","sourceRevision":"14f0a8ad258798797653d2fe7d0cbeb65cd9ec79d7bf7bdc4606094c14e9e18e","reviewed":true},
       "pt": {"text":"Nenhuma mensagem ainda","sourceRevision":"14f0a8ad258798797653d2fe7d0cbeb65cd9ec79d7bf7bdc4606094c14e9e18e","reviewed":true}
     }
   },
@@ -217,6 +233,7 @@
       "ko": {"text":"다시 불러오기","sourceRevision":"01481fd1cf9f24ed85dfe57ed56336afda360795589c03b560dbbf89f801d38d","reviewed":true},
       "fr": {"text":"Réessayer","sourceRevision":"01481fd1cf9f24ed85dfe57ed56336afda360795589c03b560dbbf89f801d38d","reviewed":true},
       "tr": {"text":"Yüklemeyi yeniden dene","sourceRevision":"01481fd1cf9f24ed85dfe57ed56336afda360795589c03b560dbbf89f801d38d","reviewed":true},
+      "es": {"text":"Reintentar carga","sourceRevision":"01481fd1cf9f24ed85dfe57ed56336afda360795589c03b560dbbf89f801d38d","reviewed":true},
       "pt": {"text":"Tentar carregar novamente","sourceRevision":"01481fd1cf9f24ed85dfe57ed56336afda360795589c03b560dbbf89f801d38d","reviewed":true}
     }
   },
@@ -230,6 +247,7 @@
       "ko": {"text":"최신 쪽지로 이동","sourceRevision":"ab826a3b1cb5fc3ac2ef9dc48b524fcb65a3537313baa9d0e7488d62f9c3aaa8","reviewed":true},
       "fr": {"text":"Aller au dernier message","sourceRevision":"ab826a3b1cb5fc3ac2ef9dc48b524fcb65a3537313baa9d0e7488d62f9c3aaa8","reviewed":true},
       "tr": {"text":"En son mesaja kaydır","sourceRevision":"ab826a3b1cb5fc3ac2ef9dc48b524fcb65a3537313baa9d0e7488d62f9c3aaa8","reviewed":true},
+      "es": {"text":"Ir al mensaje más reciente","sourceRevision":"ab826a3b1cb5fc3ac2ef9dc48b524fcb65a3537313baa9d0e7488d62f9c3aaa8","reviewed":true},
       "pt": {"text":"Ir para a mensagem mais recente","sourceRevision":"ab826a3b1cb5fc3ac2ef9dc48b524fcb65a3537313baa9d0e7488d62f9c3aaa8","reviewed":true}
     }
   },
@@ -243,6 +261,7 @@
       "ko": {"text":"대화 검색…","sourceRevision":"22b2e8a7522ce6ba6021ddb6ec3709d3f272a493e612bc6a93bab223b84902a3","reviewed":true},
       "fr": {"text":"Rechercher une conversation…","sourceRevision":"22b2e8a7522ce6ba6021ddb6ec3709d3f272a493e612bc6a93bab223b84902a3","reviewed":true},
       "tr": {"text":"Sohbetlerde ara…","sourceRevision":"22b2e8a7522ce6ba6021ddb6ec3709d3f272a493e612bc6a93bab223b84902a3","reviewed":true},
+      "es": {"text":"Buscar conversaciones…","sourceRevision":"22b2e8a7522ce6ba6021ddb6ec3709d3f272a493e612bc6a93bab223b84902a3","reviewed":true},
       "pt": {"text":"Buscar conversas…","sourceRevision":"22b2e8a7522ce6ba6021ddb6ec3709d3f272a493e612bc6a93bab223b84902a3","reviewed":true}
     }
   },
@@ -256,6 +275,7 @@
       "ko": {"text":"사용자 검색…","sourceRevision":"08e6b517d6c529e8d52c5e3f7af2eb7fb967e9053402ca74f6f21b76d580f504","reviewed":true},
       "fr": {"text":"Rechercher un utilisateur…","sourceRevision":"08e6b517d6c529e8d52c5e3f7af2eb7fb967e9053402ca74f6f21b76d580f504","reviewed":true},
       "tr": {"text":"Kullanıcı ara…","sourceRevision":"08e6b517d6c529e8d52c5e3f7af2eb7fb967e9053402ca74f6f21b76d580f504","reviewed":true},
+      "es": {"text":"Buscar usuarios…","sourceRevision":"08e6b517d6c529e8d52c5e3f7af2eb7fb967e9053402ca74f6f21b76d580f504","reviewed":true},
       "pt": {"text":"Buscar usuários…","sourceRevision":"08e6b517d6c529e8d52c5e3f7af2eb7fb967e9053402ca74f6f21b76d580f504","reviewed":true}
     }
   },
@@ -269,6 +289,7 @@
       "ko": {"text":"대화 선택","sourceRevision":"c4bfb61454fa609196df51082753d19c88076ea05a7d5805dc155d4546fdfb75","reviewed":true},
       "fr": {"text":"Sélectionner une conversation","sourceRevision":"c4bfb61454fa609196df51082753d19c88076ea05a7d5805dc155d4546fdfb75","reviewed":true},
       "tr": {"text":"Bir sohbet seçin","sourceRevision":"c4bfb61454fa609196df51082753d19c88076ea05a7d5805dc155d4546fdfb75","reviewed":true},
+      "es": {"text":"Selecciona una conversación","sourceRevision":"c4bfb61454fa609196df51082753d19c88076ea05a7d5805dc155d4546fdfb75","reviewed":true},
       "pt": {"text":"Selecione uma conversa","sourceRevision":"c4bfb61454fa609196df51082753d19c88076ea05a7d5805dc155d4546fdfb75","reviewed":true}
     }
   },
@@ -282,6 +303,7 @@
       "ko": {"text":"왼쪽에서 대화를 선택하거나 새 쪽지를 보내세요.","sourceRevision":"b6a811ed2dc38da0fe1943bb7935d84a9f04e0badde0d56c42f84eefea7a098c","reviewed":true},
       "fr": {"text":"Choisissez une conversation à gauche ou envoyez un nouveau message.","sourceRevision":"b6a811ed2dc38da0fe1943bb7935d84a9f04e0badde0d56c42f84eefea7a098c","reviewed":true},
       "tr": {"text":"Soldan bir sohbet seçin veya yeni bir sohbet başlatın.","sourceRevision":"b6a811ed2dc38da0fe1943bb7935d84a9f04e0badde0d56c42f84eefea7a098c","reviewed":true},
+      "es": {"text":"Elige una conversación a la izquierda o inicia una nueva.","sourceRevision":"b6a811ed2dc38da0fe1943bb7935d84a9f04e0badde0d56c42f84eefea7a098c","reviewed":true},
       "pt": {"text":"Escolha uma conversa à esquerda ou comece uma nova.","sourceRevision":"b6a811ed2dc38da0fe1943bb7935d84a9f04e0badde0d56c42f84eefea7a098c","reviewed":true}
     }
   },
@@ -295,6 +317,7 @@
       "ko": {"text":"보내기","sourceRevision":"18ad7b3e7d99e4790ae879a72ec09741fec8753f9292d1609b180f799d416181","reviewed":true},
       "fr": {"text":"Envoyer","sourceRevision":"18ad7b3e7d99e4790ae879a72ec09741fec8753f9292d1609b180f799d416181","reviewed":true},
       "tr": {"text":"Gönder","sourceRevision":"18ad7b3e7d99e4790ae879a72ec09741fec8753f9292d1609b180f799d416181","reviewed":true},
+      "es": {"text":"Enviar","sourceRevision":"18ad7b3e7d99e4790ae879a72ec09741fec8753f9292d1609b180f799d416181","reviewed":true},
       "pt": {"text":"Enviar","sourceRevision":"18ad7b3e7d99e4790ae879a72ec09741fec8753f9292d1609b180f799d416181","reviewed":true}
     }
   },
@@ -308,6 +331,7 @@
       "ko": {"text":"쪽지를 보내지 못했습니다.","sourceRevision":"7de1fe19e1759b6f25ae55e5f2ba38794d02c63561fe6c134b5175c8eec2d9c8","reviewed":true},
       "fr": {"text":"Impossible d’envoyer le message.","sourceRevision":"7de1fe19e1759b6f25ae55e5f2ba38794d02c63561fe6c134b5175c8eec2d9c8","reviewed":true},
       "tr": {"text":"Mesaj gönderilemedi.","sourceRevision":"7de1fe19e1759b6f25ae55e5f2ba38794d02c63561fe6c134b5175c8eec2d9c8","reviewed":true},
+      "es": {"text":"No se pudo enviar el mensaje.","sourceRevision":"7de1fe19e1759b6f25ae55e5f2ba38794d02c63561fe6c134b5175c8eec2d9c8","reviewed":true},
       "pt": {"text":"Não foi possível enviar a mensagem.","sourceRevision":"7de1fe19e1759b6f25ae55e5f2ba38794d02c63561fe6c134b5175c8eec2d9c8","reviewed":true}
     }
   },
@@ -321,6 +345,7 @@
       "ko": {"text":"보내는 중…","sourceRevision":"dc412279c612ec7abc2f0a32a42446d6aeb9904b02a99cc5812d2b05540b742d","reviewed":true},
       "fr": {"text":"Envoi en cours…","sourceRevision":"dc412279c612ec7abc2f0a32a42446d6aeb9904b02a99cc5812d2b05540b742d","reviewed":true},
       "tr": {"text":"Gönderiliyor…","sourceRevision":"dc412279c612ec7abc2f0a32a42446d6aeb9904b02a99cc5812d2b05540b742d","reviewed":true},
+      "es": {"text":"Enviando…","sourceRevision":"dc412279c612ec7abc2f0a32a42446d6aeb9904b02a99cc5812d2b05540b742d","reviewed":true},
       "pt": {"text":"Enviando…","sourceRevision":"dc412279c612ec7abc2f0a32a42446d6aeb9904b02a99cc5812d2b05540b742d","reviewed":true}
     }
   },
@@ -334,6 +359,7 @@
       "ko": {"text":"대화 시작","sourceRevision":"54f4789774f93205bda138178b1d56447de3c157abae361cb402c26381bdeed8","reviewed":true},
       "fr": {"text":"Démarrer la conversation","sourceRevision":"54f4789774f93205bda138178b1d56447de3c157abae361cb402c26381bdeed8","reviewed":true},
       "tr": {"text":"Sohbete başla","sourceRevision":"54f4789774f93205bda138178b1d56447de3c157abae361cb402c26381bdeed8","reviewed":true},
+      "es": {"text":"Empezar a chatear","sourceRevision":"54f4789774f93205bda138178b1d56447de3c157abae361cb402c26381bdeed8","reviewed":true},
       "pt": {"text":"Iniciar conversa","sourceRevision":"54f4789774f93205bda138178b1d56447de3c157abae361cb402c26381bdeed8","reviewed":true}
     }
   },
@@ -347,6 +373,7 @@
       "ko": {"text":"쪽지","sourceRevision":"640a8ce5612eff0efdf1b4f6c0aef12b78ae67614955b09804042f06039db22a","reviewed":true},
       "fr": {"text":"Messages privés","sourceRevision":"640a8ce5612eff0efdf1b4f6c0aef12b78ae67614955b09804042f06039db22a","reviewed":true},
       "tr": {"text":"Özel mesajlar","sourceRevision":"640a8ce5612eff0efdf1b4f6c0aef12b78ae67614955b09804042f06039db22a","reviewed":true},
+      "es": {"text":"Mensajes","sourceRevision":"640a8ce5612eff0efdf1b4f6c0aef12b78ae67614955b09804042f06039db22a","reviewed":true},
       "pt": {"text":"Mensagens","sourceRevision":"640a8ce5612eff0efdf1b4f6c0aef12b78ae67614955b09804042f06039db22a","reviewed":true}
     }
   },
@@ -360,6 +387,7 @@
       "ko": {"text":"오늘","sourceRevision":"08e25934e521f360401675b884d6267ac10fbc59e8e6a5cd7652412197efbc12","reviewed":true},
       "fr": {"text":"Aujourd’hui","sourceRevision":"08e25934e521f360401675b884d6267ac10fbc59e8e6a5cd7652412197efbc12","reviewed":true},
       "tr": {"text":"Bugün","sourceRevision":"08e25934e521f360401675b884d6267ac10fbc59e8e6a5cd7652412197efbc12","reviewed":true},
+      "es": {"text":"Hoy","sourceRevision":"08e25934e521f360401675b884d6267ac10fbc59e8e6a5cd7652412197efbc12","reviewed":true},
       "pt": {"text":"Hoje","sourceRevision":"08e25934e521f360401675b884d6267ac10fbc59e8e6a5cd7652412197efbc12","reviewed":true}
     }
   }
