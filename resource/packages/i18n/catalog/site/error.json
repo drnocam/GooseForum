@@ -7,7 +7,8 @@
       "it": {"text":"Indietro","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
       "ru": {"text":"Назад","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
       "ko": {"text":"뒤로","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
-      "fr": {"text":"Retour","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true}
+      "fr": {"text":"Retour","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true},
+      "tr": {"text":"Geri","sourceRevision":"14e287267db59b71c23f3d0b793e55d516adaabb83b3cec0da1aee732b044fe6","reviewed":true}
     }
   },
   "fallbackMessage": {
@@ -18,7 +19,8 @@
       "it": {"text":"La pagina non poteva essere caricata.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true},
       "ru": {"text":"Не удалось загрузить страницу.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true},
       "ko": {"text":"페이지는로드 할 수 없습니다.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true},
-      "fr": {"text":"La page n’a pas pu être chargée.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true}
+      "fr": {"text":"La page n’a pas pu être chargée.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true},
+      "tr": {"text":"Sayfa yüklenemedi.","sourceRevision":"19e66b427fca9126da6f7e39e360a0dd6bb32d7f6d0069f762c4a8d9dec9949b","reviewed":true}
     }
   },
   "home": {
@@ -29,7 +31,8 @@
       "it": {"text":"Inizio","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true},
       "ru": {"text":"Главная","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true},
       "ko": {"text":"홈","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true},
-      "fr": {"text":"Accueil","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true}
+      "fr": {"text":"Accueil","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true},
+      "tr": {"text":"Ana sayfa","sourceRevision":"bfc649bf4fef368bce8d1e688a6e5395c3a2103f57765f9167af5015e3bb141e","reviewed":true}
     }
   },
   "messages.page.notFound": {
@@ -40,7 +43,8 @@
       "it": {"text":"Questa pagina non esiste o è stata rimossa.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
       "ru": {"text":"Эта страница не существует или была удалена.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
       "ko": {"text":"이 페이지는 존재하지 않거나 제거되었습니다.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
-      "fr": {"text":"Cette page n’existe pas ou a été supprimée.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true}
+      "fr": {"text":"Cette page n’existe pas ou a été supprimée.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
+      "tr": {"text":"Sayfa mevcut değil veya silinmiş.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true}
     }
   },
   "messages.route.notFound": {
@@ -51,7 +55,8 @@
       "it": {"text":"Il percorso non è definito. Controllare l’URL e il metodo di richiesta.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
       "ru": {"text":"Маршрут не определён. Проверьте URL и метод запроса.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
       "ko": {"text":"경로는 정의되지 않습니다. URL 및 요청 방법을 확인하십시오.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
-      "fr": {"text":"La route n’est pas définie. Vérifiez l’URL et la méthode de requête.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true}
+      "fr": {"text":"La route n’est pas définie. Vérifiez l’URL et la méthode de requête.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
+      "tr": {"text":"Rota tanımlı değil. Lütfen URL'yi ve istek yöntemini kontrol edin.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true}
     }
   },
   "notFoundTitle": {
@@ -62,7 +67,8 @@
       "it": {"text":"Pagina non trovata","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true},
       "ru": {"text":"Страница не найдена","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true},
       "ko": {"text":"페이지 찾을 수 없습니다","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true},
-      "fr": {"text":"Page introuvable","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true}
+      "fr": {"text":"Page introuvable","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true},
+      "tr": {"text":"Sayfa bulunamadı","sourceRevision":"013e98a8175cf5e25eb286836cefd7cc60c4c59a4327b8a1a9e547ea7aaa6ef8","reviewed":true}
     }
   }
 }

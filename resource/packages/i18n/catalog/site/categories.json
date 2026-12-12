@@ -7,7 +7,8 @@
       "it": {"text":"Al momento non ci sono categorie disponibili.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true},
       "ru": {"text":"Сейчас для вас нет доступных категорий.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true},
       "ko": {"text":"현재 당신은 할 수있는 분류가 없습니다.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true},
-      "fr": {"text":"Il n’y a pas de catégories à votre disposition en ce moment.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true}
+      "fr": {"text":"Il n’y a pas de catégories à votre disposition en ce moment.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true},
+      "tr": {"text":"Şu anda görüntüleyebileceğiniz bir kategori yok.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true}
     }
   },
   "emptyTitle": {
@@ -18,7 +19,8 @@
       "it": {"text":"Nessuna categoria","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true},
       "ru": {"text":"Нет категорий","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true},
       "ko": {"text":"분류 없음","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true},
-      "fr": {"text":"Aucune catégorie","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true}
+      "fr": {"text":"Aucune catégorie","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true},
+      "tr": {"text":"Henüz kategori yok","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true}
     }
   },
   "noDescription": {
@@ -29,7 +31,8 @@
       "it": {"text":"Questa categoria non ha ancora una descrizione.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true},
       "ru": {"text":"У этой категории пока нет описания.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true},
       "ko": {"text":"이 분류는 아직 설명이 없습니다.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true},
-      "fr": {"text":"Cette catégorie n’a pas encore de description.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true}
+      "fr": {"text":"Cette catégorie n’a pas encore de description.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true},
+      "tr": {"text":"Bu kategorinin henüz açıklaması yok.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true}
     }
   },
   "subtitle": {
@@ -40,7 +43,8 @@
       "it": {"text":"Esplora gli spazi della community e trova le discussioni che ti interessano.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true},
       "ru": {"text":"Изучайте пространства сообщества и находите обсуждения, которые вам интересны.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true},
       "ko": {"text":"커뮤니티 공간 검색 및 관심있는 대화 찾기.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true},
-      "fr": {"text":"Parcourez les espaces communautaires et trouvez des conversations qui vous intéressent.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true}
+      "fr": {"text":"Parcourez les espaces communautaires et trouvez des conversations qui vous intéressent.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true},
+      "tr": {"text":"Topluluğun tartışma alanlarına göz atın ve ilginizi çeken konuları bulun.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true}
     }
   },
   "title": {
@@ -51,7 +55,8 @@
       "it": {"text":"Tutte le categorie","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true},
       "ru": {"text":"Все категории","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true},
       "ko": {"text":"모든 분류","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true},
-      "fr": {"text":"Toutes les catégories","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true}
+      "fr": {"text":"Toutes les catégories","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true},
+      "tr": {"text":"Tüm kategoriler","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true}
     }
   },
   "topicCount": {
@@ -62,7 +67,8 @@
       "it": {"text":"{total} argomenti","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true},
       "ru": {"text":"Тем: {total}","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true},
       "ko": {"text":"{total} 게시글","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true},
-      "fr": {"text":"{total} sujets","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true}
+      "fr": {"text":"{total} sujets","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true},
+      "tr": {"text":"{total} konu","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true}
     }
   },
   "total": {
@@ -73,7 +79,8 @@
       "it": {"text":"{count} categorie","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true},
       "ru": {"text":"Категорий: {count}","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true},
       "ko": {"text":"{count}분류","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true},
-      "fr": {"text":"{count} catégories","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true}
+      "fr": {"text":"{count} catégories","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true},
+      "tr": {"text":"{count} kategori","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true}
     }
   }
 }
