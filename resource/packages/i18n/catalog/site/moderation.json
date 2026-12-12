@@ -11,7 +11,8 @@
       "tr": {"text":"İşlem","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "de": {"text":"Aktion","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "es": {"text":"Acción","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
-      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
+      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "ar": {"text":"الإجراء","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
   },
   "blocked.emptyDescription": {
@@ -26,7 +27,8 @@
       "tr": {"text":"Yetki alanınızda işlem bekleyen içerik yok.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true},
       "de": {"text":"In deinem Bereich gibt es momentan nichts zu bearbeiten.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true},
       "es": {"text":"Ahora mismo no hay nada que gestionar en tu ámbito.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true},
-      "pt": {"text":"Não há nada a tratar no seu escopo no momento.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true}
+      "pt": {"text":"Não há nada a tratar no seu escopo no momento.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true},
+      "ar": {"text":"لا يوجد ما يتطلب إجراءً ضمن نطاقك حاليًا.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true}
     }
   },
   "blocked.emptyTitle": {
@@ -41,7 +43,8 @@
       "tr": {"text":"Engellenmiş gönderi yok","sourceRevision":"c679842623c402666327a8b35d487914714b9cfd44e2734a77544dc4af8ff877","reviewed":true},
       "de": {"text":"Keine gesperrten Beiträge","sourceRevision":"c679842623c402666327a8b35d487914714b9cfd44e2734a77544dc4af8ff877","reviewed":true},
       "es": {"text":"No hay publicaciones bloqueadas","sourceRevision":"c679842623c402666327a8b35d487914714b9cfd44e2734a77544dc4af8ff877","reviewed":true},
-      "pt": {"text":"Nenhuma publicação bloqueada","sourceRevision":"c679842623c402666327a8b35d487914714b9cfd44e2734a77544dc4af8ff877","reviewed":true}
+      "pt": {"text":"Nenhuma publicação bloqueada","sourceRevision":"c679842623c402666327a8b35d487914714b9cfd44e2734a77544dc4af8ff877","reviewed":true},
+      "ar": {"text":"لا توجد منشورات محظورة","sourceRevision":"c679842623c402666327a8b35d487914714b9cfd44e2734a77544dc4af8ff877","reviewed":true}
     }
   },
   "blocked.loadFailed": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Gönderi güncellenemedi.","sourceRevision":"9eff693c964db59e0f40574b90e91218a026f1d1f640cf874f0f132658d6d176","reviewed":true},
       "de": {"text":"Beitrag konnte nicht aktualisiert werden.","sourceRevision":"9eff693c964db59e0f40574b90e91218a026f1d1f640cf874f0f132658d6d176","reviewed":true},
       "es": {"text":"No se pudo actualizar la publicación.","sourceRevision":"9eff693c964db59e0f40574b90e91218a026f1d1f640cf874f0f132658d6d176","reviewed":true},
-      "pt": {"text":"Falha ao atualizar a publicação.","sourceRevision":"9eff693c964db59e0f40574b90e91218a026f1d1f640cf874f0f132658d6d176","reviewed":true}
+      "pt": {"text":"Falha ao atualizar a publicação.","sourceRevision":"9eff693c964db59e0f40574b90e91218a026f1d1f640cf874f0f132658d6d176","reviewed":true},
+      "ar": {"text":"تعذّر تحديث المنشور.","sourceRevision":"9eff693c964db59e0f40574b90e91218a026f1d1f640cf874f0f132658d6d176","reviewed":true}
     }
   },
   "blocked.next": {
@@ -71,7 +75,8 @@
       "tr": {"text":"Sonraki sayfa","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "de": {"text":"Nächste Seite","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "es": {"text":"Página siguiente","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
-      "pt": {"text":"Próxima página","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true}
+      "pt": {"text":"Próxima página","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
+      "ar": {"text":"الصفحة التالية","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true}
     }
   },
   "blocked.restore": {
@@ -86,7 +91,8 @@
       "tr": {"text":"Engeli kaldır","sourceRevision":"45c194040c5616870b9ed479157cf7bf2d3fda0d15751938ce30c91139460ee1","reviewed":true},
       "de": {"text":"Wiederherstellen","sourceRevision":"45c194040c5616870b9ed479157cf7bf2d3fda0d15751938ce30c91139460ee1","reviewed":true},
       "es": {"text":"Restaurar","sourceRevision":"45c194040c5616870b9ed479157cf7bf2d3fda0d15751938ce30c91139460ee1","reviewed":true},
-      "pt": {"text":"Desbloquear","sourceRevision":"45c194040c5616870b9ed479157cf7bf2d3fda0d15751938ce30c91139460ee1","reviewed":true}
+      "pt": {"text":"Desbloquear","sourceRevision":"45c194040c5616870b9ed479157cf7bf2d3fda0d15751938ce30c91139460ee1","reviewed":true},
+      "ar": {"text":"استعادة","sourceRevision":"45c194040c5616870b9ed479157cf7bf2d3fda0d15751938ce30c91139460ee1","reviewed":true}
     }
   },
   "description": {
@@ -101,7 +107,8 @@
       "tr": {"text":"Sorumlu olduğunuz alandaki topluluk yönetimi işlerini tek yerden yürütün.","sourceRevision":"ec28dfcf90d7edc186d0b6e344874e4c7dc5d436a97e073c2b0cb88d15b8b4dc","reviewed":true},
       "de": {"text":"Erledige Moderationsaufgaben innerhalb deines Bereichs.","sourceRevision":"ec28dfcf90d7edc186d0b6e344874e4c7dc5d436a97e073c2b0cb88d15b8b4dc","reviewed":true},
       "es": {"text":"Gestiona las tareas de administración de la comunidad dentro de tu ámbito.","sourceRevision":"ec28dfcf90d7edc186d0b6e344874e4c7dc5d436a97e073c2b0cb88d15b8b4dc","reviewed":true},
-      "pt": {"text":"Trate aqui as tarefas de moderação da comunidade dentro do seu escopo.","sourceRevision":"ec28dfcf90d7edc186d0b6e344874e4c7dc5d436a97e073c2b0cb88d15b8b4dc","reviewed":true}
+      "pt": {"text":"Trate aqui as tarefas de moderação da comunidade dentro do seu escopo.","sourceRevision":"ec28dfcf90d7edc186d0b6e344874e4c7dc5d436a97e073c2b0cb88d15b8b4dc","reviewed":true},
+      "ar": {"text":"تولَّ مهام الإشراف على المجتمع ضمن نطاق صلاحياتك.","sourceRevision":"ec28dfcf90d7edc186d0b6e344874e4c7dc5d436a97e073c2b0cb88d15b8b4dc","reviewed":true}
     }
   },
   "emptyDescription": {
@@ -116,7 +123,8 @@
       "tr": {"text":"Yetki alanınızda işlem bekleyen içerik yok.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true},
       "de": {"text":"In deinem Bereich gibt es momentan nichts zu bearbeiten.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true},
       "es": {"text":"Ahora mismo no hay nada que gestionar en tu ámbito.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true},
-      "pt": {"text":"Não há nada a tratar no seu escopo no momento.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true}
+      "pt": {"text":"Não há nada a tratar no seu escopo no momento.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true},
+      "ar": {"text":"لا يوجد ما يتطلب إجراءً ضمن نطاقك حاليًا.","sourceRevision":"8a9cbbfc1737e6a9cc4e7ebb67373fd9ad454cd01d7b47ece742694c8209d39e","reviewed":true}
     }
   },
   "guidance.context.description": {
@@ -131,7 +139,8 @@
       "tr": {"text":"Karar vermeden önce başlığı, gövdeyi, kategoriyi ve tartışma bağlamını inceleyin.","sourceRevision":"b39dc1609900ae84d849733a89ae58384d6d60574f40f8f04a2976bebe2d9d79","reviewed":true},
       "de": {"text":"Prüfe Titel, Text, Kategorie und den Hintergrund der Diskussion.","sourceRevision":"b39dc1609900ae84d849733a89ae58384d6d60574f40f8f04a2976bebe2d9d79","reviewed":true},
       "es": {"text":"Revisa el título, el cuerpo, la categoría y el contexto del debate.","sourceRevision":"b39dc1609900ae84d849733a89ae58384d6d60574f40f8f04a2976bebe2d9d79","reviewed":true},
-      "pt": {"text":"Antes de agir, veja o título, o texto, a categoria e o contexto da discussão.","sourceRevision":"b39dc1609900ae84d849733a89ae58384d6d60574f40f8f04a2976bebe2d9d79","reviewed":true}
+      "pt": {"text":"Antes de agir, veja o título, o texto, a categoria e o contexto da discussão.","sourceRevision":"b39dc1609900ae84d849733a89ae58384d6d60574f40f8f04a2976bebe2d9d79","reviewed":true},
+      "ar": {"text":"راجع العنوان والنص والفئة وخلفية النقاش.","sourceRevision":"b39dc1609900ae84d849733a89ae58384d6d60574f40f8f04a2976bebe2d9d79","reviewed":true}
     }
   },
   "guidance.context.title": {
@@ -146,7 +155,8 @@
       "tr": {"text":"Tam bağlamı okuyun","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true},
       "de": {"text":"Vollständigen Kontext lesen","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true},
       "es": {"text":"Lee el contexto completo","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true},
-      "pt": {"text":"Leia o contexto completo","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true}
+      "pt": {"text":"Leia o contexto completo","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true},
+      "ar": {"text":"اقرأ السياق الكامل","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true}
     }
   },
   "guidance.restraint.description": {
@@ -161,7 +171,8 @@
       "tr": {"text":"Uyarı veya iletişim yeterliyse önce onu tercih edin.","sourceRevision":"7accc35e0c827bf436677eb1ae4b3d2d68d2a51cfda643ed3e62fffb00709f2f","reviewed":true},
       "de": {"text":"Erinnerungen und Gespräche bevorzugen, wenn sie helfen können.","sourceRevision":"7accc35e0c827bf436677eb1ae4b3d2d68d2a51cfda643ed3e62fffb00709f2f","reviewed":true},
       "es": {"text":"Prefiere los recordatorios y la conversación cuando puedan funcionar.","sourceRevision":"7accc35e0c827bf436677eb1ae4b3d2d68d2a51cfda643ed3e62fffb00709f2f","reviewed":true},
-      "pt": {"text":"Prefira lembretes e conversas quando eles puderem resolver a situação.","sourceRevision":"7accc35e0c827bf436677eb1ae4b3d2d68d2a51cfda643ed3e62fffb00709f2f","reviewed":true}
+      "pt": {"text":"Prefira lembretes e conversas quando eles puderem resolver a situação.","sourceRevision":"7accc35e0c827bf436677eb1ae4b3d2d68d2a51cfda643ed3e62fffb00709f2f","reviewed":true},
+      "ar": {"text":"فضّل التذكير والحوار متى أمكن ذلك.","sourceRevision":"7accc35e0c827bf436677eb1ae4b3d2d68d2a51cfda643ed3e62fffb00709f2f","reviewed":true}
     }
   },
   "guidance.restraint.title": {
@@ -176,7 +187,8 @@
       "tr": {"text":"Yetkinizi ölçülü kullanın","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true},
       "de": {"text":"Befugnisse maßvoll nutzen","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true},
       "es": {"text":"Usa tu poder con moderación","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true},
-      "pt": {"text":"Use o poder com moderação","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true}
+      "pt": {"text":"Use o poder com moderação","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true},
+      "ar": {"text":"استخدم صلاحياتك بحذر","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true}
     }
   },
   "guidance.rule.description": {
@@ -191,7 +203,8 @@
       "tr": {"text":"Yalnızca farklı görüş nedeniyle işlem yapmayın; önce topluluk kurallarının açıkça ihlal edilip edilmediğini doğrulayın.","sourceRevision":"78082284b813bc0cbc59864673c42449e397d07a81a500d48dcde60204d0d390","reviewed":true},
       "de": {"text":"Handle nicht allein aufgrund von Meinungsverschiedenheiten. Bestätige einen eindeutigen Regelverstoß.","sourceRevision":"78082284b813bc0cbc59864673c42449e397d07a81a500d48dcde60204d0d390","reviewed":true},
       "es": {"text":"No actúes solo por desacuerdo. Confirma una infracción clara de las normas.","sourceRevision":"78082284b813bc0cbc59864673c42449e397d07a81a500d48dcde60204d0d390","reviewed":true},
-      "pt": {"text":"Não aja apenas por discordância. Confirme uma violação clara das regras.","sourceRevision":"78082284b813bc0cbc59864673c42449e397d07a81a500d48dcde60204d0d390","reviewed":true}
+      "pt": {"text":"Não aja apenas por discordância. Confirme uma violação clara das regras.","sourceRevision":"78082284b813bc0cbc59864673c42449e397d07a81a500d48dcde60204d0d390","reviewed":true},
+      "ar": {"text":"لا تتخذ إجراءً بسبب الخلاف وحده. تحقق أولًا من وجود مخالفة واضحة لقواعد المجتمع.","sourceRevision":"78082284b813bc0cbc59864673c42449e397d07a81a500d48dcde60204d0d390","reviewed":true}
     }
   },
   "guidance.rule.title": {
@@ -206,7 +219,8 @@
       "tr": {"text":"Önce kurallara bakın","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true},
       "de": {"text":"Zuerst die Regeln prüfen","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true},
       "es": {"text":"Revisa primero las normas","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true},
-      "pt": {"text":"Consulte primeiro as regras","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true}
+      "pt": {"text":"Consulte primeiro as regras","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true},
+      "ar": {"text":"تحقق من القواعد أولًا","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true}
     }
   },
   "guidanceItems.context.description": {
@@ -221,7 +235,8 @@
       "tr": {"text":"Karar vermeden önce mümkünse başlığı, gövdeyi, kategoriyi ve tartışma bağlamını inceleyin.","sourceRevision":"0fb75d7a05fcb82b7f70b679ae3428340f84fe8c023a88a5547bcd2a35ebf4a4","reviewed":true},
       "de": {"text":"Prüfe Titel, Text, Kategorie und den Hintergrund der Diskussion, bevor du entscheidest.","sourceRevision":"0fb75d7a05fcb82b7f70b679ae3428340f84fe8c023a88a5547bcd2a35ebf4a4","reviewed":true},
       "es": {"text":"Revisa el título, el cuerpo, la categoría y el contexto del debate antes de tomar una decisión.","sourceRevision":"0fb75d7a05fcb82b7f70b679ae3428340f84fe8c023a88a5547bcd2a35ebf4a4","reviewed":true},
-      "pt": {"text":"Antes de decidir, veja o título, o texto, a categoria e o contexto da discussão.","sourceRevision":"0fb75d7a05fcb82b7f70b679ae3428340f84fe8c023a88a5547bcd2a35ebf4a4","reviewed":true}
+      "pt": {"text":"Antes de decidir, veja o título, o texto, a categoria e o contexto da discussão.","sourceRevision":"0fb75d7a05fcb82b7f70b679ae3428340f84fe8c023a88a5547bcd2a35ebf4a4","reviewed":true},
+      "ar": {"text":"راجع العنوان والنص والفئة وخلفية النقاش قبل اتخاذ القرار.","sourceRevision":"0fb75d7a05fcb82b7f70b679ae3428340f84fe8c023a88a5547bcd2a35ebf4a4","reviewed":true}
     }
   },
   "guidanceItems.context.title": {
@@ -236,7 +251,8 @@
       "tr": {"text":"Tam bağlamı okuyun","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true},
       "de": {"text":"Vollständigen Kontext lesen","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true},
       "es": {"text":"Lee el contexto completo","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true},
-      "pt": {"text":"Leia o contexto completo","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true}
+      "pt": {"text":"Leia o contexto completo","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true},
+      "ar": {"text":"اقرأ السياق الكامل","sourceRevision":"b382ad153ed02f3df7ed99b1cf83eedb1dd871b01688c0706d16e3c14d51bd42","reviewed":true}
     }
   },
   "guidanceItems.restraint.description": {
@@ -251,7 +267,8 @@
       "tr": {"text":"Uyarı veya iletişim yeterliyse önce onu tercih edin; engelleme yalnızca açık ve gerekli durumlarda kullanılmalıdır.","sourceRevision":"6d9af47d80bef857248ccdf5ab48cb0c1a6858ee3c66b341440ae3388e4c66b1","reviewed":true},
       "de": {"text":"Erinnerungen und Gespräche bevorzugen, wenn sie helfen können. Sperren nur in klaren und notwendigen Fällen.","sourceRevision":"6d9af47d80bef857248ccdf5ab48cb0c1a6858ee3c66b341440ae3388e4c66b1","reviewed":true},
       "es": {"text":"Prefiere los recordatorios y la conversación cuando puedan funcionar. Bloquear es solo para casos claros y necesarios.","sourceRevision":"6d9af47d80bef857248ccdf5ab48cb0c1a6858ee3c66b341440ae3388e4c66b1","reviewed":true},
-      "pt": {"text":"Prefira lembretes e conversas quando eles puderem resolver a situação. Bloqueios devem ser usados apenas em casos claros e necessários.","sourceRevision":"6d9af47d80bef857248ccdf5ab48cb0c1a6858ee3c66b341440ae3388e4c66b1","reviewed":true}
+      "pt": {"text":"Prefira lembretes e conversas quando eles puderem resolver a situação. Bloqueios devem ser usados apenas em casos claros e necessários.","sourceRevision":"6d9af47d80bef857248ccdf5ab48cb0c1a6858ee3c66b341440ae3388e4c66b1","reviewed":true},
+      "ar": {"text":"فضّل التذكير والحوار متى أمكن ذلك. الحظر للحالات الواضحة والضرورية فقط.","sourceRevision":"6d9af47d80bef857248ccdf5ab48cb0c1a6858ee3c66b341440ae3388e4c66b1","reviewed":true}
     }
   },
   "guidanceItems.restraint.title": {
@@ -266,7 +283,8 @@
       "tr": {"text":"Yetkinizi ölçülü kullanın","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true},
       "de": {"text":"Befugnisse maßvoll nutzen","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true},
       "es": {"text":"Usa tu poder con moderación","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true},
-      "pt": {"text":"Use o poder com moderação","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true}
+      "pt": {"text":"Use o poder com moderação","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true},
+      "ar": {"text":"استخدم صلاحياتك بحذر","sourceRevision":"df7a32a18eaf973e131d180ee116f8394b4a810c77f87612b59af2ecafce30fa","reviewed":true}
     }
   },
   "guidanceItems.rule.description": {
@@ -281,7 +299,8 @@
       "tr": {"text":"Yalnızca farklı görüş nedeniyle işlem yapmayın; önce gönderinin topluluk kurallarını açıkça ihlal edip etmediğini kontrol edin.","sourceRevision":"dde2b1c9fde6c3de5633b740f62399176f6af1e880d15b3634c27e4b2808a244","reviewed":true},
       "de": {"text":"Handle nicht allein aufgrund von Meinungsverschiedenheiten. Prüfe zuerst, ob der Beitrag eindeutig gegen die Gemeinschaftsregeln verstößt.","sourceRevision":"dde2b1c9fde6c3de5633b740f62399176f6af1e880d15b3634c27e4b2808a244","reviewed":true},
       "es": {"text":"No actúes solo por desacuerdo. Empieza por confirmar si la publicación infringe claramente las normas de la comunidad.","sourceRevision":"dde2b1c9fde6c3de5633b740f62399176f6af1e880d15b3634c27e4b2808a244","reviewed":true},
-      "pt": {"text":"Não aja apenas por discordância. Primeiro, confirme se a publicação viola claramente as regras da comunidade.","sourceRevision":"dde2b1c9fde6c3de5633b740f62399176f6af1e880d15b3634c27e4b2808a244","reviewed":true}
+      "pt": {"text":"Não aja apenas por discordância. Primeiro, confirme se a publicação viola claramente as regras da comunidade.","sourceRevision":"dde2b1c9fde6c3de5633b740f62399176f6af1e880d15b3634c27e4b2808a244","reviewed":true},
+      "ar": {"text":"لا تتخذ إجراءً بسبب الخلاف وحده. ابدأ بالتحقق مما إذا كان المنشور يخالف قواعد المجتمع بوضوح.","sourceRevision":"dde2b1c9fde6c3de5633b740f62399176f6af1e880d15b3634c27e4b2808a244","reviewed":true}
     }
   },
   "guidanceItems.rule.title": {
@@ -296,7 +315,8 @@
       "tr": {"text":"Önce kurallara bakın","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true},
       "de": {"text":"Zuerst die Regeln prüfen","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true},
       "es": {"text":"Revisa primero las normas","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true},
-      "pt": {"text":"Consulte primeiro as regras","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true}
+      "pt": {"text":"Consulte primeiro as regras","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true},
+      "ar": {"text":"تحقق من القواعد أولًا","sourceRevision":"407098fd4d161ea33d3cb5207d0f9f68ac716e973b4810029f03eb8e4327f81f","reviewed":true}
     }
   },
   "logs.actions.categoryModeratorAdded": {
@@ -311,7 +331,8 @@
       "tr": {"text":"moderatör kapsamı ekledi","sourceRevision":"b4eaf93d09023d171ed8b5eda538e7a9f28043b4bd4b5ab2341608d6a59e050e","reviewed":true},
       "de": {"text":"fügte den Moderationsbereich hinzu","sourceRevision":"b4eaf93d09023d171ed8b5eda538e7a9f28043b4bd4b5ab2341608d6a59e050e","reviewed":true},
       "es": {"text":"añadió un ámbito de moderador","sourceRevision":"b4eaf93d09023d171ed8b5eda538e7a9f28043b4bd4b5ab2341608d6a59e050e","reviewed":true},
-      "pt": {"text":"adicionou escopo de moderador","sourceRevision":"b4eaf93d09023d171ed8b5eda538e7a9f28043b4bd4b5ab2341608d6a59e050e","reviewed":true}
+      "pt": {"text":"adicionou escopo de moderador","sourceRevision":"b4eaf93d09023d171ed8b5eda538e7a9f28043b4bd4b5ab2341608d6a59e050e","reviewed":true},
+      "ar": {"text":"أضاف نطاق مشرف","sourceRevision":"b4eaf93d09023d171ed8b5eda538e7a9f28043b4bd4b5ab2341608d6a59e050e","reviewed":true}
     }
   },
   "logs.actions.categoryModeratorRemoved": {
@@ -326,7 +347,8 @@
       "tr": {"text":"moderatör kapsamını kaldırdı","sourceRevision":"8e6856fe4d7e847fc86becef4cef80f0255287c09bf8cb5c473b1d0ad4d15359","reviewed":true},
       "de": {"text":"entfernte den Moderationsbereich","sourceRevision":"8e6856fe4d7e847fc86becef4cef80f0255287c09bf8cb5c473b1d0ad4d15359","reviewed":true},
       "es": {"text":"eliminó un ámbito de moderador","sourceRevision":"8e6856fe4d7e847fc86becef4cef80f0255287c09bf8cb5c473b1d0ad4d15359","reviewed":true},
-      "pt": {"text":"removeu o escopo de moderador","sourceRevision":"8e6856fe4d7e847fc86becef4cef80f0255287c09bf8cb5c473b1d0ad4d15359","reviewed":true}
+      "pt": {"text":"removeu o escopo de moderador","sourceRevision":"8e6856fe4d7e847fc86becef4cef80f0255287c09bf8cb5c473b1d0ad4d15359","reviewed":true},
+      "ar": {"text":"أزال نطاق مشرف","sourceRevision":"8e6856fe4d7e847fc86becef4cef80f0255287c09bf8cb5c473b1d0ad4d15359","reviewed":true}
     }
   },
   "logs.actions.operation": {
@@ -341,7 +363,8 @@
       "tr": {"text":"işlemi güncelledi","sourceRevision":"3e8f4df4f9508497a91391a7700709126833fd39538d4a2d90e38643a27987fb","reviewed":true},
       "de": {"text":"aktualisierte","sourceRevision":"3e8f4df4f9508497a91391a7700709126833fd39538d4a2d90e38643a27987fb","reviewed":true},
       "es": {"text":"actualizó","sourceRevision":"3e8f4df4f9508497a91391a7700709126833fd39538d4a2d90e38643a27987fb","reviewed":true},
-      "pt": {"text":"alterou","sourceRevision":"3e8f4df4f9508497a91391a7700709126833fd39538d4a2d90e38643a27987fb","reviewed":true}
+      "pt": {"text":"alterou","sourceRevision":"3e8f4df4f9508497a91391a7700709126833fd39538d4a2d90e38643a27987fb","reviewed":true},
+      "ar": {"text":"حدّث","sourceRevision":"3e8f4df4f9508497a91391a7700709126833fd39538d4a2d90e38643a27987fb","reviewed":true}
     }
   },
   "logs.actions.postBlocked": {
@@ -356,7 +379,8 @@
       "tr": {"text":"gizledi","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true},
       "de": {"text":"versteckte","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true},
       "es": {"text":"ocultó","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true},
-      "pt": {"text":"ocultou","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true}
+      "pt": {"text":"ocultou","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true},
+      "ar": {"text":"أخفى","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true}
     }
   },
   "logs.actions.postUnblocked": {
@@ -371,7 +395,8 @@
       "tr": {"text":"geri getirdi","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true},
       "de": {"text":"reaktivierte","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true},
       "es": {"text":"restauró","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true},
-      "pt": {"text":"restaurou","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true}
+      "pt": {"text":"restaurou","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true},
+      "ar": {"text":"استعاد","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true}
     }
   },
   "logs.actions.replyBlocked": {
@@ -386,7 +411,8 @@
       "tr": {"text":"gizledi","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true},
       "de": {"text":"versteckte","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true},
       "es": {"text":"ocultó","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true},
-      "pt": {"text":"ocultou","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true}
+      "pt": {"text":"ocultou","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true},
+      "ar": {"text":"أخفى","sourceRevision":"34659acafe2b99d6b1cfdfa8f9803842baae2bd253870015a595fcbab17a829d","reviewed":true}
     }
   },
   "logs.actions.replyUnblocked": {
@@ -401,7 +427,8 @@
       "tr": {"text":"geri getirdi","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true},
       "de": {"text":"reaktivierte","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true},
       "es": {"text":"restauró","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true},
-      "pt": {"text":"restaurou","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true}
+      "pt": {"text":"restaurou","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true},
+      "ar": {"text":"استعاد","sourceRevision":"524f0b1e3b1524df6cc42b291b32b14c42d801c841b1ec6c6dbfba8d6a1faa86","reviewed":true}
     }
   },
   "logs.actions.reportRejected": {
@@ -416,7 +443,8 @@
       "tr": {"text":"bildirimi yok saydı","sourceRevision":"98f3a06a5283416bfa7ae71d088873e1f1a64a3894e1895919db0403cdac0ffa","reviewed":true},
       "de": {"text":"ignorierte Meldung","sourceRevision":"98f3a06a5283416bfa7ae71d088873e1f1a64a3894e1895919db0403cdac0ffa","reviewed":true},
       "es": {"text":"ignoró un reporte","sourceRevision":"98f3a06a5283416bfa7ae71d088873e1f1a64a3894e1895919db0403cdac0ffa","reviewed":true},
-      "pt": {"text":"ignorou a denúncia","sourceRevision":"98f3a06a5283416bfa7ae71d088873e1f1a64a3894e1895919db0403cdac0ffa","reviewed":true}
+      "pt": {"text":"ignorou a denúncia","sourceRevision":"98f3a06a5283416bfa7ae71d088873e1f1a64a3894e1895919db0403cdac0ffa","reviewed":true},
+      "ar": {"text":"تجاهل بلاغًا","sourceRevision":"98f3a06a5283416bfa7ae71d088873e1f1a64a3894e1895919db0403cdac0ffa","reviewed":true}
     }
   },
   "logs.actions.reportResolved": {
@@ -431,7 +459,8 @@
       "tr": {"text":"bildirimi sonuçlandırdı","sourceRevision":"c93c5a64ce6636b1eb8ca35e684d73bb13ac2fc362310de3072c3e42d4569134","reviewed":true},
       "de": {"text":"bearbeitete Meldung","sourceRevision":"c93c5a64ce6636b1eb8ca35e684d73bb13ac2fc362310de3072c3e42d4569134","reviewed":true},
       "es": {"text":"resolvió un reporte","sourceRevision":"c93c5a64ce6636b1eb8ca35e684d73bb13ac2fc362310de3072c3e42d4569134","reviewed":true},
-      "pt": {"text":"resolveu a denúncia","sourceRevision":"c93c5a64ce6636b1eb8ca35e684d73bb13ac2fc362310de3072c3e42d4569134","reviewed":true}
+      "pt": {"text":"resolveu a denúncia","sourceRevision":"c93c5a64ce6636b1eb8ca35e684d73bb13ac2fc362310de3072c3e42d4569134","reviewed":true},
+      "ar": {"text":"عالج بلاغًا","sourceRevision":"c93c5a64ce6636b1eb8ca35e684d73bb13ac2fc362310de3072c3e42d4569134","reviewed":true}
     }
   },
   "logs.actions.topicBlocked": {
@@ -446,7 +475,8 @@
       "tr": {"text":"engelledi","sourceRevision":"9e2b21a1c508b821574f20fafa3cc89de1744166e549d7a12a274299a7972b83","reviewed":true},
       "de": {"text":"sperrte","sourceRevision":"9e2b21a1c508b821574f20fafa3cc89de1744166e549d7a12a274299a7972b83","reviewed":true},
       "es": {"text":"bloqueó","sourceRevision":"9e2b21a1c508b821574f20fafa3cc89de1744166e549d7a12a274299a7972b83","reviewed":true},
-      "pt": {"text":"bloqueou","sourceRevision":"9e2b21a1c508b821574f20fafa3cc89de1744166e549d7a12a274299a7972b83","reviewed":true}
+      "pt": {"text":"bloqueou","sourceRevision":"9e2b21a1c508b821574f20fafa3cc89de1744166e549d7a12a274299a7972b83","reviewed":true},
+      "ar": {"text":"حظر","sourceRevision":"9e2b21a1c508b821574f20fafa3cc89de1744166e549d7a12a274299a7972b83","reviewed":true}
     }
   },
   "logs.actions.topicDiscussionAutoClosed": {
@@ -461,7 +491,8 @@
       "tr": {"text":"Çözüldükten sonra yeni yanıt gelmediği için tartışma sistem tarafından otomatik olarak kapatıldı","sourceRevision":"cb8dfe607f3e0e5dd0e7fa26430d137b39dd5d12cf326ffee4eb4b9d7058cd31","reviewed":true},
       "de": {"text":"Automatisch geschlossen, da nach dem gelösten Thema keine weiteren Antworten folgten","sourceRevision":"cb8dfe607f3e0e5dd0e7fa26430d137b39dd5d12cf326ffee4eb4b9d7058cd31","reviewed":true},
       "es": {"text":"Cerrado automáticamente tras no recibir más respuestas en el tema resuelto","sourceRevision":"cb8dfe607f3e0e5dd0e7fa26430d137b39dd5d12cf326ffee4eb4b9d7058cd31","reviewed":true},
-      "pt": {"text":"Encerrado automaticamente por não haver novas respostas ao tópico resolvido","sourceRevision":"cb8dfe607f3e0e5dd0e7fa26430d137b39dd5d12cf326ffee4eb4b9d7058cd31","reviewed":true}
+      "pt": {"text":"Encerrado automaticamente por não haver novas respostas ao tópico resolvido","sourceRevision":"cb8dfe607f3e0e5dd0e7fa26430d137b39dd5d12cf326ffee4eb4b9d7058cd31","reviewed":true},
+      "ar": {"text":"أُغلق تلقائيًا بعد عدم ورود ردود إضافية على الموضوع المحلول","sourceRevision":"cb8dfe607f3e0e5dd0e7fa26430d137b39dd5d12cf326ffee4eb4b9d7058cd31","reviewed":true}
     }
   },
   "logs.actions.topicDiscussionClosed": {
@@ -476,7 +507,8 @@
       "tr": {"text":"tartışmayı kapattı","sourceRevision":"36f4cc5e4e0e89896eb4cd11304b8d8f028e6568115aa27a5294acbf401612d9","reviewed":true},
       "de": {"text":"schloss die Diskussion","sourceRevision":"36f4cc5e4e0e89896eb4cd11304b8d8f028e6568115aa27a5294acbf401612d9","reviewed":true},
       "es": {"text":"cerró el debate","sourceRevision":"36f4cc5e4e0e89896eb4cd11304b8d8f028e6568115aa27a5294acbf401612d9","reviewed":true},
-      "pt": {"text":"encerrou a discussão","sourceRevision":"36f4cc5e4e0e89896eb4cd11304b8d8f028e6568115aa27a5294acbf401612d9","reviewed":true}
+      "pt": {"text":"encerrou a discussão","sourceRevision":"36f4cc5e4e0e89896eb4cd11304b8d8f028e6568115aa27a5294acbf401612d9","reviewed":true},
+      "ar": {"text":"أغلق النقاش","sourceRevision":"36f4cc5e4e0e89896eb4cd11304b8d8f028e6568115aa27a5294acbf401612d9","reviewed":true}
     }
   },
   "logs.actions.topicDiscussionReopened": {
@@ -491,7 +523,8 @@
       "tr": {"text":"tartışmayı yeniden açtı","sourceRevision":"b4aa521a34095d5ca2d33828d8979ce0edf951cebf234c13a71b4e867b733f79","reviewed":true},
       "de": {"text":"reaktivierte die Diskussion","sourceRevision":"b4aa521a34095d5ca2d33828d8979ce0edf951cebf234c13a71b4e867b733f79","reviewed":true},
       "es": {"text":"reabrió el debate","sourceRevision":"b4aa521a34095d5ca2d33828d8979ce0edf951cebf234c13a71b4e867b733f79","reviewed":true},
-      "pt": {"text":"reabriu a discussão","sourceRevision":"b4aa521a34095d5ca2d33828d8979ce0edf951cebf234c13a71b4e867b733f79","reviewed":true}
+      "pt": {"text":"reabriu a discussão","sourceRevision":"b4aa521a34095d5ca2d33828d8979ce0edf951cebf234c13a71b4e867b733f79","reviewed":true},
+      "ar": {"text":"أعاد فتح النقاش","sourceRevision":"b4aa521a34095d5ca2d33828d8979ce0edf951cebf234c13a71b4e867b733f79","reviewed":true}
     }
   },
   "logs.actions.topicDiscussionTakenOver": {
@@ -506,7 +539,8 @@
       "tr": {"text":"tartışmanın kapatılma işlemini devraldı","sourceRevision":"8578d737c83813e6e52071261b1ebd8a02dbcdb5738f69be3acde0b508803182","reviewed":true},
       "de": {"text":"übernahm den Abschluss der Diskussion","sourceRevision":"8578d737c83813e6e52071261b1ebd8a02dbcdb5738f69be3acde0b508803182","reviewed":true},
       "es": {"text":"asumió el cierre del debate","sourceRevision":"8578d737c83813e6e52071261b1ebd8a02dbcdb5738f69be3acde0b508803182","reviewed":true},
-      "pt": {"text":"assumiu o encerramento da discussão","sourceRevision":"8578d737c83813e6e52071261b1ebd8a02dbcdb5738f69be3acde0b508803182","reviewed":true}
+      "pt": {"text":"assumiu o encerramento da discussão","sourceRevision":"8578d737c83813e6e52071261b1ebd8a02dbcdb5738f69be3acde0b508803182","reviewed":true},
+      "ar": {"text":"تولّى إغلاق النقاش","sourceRevision":"8578d737c83813e6e52071261b1ebd8a02dbcdb5738f69be3acde0b508803182","reviewed":true}
     }
   },
   "logs.actions.topicUnblocked": {
@@ -521,7 +555,8 @@
       "tr": {"text":"engeli kaldırdı","sourceRevision":"c3363fee24940ca4906488c3d888f767874a11ae123bd281829db572433204ad","reviewed":true},
       "de": {"text":"reaktivierte","sourceRevision":"c3363fee24940ca4906488c3d888f767874a11ae123bd281829db572433204ad","reviewed":true},
       "es": {"text":"restauró","sourceRevision":"c3363fee24940ca4906488c3d888f767874a11ae123bd281829db572433204ad","reviewed":true},
-      "pt": {"text":"desbloqueou","sourceRevision":"c3363fee24940ca4906488c3d888f767874a11ae123bd281829db572433204ad","reviewed":true}
+      "pt": {"text":"desbloqueou","sourceRevision":"c3363fee24940ca4906488c3d888f767874a11ae123bd281829db572433204ad","reviewed":true},
+      "ar": {"text":"استعاد","sourceRevision":"c3363fee24940ca4906488c3d888f767874a11ae123bd281829db572433204ad","reviewed":true}
     }
   },
   "logs.description": {
@@ -536,7 +571,8 @@
       "tr": {"text":"Moderasyon konsolundaki işlemleri zaman sırasına göre inceleyin; kararlar sonradan izlenebilsin.","sourceRevision":"d7743661a61676e170903766cd04d6b6677265809d158af970ca535ec358d88b","reviewed":true},
       "de": {"text":"Prüfe Moderationsaktionen in zeitlicher Reihenfolge, damit Entscheidungen später nachvollziehbar bleiben.","sourceRevision":"d7743661a61676e170903766cd04d6b6677265809d158af970ca535ec358d88b","reviewed":true},
       "es": {"text":"Revisa las acciones de la consola de moderación en orden cronológico para poder rastrear las decisiones después.","sourceRevision":"d7743661a61676e170903766cd04d6b6677265809d158af970ca535ec358d88b","reviewed":true},
-      "pt": {"text":"Veja as ações do painel de moderação em ordem cronológica para rastrear as decisões depois.","sourceRevision":"d7743661a61676e170903766cd04d6b6677265809d158af970ca535ec358d88b","reviewed":true}
+      "pt": {"text":"Veja as ações do painel de moderação em ordem cronológica para rastrear as decisões depois.","sourceRevision":"d7743661a61676e170903766cd04d6b6677265809d158af970ca535ec358d88b","reviewed":true},
+      "ar": {"text":"راجع إجراءات وحدة الإشراف مرتبةً زمنيًا لتتبع القرارات لاحقًا.","sourceRevision":"d7743661a61676e170903766cd04d6b6677265809d158af970ca535ec358d88b","reviewed":true}
     }
   },
   "logs.emptyDescription": {
@@ -551,7 +587,8 @@
       "tr": {"text":"Engelleme, engel kaldırma veya moderatör kapsamı değişiklikleri burada kaydedilir.","sourceRevision":"91930bd365f5bedfee6941187c45c432272c979067f9b2b735552b0f247b5c89","reviewed":true},
       "de": {"text":"Sperrungen, Wiederherstellungen und Änderungen am Moderationsbereich erscheinen hier.","sourceRevision":"91930bd365f5bedfee6941187c45c432272c979067f9b2b735552b0f247b5c89","reviewed":true},
       "es": {"text":"Aquí aparecerán los bloqueos, las restauraciones y los cambios en el ámbito de moderador.","sourceRevision":"91930bd365f5bedfee6941187c45c432272c979067f9b2b735552b0f247b5c89","reviewed":true},
-      "pt": {"text":"Bloqueios, desbloqueios e alterações de escopo de moderador aparecerão aqui.","sourceRevision":"91930bd365f5bedfee6941187c45c432272c979067f9b2b735552b0f247b5c89","reviewed":true}
+      "pt": {"text":"Bloqueios, desbloqueios e alterações de escopo de moderador aparecerão aqui.","sourceRevision":"91930bd365f5bedfee6941187c45c432272c979067f9b2b735552b0f247b5c89","reviewed":true},
+      "ar": {"text":"ستظهر هنا عمليات الحظر والاستعادة وتغييرات نطاق المشرفين.","sourceRevision":"91930bd365f5bedfee6941187c45c432272c979067f9b2b735552b0f247b5c89","reviewed":true}
     }
   },
   "logs.emptyTitle": {
@@ -566,7 +603,8 @@
       "tr": {"text":"Henüz etkinlik yok","sourceRevision":"e7e967515be99f48dc13c1f5636472257cb6696d1106f79809eb2ea73cff653a","reviewed":true},
       "de": {"text":"Noch keine Aktivität","sourceRevision":"e7e967515be99f48dc13c1f5636472257cb6696d1106f79809eb2ea73cff653a","reviewed":true},
       "es": {"text":"Sin actividad todavía","sourceRevision":"e7e967515be99f48dc13c1f5636472257cb6696d1106f79809eb2ea73cff653a","reviewed":true},
-      "pt": {"text":"Nenhuma atividade ainda","sourceRevision":"e7e967515be99f48dc13c1f5636472257cb6696d1106f79809eb2ea73cff653a","reviewed":true}
+      "pt": {"text":"Nenhuma atividade ainda","sourceRevision":"e7e967515be99f48dc13c1f5636472257cb6696d1106f79809eb2ea73cff653a","reviewed":true},
+      "ar": {"text":"لا يوجد نشاط بعد","sourceRevision":"e7e967515be99f48dc13c1f5636472257cb6696d1106f79809eb2ea73cff653a","reviewed":true}
     }
   },
   "logs.loadFailed": {
@@ -581,7 +619,8 @@
       "tr": {"text":"Etkinlik yüklenemedi.","sourceRevision":"c1d476b9bac7111c9efc04c20e1b153823e0630648e7b13efe7029c100645dd5","reviewed":true},
       "de": {"text":"Aktivität konnte nicht geladen werden.","sourceRevision":"c1d476b9bac7111c9efc04c20e1b153823e0630648e7b13efe7029c100645dd5","reviewed":true},
       "es": {"text":"No se pudo cargar la actividad.","sourceRevision":"c1d476b9bac7111c9efc04c20e1b153823e0630648e7b13efe7029c100645dd5","reviewed":true},
-      "pt": {"text":"Falha ao carregar a atividade.","sourceRevision":"c1d476b9bac7111c9efc04c20e1b153823e0630648e7b13efe7029c100645dd5","reviewed":true}
+      "pt": {"text":"Falha ao carregar a atividade.","sourceRevision":"c1d476b9bac7111c9efc04c20e1b153823e0630648e7b13efe7029c100645dd5","reviewed":true},
+      "ar": {"text":"تعذّر تحميل النشاط.","sourceRevision":"c1d476b9bac7111c9efc04c20e1b153823e0630648e7b13efe7029c100645dd5","reviewed":true}
     }
   },
   "logs.loadMore": {
@@ -596,7 +635,8 @@
       "tr": {"text":"Daha fazla yükle","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
       "de": {"text":"Mehr laden","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
       "es": {"text":"Cargar más","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
-      "pt": {"text":"Carregar mais","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true}
+      "pt": {"text":"Carregar mais","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
+      "ar": {"text":"تحميل المزيد","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true}
     }
   },
   "logs.loading": {
@@ -611,7 +651,8 @@
       "tr": {"text":"Kayıtlar yükleniyor","sourceRevision":"0b393ae85a162952cbc09e9e08ca1a40864fd32c7f5dc38266dba8df89fa93ad","reviewed":true},
       "de": {"text":"Protokolle werden geladen","sourceRevision":"0b393ae85a162952cbc09e9e08ca1a40864fd32c7f5dc38266dba8df89fa93ad","reviewed":true},
       "es": {"text":"Cargando registros","sourceRevision":"0b393ae85a162952cbc09e9e08ca1a40864fd32c7f5dc38266dba8df89fa93ad","reviewed":true},
-      "pt": {"text":"Carregando registros","sourceRevision":"0b393ae85a162952cbc09e9e08ca1a40864fd32c7f5dc38266dba8df89fa93ad","reviewed":true}
+      "pt": {"text":"Carregando registros","sourceRevision":"0b393ae85a162952cbc09e9e08ca1a40864fd32c7f5dc38266dba8df89fa93ad","reviewed":true},
+      "ar": {"text":"جارٍ تحميل السجلات","sourceRevision":"0b393ae85a162952cbc09e9e08ca1a40864fd32c7f5dc38266dba8df89fa93ad","reviewed":true}
     }
   },
   "logs.noMore": {
@@ -626,7 +667,8 @@
       "tr": {"text":"Başka kayıt yok","sourceRevision":"d2bf854088e9caec2efd8adbee4fd5e69dc26a168be3504adefffd3b3820c4fb","reviewed":true},
       "de": {"text":"Keine weiteren Protokolle","sourceRevision":"d2bf854088e9caec2efd8adbee4fd5e69dc26a168be3504adefffd3b3820c4fb","reviewed":true},
       "es": {"text":"No hay más registros","sourceRevision":"d2bf854088e9caec2efd8adbee4fd5e69dc26a168be3504adefffd3b3820c4fb","reviewed":true},
-      "pt": {"text":"Não há mais registros","sourceRevision":"d2bf854088e9caec2efd8adbee4fd5e69dc26a168be3504adefffd3b3820c4fb","reviewed":true}
+      "pt": {"text":"Não há mais registros","sourceRevision":"d2bf854088e9caec2efd8adbee4fd5e69dc26a168be3504adefffd3b3820c4fb","reviewed":true},
+      "ar": {"text":"لا توجد سجلات أخرى","sourceRevision":"d2bf854088e9caec2efd8adbee4fd5e69dc26a168be3504adefffd3b3820c4fb","reviewed":true}
     }
   },
   "logs.operation": {
@@ -641,7 +683,8 @@
       "tr": {"text":"İşlem","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "de": {"text":"Vorgang","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "es": {"text":"Operación","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
-      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
+      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "ar": {"text":"العملية","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
   },
   "logs.table.operation": {
@@ -656,7 +699,8 @@
       "tr": {"text":"İşlem","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "de": {"text":"Vorgang","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "es": {"text":"Operación","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
-      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
+      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "ar": {"text":"العملية","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
   },
   "logs.table.time": {
@@ -671,7 +715,8 @@
       "tr": {"text":"Zaman","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "de": {"text":"Zeit","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "es": {"text":"Hora","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
-      "pt": {"text":"Horário","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true}
+      "pt": {"text":"Horário","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
+      "ar": {"text":"الوقت","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true}
     }
   },
   "logs.time": {
@@ -686,7 +731,8 @@
       "tr": {"text":"Zaman","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "de": {"text":"Zeit","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "es": {"text":"Hora","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
-      "pt": {"text":"Horário","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true}
+      "pt": {"text":"Horário","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
+      "ar": {"text":"الوقت","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true}
     }
   },
   "logs.title": {
@@ -701,7 +747,8 @@
       "tr": {"text":"İşlem günlüğü","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
       "de": {"text":"Aktivitätsprotokoll","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
       "es": {"text":"Registro de actividad","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
-      "pt": {"text":"Registro de atividades","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true}
+      "pt": {"text":"Registro de atividades","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
+      "ar": {"text":"سجل النشاط","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true}
     }
   },
   "managementTabs.ban": {
@@ -716,7 +763,8 @@
       "tr": {"text":"Engellenen gönderiler","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true},
       "de": {"text":"Gesperrte Beiträge","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true},
       "es": {"text":"Publicaciones bloqueadas","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true},
-      "pt": {"text":"Publicações bloqueadas","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true}
+      "pt": {"text":"Publicações bloqueadas","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true},
+      "ar": {"text":"المنشورات المحظورة","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true}
     }
   },
   "managementTabs.guidance": {
@@ -731,7 +779,8 @@
       "tr": {"text":"Hatırlatmalar","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true},
       "de": {"text":"Hinweise","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true},
       "es": {"text":"Recordatorios","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true},
-      "pt": {"text":"Lembretes","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true}
+      "pt": {"text":"Lembretes","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true},
+      "ar": {"text":"التذكيرات","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true}
     }
   },
   "managementTabs.logs": {
@@ -746,7 +795,8 @@
       "tr": {"text":"İşlem günlüğü","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
       "de": {"text":"Aktivitätsprotokoll","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
       "es": {"text":"Registro de actividad","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
-      "pt": {"text":"Registro de atividades","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true}
+      "pt": {"text":"Registro de atividades","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
+      "ar": {"text":"سجل النشاط","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true}
     }
   },
   "managementTabs.members": {
@@ -761,7 +811,8 @@
       "tr": {"text":"Üye yönetimi","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true},
       "de": {"text":"Mitglieder","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true},
       "es": {"text":"Miembros","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true},
-      "pt": {"text":"Membros","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true}
+      "pt": {"text":"Membros","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true},
+      "ar": {"text":"الأعضاء","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true}
     }
   },
   "managementTabs.posts": {
@@ -776,7 +827,8 @@
       "tr": {"text":"Moderasyon","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true},
       "de": {"text":"Moderation","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true},
       "es": {"text":"Moderación","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true},
-      "pt": {"text":"Moderação","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true}
+      "pt": {"text":"Moderação","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true},
+      "ar": {"text":"الإشراف","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true}
     }
   },
   "managementTabs.reports": {
@@ -791,7 +843,8 @@
       "tr": {"text":"Bildirimler","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
       "de": {"text":"Meldungen","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
       "es": {"text":"Reportes","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
-      "pt": {"text":"Denúncias","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true}
+      "pt": {"text":"Denúncias","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
+      "ar": {"text":"البلاغات","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true}
     }
   },
   "managementTabs.settings": {
@@ -806,7 +859,8 @@
       "tr": {"text":"Kurallar","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true},
       "de": {"text":"Regeln","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true},
       "es": {"text":"Normas","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true},
-      "pt": {"text":"Regras","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true}
+      "pt": {"text":"Regras","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true},
+      "ar": {"text":"القواعد","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true}
     }
   },
   "meta.replies": {
@@ -821,7 +875,8 @@
       "tr": {"text":"Yanıt","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "de": {"text":"Antworten","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "es": {"text":"Respuestas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
-      "pt": {"text":"Respostas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
+      "pt": {"text":"Respostas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
+      "ar": {"text":"الردود","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
     }
   },
   "meta.views": {
@@ -836,7 +891,8 @@
       "tr": {"text":"Görüntülenme","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
       "de": {"text":"Aufrufe","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
       "es": {"text":"Visualizaciones","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
-      "pt": {"text":"Visualizações","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true}
+      "pt": {"text":"Visualizações","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
+      "ar": {"text":"المشاهدات","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true}
     }
   },
   "notice": {
@@ -851,7 +907,8 @@
       "tr": {"text":"Büyük güç, büyük sorumluluk demektir. Bir gönderiyi engellemeden önce topluluk kurallarını ihlal ettiğinden emin olun ve uygun olduğunda önce iletişime geçin.","sourceRevision":"fb585e628791fdc75b7cf3d1d59c929b3e56715c9657f40e93785b9029b7411a","reviewed":true},
       "de": {"text":"Mit großer Macht kommt große Verantwortung. Stelle vor dem Sperren eines Beitrags sicher, dass er gegen die Community-Regeln verstößt, und sprich ihn bei passender Gelegenheit zuerst an.","sourceRevision":"fb585e628791fdc75b7cf3d1d59c929b3e56715c9657f40e93785b9029b7411a","reviewed":true},
       "es": {"text":"Un gran poder conlleva una gran responsabilidad. Antes de bloquear una publicación, asegúrate de que infringe las normas de la comunidad y, cuando sea oportuno, comunícate primero.","sourceRevision":"fb585e628791fdc75b7cf3d1d59c929b3e56715c9657f40e93785b9029b7411a","reviewed":true},
-      "pt": {"text":"Grandes poderes trazem grandes responsabilidades. Antes de bloquear uma publicação, confirme que ela viola as regras da comunidade e, quando for o caso, converse com o autor antes de agir.","sourceRevision":"fb585e628791fdc75b7cf3d1d59c929b3e56715c9657f40e93785b9029b7411a","reviewed":true}
+      "pt": {"text":"Grandes poderes trazem grandes responsabilidades. Antes de bloquear uma publicação, confirme que ela viola as regras da comunidade e, quando for o caso, converse com o autor antes de agir.","sourceRevision":"fb585e628791fdc75b7cf3d1d59c929b3e56715c9657f40e93785b9029b7411a","reviewed":true},
+      "ar": {"text":"مع القوة تأتي المسؤولية. قبل حظر أي منشور، تأكد من مخالفته لقواعد المجتمع، وتواصل أولًا عند الاقتضاء.","sourceRevision":"fb585e628791fdc75b7cf3d1d59c929b3e56715c9657f40e93785b9029b7411a","reviewed":true}
     }
   },
   "reports.actionFailed": {
@@ -866,7 +923,8 @@
       "tr": {"text":"Yönetim işlemi başarısız oldu.","sourceRevision":"c0ee9b6506fcbfa9676a3a87720c6a637afacb4c6c14d9f98096b5595b55d307","reviewed":true},
       "de": {"text":"Moderationsaktion fehlgeschlagen.","sourceRevision":"c0ee9b6506fcbfa9676a3a87720c6a637afacb4c6c14d9f98096b5595b55d307","reviewed":true},
       "es": {"text":"Falló la acción de moderación.","sourceRevision":"c0ee9b6506fcbfa9676a3a87720c6a637afacb4c6c14d9f98096b5595b55d307","reviewed":true},
-      "pt": {"text":"Falha na ação de moderação.","sourceRevision":"c0ee9b6506fcbfa9676a3a87720c6a637afacb4c6c14d9f98096b5595b55d307","reviewed":true}
+      "pt": {"text":"Falha na ação de moderação.","sourceRevision":"c0ee9b6506fcbfa9676a3a87720c6a637afacb4c6c14d9f98096b5595b55d307","reviewed":true},
+      "ar": {"text":"تعذّر تنفيذ إجراء الإشراف.","sourceRevision":"c0ee9b6506fcbfa9676a3a87720c6a637afacb4c6c14d9f98096b5595b55d307","reviewed":true}
     }
   },
   "reports.ban": {
@@ -881,7 +939,8 @@
       "tr": {"text":"Engelle","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
       "de": {"text":"Sperren","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
       "es": {"text":"Bloquear","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
-      "pt": {"text":"Bloquear","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true}
+      "pt": {"text":"Bloquear","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
+      "ar": {"text":"حظر","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true}
     }
   },
   "reports.block": {
@@ -896,7 +955,8 @@
       "tr": {"text":"Engelle","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
       "de": {"text":"Sperren","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
       "es": {"text":"Bloquear","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
-      "pt": {"text":"Bloquear","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true}
+      "pt": {"text":"Bloquear","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
+      "ar": {"text":"حظر","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true}
     }
   },
   "reports.emptyDescription": {
@@ -911,7 +971,8 @@
       "tr": {"text":"Kullanıcılar tarafından yapılan bildirimler burada görünür.","sourceRevision":"7589207dfebdefb374627b17e817db982946d8f4fb97e1596c5fcca6e4873f99","reviewed":true},
       "de": {"text":"Nutzermeldungen erscheinen hier.","sourceRevision":"7589207dfebdefb374627b17e817db982946d8f4fb97e1596c5fcca6e4873f99","reviewed":true},
       "es": {"text":"Aquí aparecerán los reportes de los usuarios.","sourceRevision":"7589207dfebdefb374627b17e817db982946d8f4fb97e1596c5fcca6e4873f99","reviewed":true},
-      "pt": {"text":"As denúncias enviadas pelos usuários aparecerão aqui.","sourceRevision":"7589207dfebdefb374627b17e817db982946d8f4fb97e1596c5fcca6e4873f99","reviewed":true}
+      "pt": {"text":"As denúncias enviadas pelos usuários aparecerão aqui.","sourceRevision":"7589207dfebdefb374627b17e817db982946d8f4fb97e1596c5fcca6e4873f99","reviewed":true},
+      "ar": {"text":"ستظهر هنا بلاغات المستخدمين.","sourceRevision":"7589207dfebdefb374627b17e817db982946d8f4fb97e1596c5fcca6e4873f99","reviewed":true}
     }
   },
   "reports.emptyTitle": {
@@ -926,7 +987,8 @@
       "tr": {"text":"Bekleyen bildirim yok","sourceRevision":"9bb9de62bd5695824e5461334ff998c7b4a08d3efe1fe6a597adaa4ac9eb6767","reviewed":true},
       "de": {"text":"Keine offenen Meldungen","sourceRevision":"9bb9de62bd5695824e5461334ff998c7b4a08d3efe1fe6a597adaa4ac9eb6767","reviewed":true},
       "es": {"text":"No hay reportes pendientes","sourceRevision":"9bb9de62bd5695824e5461334ff998c7b4a08d3efe1fe6a597adaa4ac9eb6767","reviewed":true},
-      "pt": {"text":"Nenhuma denúncia pendente","sourceRevision":"9bb9de62bd5695824e5461334ff998c7b4a08d3efe1fe6a597adaa4ac9eb6767","reviewed":true}
+      "pt": {"text":"Nenhuma denúncia pendente","sourceRevision":"9bb9de62bd5695824e5461334ff998c7b4a08d3efe1fe6a597adaa4ac9eb6767","reviewed":true},
+      "ar": {"text":"لا توجد بلاغات معلّقة","sourceRevision":"9bb9de62bd5695824e5461334ff998c7b4a08d3efe1fe6a597adaa4ac9eb6767","reviewed":true}
     }
   },
   "reports.handler": {
@@ -941,7 +1003,8 @@
       "tr": {"text":"İşleyen","sourceRevision":"3ef3a491145c6a0284270d1c4ed40b2d5ee5eb1ff3169a2d300b0257793f36fe","reviewed":true},
       "de": {"text":"Bearbeiter","sourceRevision":"3ef3a491145c6a0284270d1c4ed40b2d5ee5eb1ff3169a2d300b0257793f36fe","reviewed":true},
       "es": {"text":"Responsable","sourceRevision":"3ef3a491145c6a0284270d1c4ed40b2d5ee5eb1ff3169a2d300b0257793f36fe","reviewed":true},
-      "pt": {"text":"Responsável","sourceRevision":"3ef3a491145c6a0284270d1c4ed40b2d5ee5eb1ff3169a2d300b0257793f36fe","reviewed":true}
+      "pt": {"text":"Responsável","sourceRevision":"3ef3a491145c6a0284270d1c4ed40b2d5ee5eb1ff3169a2d300b0257793f36fe","reviewed":true},
+      "ar": {"text":"المعالِج","sourceRevision":"3ef3a491145c6a0284270d1c4ed40b2d5ee5eb1ff3169a2d300b0257793f36fe","reviewed":true}
     }
   },
   "reports.ignore": {
@@ -956,7 +1019,8 @@
       "tr": {"text":"Yok say","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true},
       "de": {"text":"Ignorieren","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true},
       "es": {"text":"Ignorar","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true},
-      "pt": {"text":"Ignorar","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true}
+      "pt": {"text":"Ignorar","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true},
+      "ar": {"text":"تجاهل","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true}
     }
   },
   "reports.loadFailed": {
@@ -971,7 +1035,8 @@
       "tr": {"text":"Bildirimler yüklenemedi.","sourceRevision":"79b7f7880a4ee721ff88bd2e2300c583f51a911c83162136316cd70d5f33d786","reviewed":true},
       "de": {"text":"Meldungen konnten nicht geladen werden.","sourceRevision":"79b7f7880a4ee721ff88bd2e2300c583f51a911c83162136316cd70d5f33d786","reviewed":true},
       "es": {"text":"No se pudieron cargar los reportes.","sourceRevision":"79b7f7880a4ee721ff88bd2e2300c583f51a911c83162136316cd70d5f33d786","reviewed":true},
-      "pt": {"text":"Falha ao carregar as denúncias.","sourceRevision":"79b7f7880a4ee721ff88bd2e2300c583f51a911c83162136316cd70d5f33d786","reviewed":true}
+      "pt": {"text":"Falha ao carregar as denúncias.","sourceRevision":"79b7f7880a4ee721ff88bd2e2300c583f51a911c83162136316cd70d5f33d786","reviewed":true},
+      "ar": {"text":"تعذّر تحميل البلاغات.","sourceRevision":"79b7f7880a4ee721ff88bd2e2300c583f51a911c83162136316cd70d5f33d786","reviewed":true}
     }
   },
   "reports.loadMore": {
@@ -986,7 +1051,8 @@
       "tr": {"text":"Daha fazla yükle","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
       "de": {"text":"Mehr laden","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
       "es": {"text":"Cargar más","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
-      "pt": {"text":"Carregar mais","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true}
+      "pt": {"text":"Carregar mais","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true},
+      "ar": {"text":"تحميل المزيد","sourceRevision":"cebbc2883c56b7d4c8efb3aecdfa14df52a497fed9786c7d492a37cfd668b0b4","reviewed":true}
     }
   },
   "reports.loading": {
@@ -1001,7 +1067,8 @@
       "tr": {"text":"Bildirimler yükleniyor","sourceRevision":"b5131ccae6f8b2b565dad4bfc30bde5301795ed1c745ce6a41073567f07e184d","reviewed":true},
       "de": {"text":"Meldungen werden geladen","sourceRevision":"b5131ccae6f8b2b565dad4bfc30bde5301795ed1c745ce6a41073567f07e184d","reviewed":true},
       "es": {"text":"Cargando reportes","sourceRevision":"b5131ccae6f8b2b565dad4bfc30bde5301795ed1c745ce6a41073567f07e184d","reviewed":true},
-      "pt": {"text":"Carregando denúncias","sourceRevision":"b5131ccae6f8b2b565dad4bfc30bde5301795ed1c745ce6a41073567f07e184d","reviewed":true}
+      "pt": {"text":"Carregando denúncias","sourceRevision":"b5131ccae6f8b2b565dad4bfc30bde5301795ed1c745ce6a41073567f07e184d","reviewed":true},
+      "ar": {"text":"جارٍ تحميل البلاغات","sourceRevision":"b5131ccae6f8b2b565dad4bfc30bde5301795ed1c745ce6a41073567f07e184d","reviewed":true}
     }
   },
   "reports.noExcerpt": {
@@ -1016,7 +1083,8 @@
       "tr": {"text":"Özet yok","sourceRevision":"b17450c8c66e84b10059b3620172401173d50461670eb9895ecfe7d464903e8d","reviewed":true},
       "de": {"text":"Kein Auszug","sourceRevision":"b17450c8c66e84b10059b3620172401173d50461670eb9895ecfe7d464903e8d","reviewed":true},
       "es": {"text":"Sin extracto","sourceRevision":"b17450c8c66e84b10059b3620172401173d50461670eb9895ecfe7d464903e8d","reviewed":true},
-      "pt": {"text":"Sem trecho","sourceRevision":"b17450c8c66e84b10059b3620172401173d50461670eb9895ecfe7d464903e8d","reviewed":true}
+      "pt": {"text":"Sem trecho","sourceRevision":"b17450c8c66e84b10059b3620172401173d50461670eb9895ecfe7d464903e8d","reviewed":true},
+      "ar": {"text":"لا يوجد مقتطف","sourceRevision":"b17450c8c66e84b10059b3620172401173d50461670eb9895ecfe7d464903e8d","reviewed":true}
     }
   },
   "reports.noMore": {
@@ -1031,7 +1099,8 @@
       "tr": {"text":"Başka bildirim yok","sourceRevision":"b95dda3f7509c18ecec4ec2aadcb4b6f967e68a41fb27d25210a4fc5a2a7d5b1","reviewed":true},
       "de": {"text":"Keine weiteren Meldungen","sourceRevision":"b95dda3f7509c18ecec4ec2aadcb4b6f967e68a41fb27d25210a4fc5a2a7d5b1","reviewed":true},
       "es": {"text":"No hay más reportes","sourceRevision":"b95dda3f7509c18ecec4ec2aadcb4b6f967e68a41fb27d25210a4fc5a2a7d5b1","reviewed":true},
-      "pt": {"text":"Não há mais denúncias","sourceRevision":"b95dda3f7509c18ecec4ec2aadcb4b6f967e68a41fb27d25210a4fc5a2a7d5b1","reviewed":true}
+      "pt": {"text":"Não há mais denúncias","sourceRevision":"b95dda3f7509c18ecec4ec2aadcb4b6f967e68a41fb27d25210a4fc5a2a7d5b1","reviewed":true},
+      "ar": {"text":"لا توجد بلاغات أخرى","sourceRevision":"b95dda3f7509c18ecec4ec2aadcb4b6f967e68a41fb27d25210a4fc5a2a7d5b1","reviewed":true}
     }
   },
   "reports.note": {
@@ -1046,7 +1115,8 @@
       "tr": {"text":"Ek ayrıntılar","sourceRevision":"fafbc398ae6906380f87f03a789ea21f86672220e8a9f328cb725b4308d36055","reviewed":true},
       "de": {"text":"Zusätzliche Details","sourceRevision":"fafbc398ae6906380f87f03a789ea21f86672220e8a9f328cb725b4308d36055","reviewed":true},
       "es": {"text":"Detalles adicionales","sourceRevision":"fafbc398ae6906380f87f03a789ea21f86672220e8a9f328cb725b4308d36055","reviewed":true},
-      "pt": {"text":"Detalhes adicionais","sourceRevision":"fafbc398ae6906380f87f03a789ea21f86672220e8a9f328cb725b4308d36055","reviewed":true}
+      "pt": {"text":"Detalhes adicionais","sourceRevision":"fafbc398ae6906380f87f03a789ea21f86672220e8a9f328cb725b4308d36055","reviewed":true},
+      "ar": {"text":"تفاصيل إضافية","sourceRevision":"fafbc398ae6906380f87f03a789ea21f86672220e8a9f328cb725b4308d36055","reviewed":true}
     }
   },
   "reports.reason": {
@@ -1061,7 +1131,8 @@
       "tr": {"text":"Neden","sourceRevision":"28c9fe4ab6131b90728fcd790f29189f9e17931e301face41ba1f71cb79420a6","reviewed":true},
       "de": {"text":"Grund","sourceRevision":"28c9fe4ab6131b90728fcd790f29189f9e17931e301face41ba1f71cb79420a6","reviewed":true},
       "es": {"text":"Motivo","sourceRevision":"28c9fe4ab6131b90728fcd790f29189f9e17931e301face41ba1f71cb79420a6","reviewed":true},
-      "pt": {"text":"Motivo","sourceRevision":"28c9fe4ab6131b90728fcd790f29189f9e17931e301face41ba1f71cb79420a6","reviewed":true}
+      "pt": {"text":"Motivo","sourceRevision":"28c9fe4ab6131b90728fcd790f29189f9e17931e301face41ba1f71cb79420a6","reviewed":true},
+      "ar": {"text":"السبب","sourceRevision":"28c9fe4ab6131b90728fcd790f29189f9e17931e301face41ba1f71cb79420a6","reviewed":true}
     }
   },
   "reports.reasons.abuse": {
@@ -1076,7 +1147,8 @@
       "tr": {"text":"Taciz","sourceRevision":"4b46a4011e3054343c7599667aa10facfd4c09190ade10846f5821bb0e0c1150","reviewed":true},
       "de": {"text":"Belästigung","sourceRevision":"4b46a4011e3054343c7599667aa10facfd4c09190ade10846f5821bb0e0c1150","reviewed":true},
       "es": {"text":"Acoso","sourceRevision":"4b46a4011e3054343c7599667aa10facfd4c09190ade10846f5821bb0e0c1150","reviewed":true},
-      "pt": {"text":"Assédio","sourceRevision":"4b46a4011e3054343c7599667aa10facfd4c09190ade10846f5821bb0e0c1150","reviewed":true}
+      "pt": {"text":"Assédio","sourceRevision":"4b46a4011e3054343c7599667aa10facfd4c09190ade10846f5821bb0e0c1150","reviewed":true},
+      "ar": {"text":"التحرش","sourceRevision":"4b46a4011e3054343c7599667aa10facfd4c09190ade10846f5821bb0e0c1150","reviewed":true}
     }
   },
   "reports.reasons.illegal": {
@@ -1091,7 +1163,8 @@
       "tr": {"text":"Yasa dışı içerik","sourceRevision":"1257a5bdc68fd56561dc151db5c6da28efb04a9a66be17907bec7678f9af629f","reviewed":true},
       "de": {"text":"Illegale Inhalte","sourceRevision":"1257a5bdc68fd56561dc151db5c6da28efb04a9a66be17907bec7678f9af629f","reviewed":true},
       "es": {"text":"Contenido ilegal","sourceRevision":"1257a5bdc68fd56561dc151db5c6da28efb04a9a66be17907bec7678f9af629f","reviewed":true},
-      "pt": {"text":"Conteúdo ilegal","sourceRevision":"1257a5bdc68fd56561dc151db5c6da28efb04a9a66be17907bec7678f9af629f","reviewed":true}
+      "pt": {"text":"Conteúdo ilegal","sourceRevision":"1257a5bdc68fd56561dc151db5c6da28efb04a9a66be17907bec7678f9af629f","reviewed":true},
+      "ar": {"text":"محتوى غير قانوني","sourceRevision":"1257a5bdc68fd56561dc151db5c6da28efb04a9a66be17907bec7678f9af629f","reviewed":true}
     }
   },
   "reports.reasons.irrelevant": {
@@ -1106,7 +1179,8 @@
       "tr": {"text":"Konu dışı","sourceRevision":"35579a1568abb3a5565c0f6f3bbae1cc98da57e51ebe338372298e6d77783cd1","reviewed":true},
       "de": {"text":"Themenfremd","sourceRevision":"35579a1568abb3a5565c0f6f3bbae1cc98da57e51ebe338372298e6d77783cd1","reviewed":true},
       "es": {"text":"Fuera de tema","sourceRevision":"35579a1568abb3a5565c0f6f3bbae1cc98da57e51ebe338372298e6d77783cd1","reviewed":true},
-      "pt": {"text":"Fora do tema","sourceRevision":"35579a1568abb3a5565c0f6f3bbae1cc98da57e51ebe338372298e6d77783cd1","reviewed":true}
+      "pt": {"text":"Fora do tema","sourceRevision":"35579a1568abb3a5565c0f6f3bbae1cc98da57e51ebe338372298e6d77783cd1","reviewed":true},
+      "ar": {"text":"خارج الموضوع","sourceRevision":"35579a1568abb3a5565c0f6f3bbae1cc98da57e51ebe338372298e6d77783cd1","reviewed":true}
     }
   },
   "reports.reasons.other": {
@@ -1121,7 +1195,8 @@
       "tr": {"text":"Diğer","sourceRevision":"4a321526acef35ec2bfe9cc1489982b01767a9b98087ae430fd1ba42593755fa","reviewed":true},
       "de": {"text":"Sonstiges","sourceRevision":"4a321526acef35ec2bfe9cc1489982b01767a9b98087ae430fd1ba42593755fa","reviewed":true},
       "es": {"text":"Otro","sourceRevision":"4a321526acef35ec2bfe9cc1489982b01767a9b98087ae430fd1ba42593755fa","reviewed":true},
-      "pt": {"text":"Outro","sourceRevision":"4a321526acef35ec2bfe9cc1489982b01767a9b98087ae430fd1ba42593755fa","reviewed":true}
+      "pt": {"text":"Outro","sourceRevision":"4a321526acef35ec2bfe9cc1489982b01767a9b98087ae430fd1ba42593755fa","reviewed":true},
+      "ar": {"text":"أخرى","sourceRevision":"4a321526acef35ec2bfe9cc1489982b01767a9b98087ae430fd1ba42593755fa","reviewed":true}
     }
   },
   "reports.reasons.spam": {
@@ -1136,7 +1211,8 @@
       "tr": {"text":"Spam","sourceRevision":"19e7afea3f498646e67d19aabc9c88b2e3d01d73819fbed8c2bc93c26c1440cd","reviewed":true},
       "de": {"text":"Spam","sourceRevision":"19e7afea3f498646e67d19aabc9c88b2e3d01d73819fbed8c2bc93c26c1440cd","reviewed":true},
       "es": {"text":"Spam","sourceRevision":"19e7afea3f498646e67d19aabc9c88b2e3d01d73819fbed8c2bc93c26c1440cd","reviewed":true},
-      "pt": {"text":"Spam","sourceRevision":"19e7afea3f498646e67d19aabc9c88b2e3d01d73819fbed8c2bc93c26c1440cd","reviewed":true}
+      "pt": {"text":"Spam","sourceRevision":"19e7afea3f498646e67d19aabc9c88b2e3d01d73819fbed8c2bc93c26c1440cd","reviewed":true},
+      "ar": {"text":"رسائل مزعجة","sourceRevision":"19e7afea3f498646e67d19aabc9c88b2e3d01d73819fbed8c2bc93c26c1440cd","reviewed":true}
     }
   },
   "reports.refresh": {
@@ -1151,7 +1227,8 @@
       "tr": {"text":"Bildirimleri yenile","sourceRevision":"e4bb904731478e5fe0db024d5132e70165cc29cd6bd41d1f9a315a012beb2518","reviewed":true},
       "de": {"text":"Meldungen aktualisieren","sourceRevision":"e4bb904731478e5fe0db024d5132e70165cc29cd6bd41d1f9a315a012beb2518","reviewed":true},
       "es": {"text":"Actualizar reportes","sourceRevision":"e4bb904731478e5fe0db024d5132e70165cc29cd6bd41d1f9a315a012beb2518","reviewed":true},
-      "pt": {"text":"Atualizar denúncias","sourceRevision":"e4bb904731478e5fe0db024d5132e70165cc29cd6bd41d1f9a315a012beb2518","reviewed":true}
+      "pt": {"text":"Atualizar denúncias","sourceRevision":"e4bb904731478e5fe0db024d5132e70165cc29cd6bd41d1f9a315a012beb2518","reviewed":true},
+      "ar": {"text":"تحديث البلاغات","sourceRevision":"e4bb904731478e5fe0db024d5132e70165cc29cd6bd41d1f9a315a012beb2518","reviewed":true}
     }
   },
   "reports.reject": {
@@ -1166,7 +1243,8 @@
       "tr": {"text":"Yok say","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true},
       "de": {"text":"Ignorieren","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true},
       "es": {"text":"Ignorar","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true},
-      "pt": {"text":"Ignorar","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true}
+      "pt": {"text":"Ignorar","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true},
+      "ar": {"text":"تجاهل","sourceRevision":"8db12f2263013d85b2b01e56200495baed6d063829b0a69c7008926d5b1dfe2a","reviewed":true}
     }
   },
   "reports.reporter": {
@@ -1181,7 +1259,8 @@
       "tr": {"text":"Bildiren","sourceRevision":"71e35ed4f4d67edfa7b08fe0b1cc9225edbb33c8ff00c4e1bafceb8bd76a7962","reviewed":true},
       "de": {"text":"Melder","sourceRevision":"71e35ed4f4d67edfa7b08fe0b1cc9225edbb33c8ff00c4e1bafceb8bd76a7962","reviewed":true},
       "es": {"text":"Autor del reporte","sourceRevision":"71e35ed4f4d67edfa7b08fe0b1cc9225edbb33c8ff00c4e1bafceb8bd76a7962","reviewed":true},
-      "pt": {"text":"Denunciante","sourceRevision":"71e35ed4f4d67edfa7b08fe0b1cc9225edbb33c8ff00c4e1bafceb8bd76a7962","reviewed":true}
+      "pt": {"text":"Denunciante","sourceRevision":"71e35ed4f4d67edfa7b08fe0b1cc9225edbb33c8ff00c4e1bafceb8bd76a7962","reviewed":true},
+      "ar": {"text":"المُبلِّغ","sourceRevision":"71e35ed4f4d67edfa7b08fe0b1cc9225edbb33c8ff00c4e1bafceb8bd76a7962","reviewed":true}
     }
   },
   "reports.resolutions.banned": {
@@ -1196,7 +1275,8 @@
       "tr": {"text":"Engellendi","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
       "de": {"text":"Gesperrt","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
       "es": {"text":"Bloqueado","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
-      "pt": {"text":"Bloqueado","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true}
+      "pt": {"text":"Bloqueado","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
+      "ar": {"text":"محظور","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true}
     }
   },
   "reports.resolutions.ignored": {
@@ -1211,7 +1291,8 @@
       "tr": {"text":"Yok sayıldı","sourceRevision":"00883089bf2fd745b0ffb617836453558f066ab62e3a79df9fbccdf888cc1e25","reviewed":true},
       "de": {"text":"Ignoriert","sourceRevision":"00883089bf2fd745b0ffb617836453558f066ab62e3a79df9fbccdf888cc1e25","reviewed":true},
       "es": {"text":"Ignorado","sourceRevision":"00883089bf2fd745b0ffb617836453558f066ab62e3a79df9fbccdf888cc1e25","reviewed":true},
-      "pt": {"text":"Ignorado","sourceRevision":"00883089bf2fd745b0ffb617836453558f066ab62e3a79df9fbccdf888cc1e25","reviewed":true}
+      "pt": {"text":"Ignorado","sourceRevision":"00883089bf2fd745b0ffb617836453558f066ab62e3a79df9fbccdf888cc1e25","reviewed":true},
+      "ar": {"text":"تم التجاهل","sourceRevision":"00883089bf2fd745b0ffb617836453558f066ab62e3a79df9fbccdf888cc1e25","reviewed":true}
     }
   },
   "reports.resolutions.resolved": {
@@ -1226,7 +1307,8 @@
       "tr": {"text":"İşlendi","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
       "de": {"text":"Bearbeitet","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
       "es": {"text":"Gestionado","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
-      "pt": {"text":"Tratado","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true}
+      "pt": {"text":"Tratado","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
+      "ar": {"text":"تمت المعالجة","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true}
     }
   },
   "reports.resolve": {
@@ -1241,7 +1323,8 @@
       "tr": {"text":"İşlendi olarak işaretle","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
       "de": {"text":"Erledigt","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
       "es": {"text":"Resolver","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
-      "pt": {"text":"Marcar como tratado","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true}
+      "pt": {"text":"Marcar como tratado","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
+      "ar": {"text":"معالجة","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true}
     }
   },
   "reports.status": {
@@ -1256,7 +1339,8 @@
       "tr": {"text":"Durum","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
       "de": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
       "es": {"text":"Estado","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
-      "pt": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true}
+      "pt": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
+      "ar": {"text":"الحالة","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true}
     }
   },
   "reports.statusTabs.closed": {
@@ -1271,7 +1355,8 @@
       "tr": {"text":"İşlendi","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
       "de": {"text":"Bearbeitet","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
       "es": {"text":"Gestionados","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
-      "pt": {"text":"Tratadas","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true}
+      "pt": {"text":"Tratadas","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true},
+      "ar": {"text":"تمت المعالجة","sourceRevision":"bd747fe40bd5e5c76b6a228ba899fb1f4a0892f54127101885f9783306803223","reviewed":true}
     }
   },
   "reports.statusTabs.open": {
@@ -1286,7 +1371,8 @@
       "tr": {"text":"Bekliyor","sourceRevision":"fbe490688585a750734431c6ee881bc23c1d0f4975d1379a88299133277516a3","reviewed":true},
       "de": {"text":"Offen","sourceRevision":"fbe490688585a750734431c6ee881bc23c1d0f4975d1379a88299133277516a3","reviewed":true},
       "es": {"text":"Pendientes","sourceRevision":"fbe490688585a750734431c6ee881bc23c1d0f4975d1379a88299133277516a3","reviewed":true},
-      "pt": {"text":"Pendentes","sourceRevision":"fbe490688585a750734431c6ee881bc23c1d0f4975d1379a88299133277516a3","reviewed":true}
+      "pt": {"text":"Pendentes","sourceRevision":"fbe490688585a750734431c6ee881bc23c1d0f4975d1379a88299133277516a3","reviewed":true},
+      "ar": {"text":"معلّقة","sourceRevision":"fbe490688585a750734431c6ee881bc23c1d0f4975d1379a88299133277516a3","reviewed":true}
     }
   },
   "reports.submitted": {
@@ -1301,7 +1387,8 @@
       "tr": {"text":"Gönderildi","sourceRevision":"8552255326aede348e3ef39587e176041d1c9b0941a8c03c940e479a079b7287","reviewed":true},
       "de": {"text":"Eingereicht","sourceRevision":"8552255326aede348e3ef39587e176041d1c9b0941a8c03c940e479a079b7287","reviewed":true},
       "es": {"text":"Enviado","sourceRevision":"8552255326aede348e3ef39587e176041d1c9b0941a8c03c940e479a079b7287","reviewed":true},
-      "pt": {"text":"Enviada","sourceRevision":"8552255326aede348e3ef39587e176041d1c9b0941a8c03c940e479a079b7287","reviewed":true}
+      "pt": {"text":"Enviada","sourceRevision":"8552255326aede348e3ef39587e176041d1c9b0941a8c03c940e479a079b7287","reviewed":true},
+      "ar": {"text":"تاريخ الإرسال","sourceRevision":"8552255326aede348e3ef39587e176041d1c9b0941a8c03c940e479a079b7287","reviewed":true}
     }
   },
   "reports.table.action": {
@@ -1316,7 +1403,8 @@
       "tr": {"text":"İşlem","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "de": {"text":"Aktion","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "es": {"text":"Acción","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
-      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
+      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "ar": {"text":"الإجراء","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
   },
   "reports.table.reason": {
@@ -1331,7 +1419,8 @@
       "tr": {"text":"Bildirim bilgisi","sourceRevision":"2385d89738044362917653ca0bbfeb7732b91215f6d8dfbad54b44d7cdec2345","reviewed":true},
       "de": {"text":"Meldungsinfo","sourceRevision":"2385d89738044362917653ca0bbfeb7732b91215f6d8dfbad54b44d7cdec2345","reviewed":true},
       "es": {"text":"Información del reporte","sourceRevision":"2385d89738044362917653ca0bbfeb7732b91215f6d8dfbad54b44d7cdec2345","reviewed":true},
-      "pt": {"text":"Informações da denúncia","sourceRevision":"2385d89738044362917653ca0bbfeb7732b91215f6d8dfbad54b44d7cdec2345","reviewed":true}
+      "pt": {"text":"Informações da denúncia","sourceRevision":"2385d89738044362917653ca0bbfeb7732b91215f6d8dfbad54b44d7cdec2345","reviewed":true},
+      "ar": {"text":"معلومات البلاغ","sourceRevision":"2385d89738044362917653ca0bbfeb7732b91215f6d8dfbad54b44d7cdec2345","reviewed":true}
     }
   },
   "reports.table.report": {
@@ -1346,7 +1435,8 @@
       "tr": {"text":"Bildirim","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
       "de": {"text":"Meldung","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
       "es": {"text":"Reporte","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
-      "pt": {"text":"Denúncia","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true}
+      "pt": {"text":"Denúncia","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
+      "ar": {"text":"البلاغ","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true}
     }
   },
   "reports.table.time": {
@@ -1361,7 +1451,8 @@
       "tr": {"text":"Zaman","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "de": {"text":"Zeit","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "es": {"text":"Hora","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
-      "pt": {"text":"Horário","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true}
+      "pt": {"text":"Horário","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
+      "ar": {"text":"الوقت","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true}
     }
   },
   "reports.targetTypes.post": {
@@ -1376,7 +1467,8 @@
       "tr": {"text":"Gönderi","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true},
       "de": {"text":"Beitrag","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true},
       "es": {"text":"Publicación","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true},
-      "pt": {"text":"Publicação","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true}
+      "pt": {"text":"Publicação","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true},
+      "ar": {"text":"منشور","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true}
     }
   },
   "reports.targetTypes.topic": {
@@ -1391,7 +1483,8 @@
       "tr": {"text":"Konu","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "de": {"text":"Thema","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "es": {"text":"Tema","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
-      "pt": {"text":"Tópico","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true}
+      "pt": {"text":"Tópico","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
+      "ar": {"text":"موضوع","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true}
     }
   },
   "table.action": {
@@ -1406,7 +1499,8 @@
       "tr": {"text":"İşlem","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "de": {"text":"Aktion","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "es": {"text":"Acción","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
-      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
+      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "ar": {"text":"الإجراء","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
   },
   "table.activity": {
@@ -1421,7 +1515,8 @@
       "tr": {"text":"Veriler","sourceRevision":"8917c6e5043708e2523f046ac639d2729dd31d363c1cc65fea733bf5db28aa72","reviewed":true},
       "de": {"text":"Aktivität","sourceRevision":"8917c6e5043708e2523f046ac639d2729dd31d363c1cc65fea733bf5db28aa72","reviewed":true},
       "es": {"text":"Actividad","sourceRevision":"8917c6e5043708e2523f046ac639d2729dd31d363c1cc65fea733bf5db28aa72","reviewed":true},
-      "pt": {"text":"Dados","sourceRevision":"8917c6e5043708e2523f046ac639d2729dd31d363c1cc65fea733bf5db28aa72","reviewed":true}
+      "pt": {"text":"Dados","sourceRevision":"8917c6e5043708e2523f046ac639d2729dd31d363c1cc65fea733bf5db28aa72","reviewed":true},
+      "ar": {"text":"النشاط","sourceRevision":"8917c6e5043708e2523f046ac639d2729dd31d363c1cc65fea733bf5db28aa72","reviewed":true}
     }
   },
   "table.author": {
@@ -1436,7 +1531,8 @@
       "tr": {"text":"Yazar","sourceRevision":"336941f4026c8fb15675d721d026bd88d05c3ce521e86b5ada9d540e7010acb3","reviewed":true},
       "de": {"text":"Autor","sourceRevision":"336941f4026c8fb15675d721d026bd88d05c3ce521e86b5ada9d540e7010acb3","reviewed":true},
       "es": {"text":"Autor","sourceRevision":"336941f4026c8fb15675d721d026bd88d05c3ce521e86b5ada9d540e7010acb3","reviewed":true},
-      "pt": {"text":"Autor","sourceRevision":"336941f4026c8fb15675d721d026bd88d05c3ce521e86b5ada9d540e7010acb3","reviewed":true}
+      "pt": {"text":"Autor","sourceRevision":"336941f4026c8fb15675d721d026bd88d05c3ce521e86b5ada9d540e7010acb3","reviewed":true},
+      "ar": {"text":"الكاتب","sourceRevision":"336941f4026c8fb15675d721d026bd88d05c3ce521e86b5ada9d540e7010acb3","reviewed":true}
     }
   },
   "table.topic": {
@@ -1451,7 +1547,8 @@
       "tr": {"text":"Gönderi","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true},
       "de": {"text":"Beitrag","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true},
       "es": {"text":"Publicación","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true},
-      "pt": {"text":"Publicação","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true}
+      "pt": {"text":"Publicação","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true},
+      "ar": {"text":"المنشور","sourceRevision":"eb49459b969f651bac00cda88642c72ced03f7442bd8fccf922f8d8e376fa44b","reviewed":true}
     }
   },
   "table.updatedAt": {
@@ -1466,7 +1563,8 @@
       "tr": {"text":"Güncellenme","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true},
       "de": {"text":"Aktualisiert","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true},
       "es": {"text":"Actualizado","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true},
-      "pt": {"text":"Atualizado em","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true}
+      "pt": {"text":"Atualizado em","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true},
+      "ar": {"text":"آخر تحديث","sourceRevision":"543d99e853be64a95bcebf08f686b9dda5c2c85c6f8639973d8ddb4f9619c1fe","reviewed":true}
     }
   },
   "tabs.ban": {
@@ -1481,7 +1579,8 @@
       "tr": {"text":"Engellenen gönderiler","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true},
       "de": {"text":"Gesperrte Beiträge","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true},
       "es": {"text":"Publicaciones bloqueadas","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true},
-      "pt": {"text":"Publicações bloqueadas","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true}
+      "pt": {"text":"Publicações bloqueadas","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true},
+      "ar": {"text":"المنشورات المحظورة","sourceRevision":"a9ea46b1a661d857fe75f8f212171d7b2c3eea86d010a196415ff39e1b7a0e6f","reviewed":true}
     }
   },
   "tabs.guidance": {
@@ -1496,7 +1595,8 @@
       "tr": {"text":"Hatırlatmalar","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true},
       "de": {"text":"Hinweise","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true},
       "es": {"text":"Recordatorios","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true},
-      "pt": {"text":"Lembretes","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true}
+      "pt": {"text":"Lembretes","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true},
+      "ar": {"text":"التذكيرات","sourceRevision":"541c866eea646c6a0f8e41058fff85fff8d5e46c7f2d1ea9a52873554fdd55b5","reviewed":true}
     }
   },
   "tabs.logs": {
@@ -1511,7 +1611,8 @@
       "tr": {"text":"İşlem günlüğü","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
       "de": {"text":"Aktivitätsprotokoll","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
       "es": {"text":"Registro de actividad","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
-      "pt": {"text":"Registro de atividades","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true}
+      "pt": {"text":"Registro de atividades","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true},
+      "ar": {"text":"سجل النشاط","sourceRevision":"42786225d3a8fb18f66a6c2faab8eeef62d35bfc36f827615d214c91dda13c5d","reviewed":true}
     }
   },
   "tabs.members": {
@@ -1526,7 +1627,8 @@
       "tr": {"text":"Üye yönetimi","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true},
       "de": {"text":"Mitglieder","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true},
       "es": {"text":"Miembros","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true},
-      "pt": {"text":"Membros","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true}
+      "pt": {"text":"Membros","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true},
+      "ar": {"text":"الأعضاء","sourceRevision":"8ba8d03d0d4624c9b6695c1fd0e6e0fbf022685a401e00ce6ddaadaf1d61731c","reviewed":true}
     }
   },
   "tabs.posts": {
@@ -1541,7 +1643,8 @@
       "tr": {"text":"Moderasyon","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true},
       "de": {"text":"Moderation","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true},
       "es": {"text":"Moderación","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true},
-      "pt": {"text":"Moderação","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true}
+      "pt": {"text":"Moderação","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true},
+      "ar": {"text":"الإشراف","sourceRevision":"2bb4b243a4fc4e63d478eeeeba739222acfa7f4629e8541195ca8eaa8a5e8297","reviewed":true}
     }
   },
   "tabs.reports": {
@@ -1556,7 +1659,8 @@
       "tr": {"text":"Bildirimler","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
       "de": {"text":"Meldungen","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
       "es": {"text":"Reportes","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
-      "pt": {"text":"Denúncias","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true}
+      "pt": {"text":"Denúncias","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true},
+      "ar": {"text":"البلاغات","sourceRevision":"e43b847b2e124185a38e3ec119dc03076215491955237096d31ffbc4a2b865b3","reviewed":true}
     }
   },
   "tabs.settings": {
@@ -1571,7 +1675,8 @@
       "tr": {"text":"Kurallar","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true},
       "de": {"text":"Regeln","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true},
       "es": {"text":"Normas","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true},
-      "pt": {"text":"Regras","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true}
+      "pt": {"text":"Regras","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true},
+      "ar": {"text":"القواعد","sourceRevision":"3404601e6684367a723f124618067c9001daf9abebf058af1a3fb5704354f68f","reviewed":true}
     }
   },
   "title": {
@@ -1586,7 +1691,8 @@
       "tr": {"text":"Moderatör çalışma alanı","sourceRevision":"6206ead3c1dcd7bd0b3898119ea9413106aa162417aeadc48ae84157ddb70ab8","reviewed":true},
       "de": {"text":"Moderationsbereich","sourceRevision":"6206ead3c1dcd7bd0b3898119ea9413106aa162417aeadc48ae84157ddb70ab8","reviewed":true},
       "es": {"text":"Espacio de moderación","sourceRevision":"6206ead3c1dcd7bd0b3898119ea9413106aa162417aeadc48ae84157ddb70ab8","reviewed":true},
-      "pt": {"text":"Painel do moderador","sourceRevision":"6206ead3c1dcd7bd0b3898119ea9413106aa162417aeadc48ae84157ddb70ab8","reviewed":true}
+      "pt": {"text":"Painel do moderador","sourceRevision":"6206ead3c1dcd7bd0b3898119ea9413106aa162417aeadc48ae84157ddb70ab8","reviewed":true},
+      "ar": {"text":"مساحة عمل المشرف","sourceRevision":"6206ead3c1dcd7bd0b3898119ea9413106aa162417aeadc48ae84157ddb70ab8","reviewed":true}
     }
   },
   "total": {
@@ -1601,7 +1707,8 @@
       "tr": {"text":"{count} kayıt","sourceRevision":"6a7fcc1fefe9c8ca0c3c79a47d6dce9d6385afd325fef040fc3b9ebe9774aa69","reviewed":true},
       "de": {"text":"{count} Einträge","sourceRevision":"6a7fcc1fefe9c8ca0c3c79a47d6dce9d6385afd325fef040fc3b9ebe9774aa69","reviewed":true},
       "es": {"text":"{count} elementos","sourceRevision":"6a7fcc1fefe9c8ca0c3c79a47d6dce9d6385afd325fef040fc3b9ebe9774aa69","reviewed":true},
-      "pt": {"text":"{count} itens","sourceRevision":"6a7fcc1fefe9c8ca0c3c79a47d6dce9d6385afd325fef040fc3b9ebe9774aa69","reviewed":true}
+      "pt": {"text":"{count} itens","sourceRevision":"6a7fcc1fefe9c8ca0c3c79a47d6dce9d6385afd325fef040fc3b9ebe9774aa69","reviewed":true},
+      "ar": {"text":"العناصر: {count}","sourceRevision":"6a7fcc1fefe9c8ca0c3c79a47d6dce9d6385afd325fef040fc3b9ebe9774aa69","reviewed":true}
     }
   }
 }

@@ -11,7 +11,8 @@
       "tr": {"text":"Ekle","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
       "de": {"text":"Hinzufügen","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
       "es": {"text":"Añadir","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
-      "pt": {"text":"Adicionar","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true}
+      "pt": {"text":"Adicionar","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
+      "ar": {"text":"إضافة","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true}
     }
   },
   "agent": {
@@ -26,7 +27,8 @@
       "tr": {"text":"Ajan erişimi","sourceRevision":"8770323afecad5695b4c441a2be95a58b3f76c3e26a8c6c984deb8c9c7ac3226","reviewed":true},
       "de": {"text":"Agent-Zugang","sourceRevision":"8770323afecad5695b4c441a2be95a58b3f76c3e26a8c6c984deb8c9c7ac3226","reviewed":true},
       "es": {"text":"Acceso de agente","sourceRevision":"8770323afecad5695b4c441a2be95a58b3f76c3e26a8c6c984deb8c9c7ac3226","reviewed":true},
-      "pt": {"text":"Acesso de agente","sourceRevision":"8770323afecad5695b4c441a2be95a58b3f76c3e26a8c6c984deb8c9c7ac3226","reviewed":true}
+      "pt": {"text":"Acesso de agente","sourceRevision":"8770323afecad5695b4c441a2be95a58b3f76c3e26a8c6c984deb8c9c7ac3226","reviewed":true},
+      "ar": {"text":"وصول الوكلاء","sourceRevision":"8770323afecad5695b4c441a2be95a58b3f76c3e26a8c6c984deb8c9c7ac3226","reviewed":true}
     }
   },
   "agentAnonymousRead": {
@@ -41,7 +43,8 @@
       "tr": {"text":"IP başına anonim okuma","sourceRevision":"b0de86cdce1096e58a4efa26ec7debf2e30a70af728585aeb26402485b61e7c2","reviewed":true},
       "de": {"text":"Anonyme Lesezugriffe pro IP","sourceRevision":"b0de86cdce1096e58a4efa26ec7debf2e30a70af728585aeb26402485b61e7c2","reviewed":true},
       "es": {"text":"Lecturas anónimas por IP","sourceRevision":"b0de86cdce1096e58a4efa26ec7debf2e30a70af728585aeb26402485b61e7c2","reviewed":true},
-      "pt": {"text":"Leituras anônimas por IP","sourceRevision":"b0de86cdce1096e58a4efa26ec7debf2e30a70af728585aeb26402485b61e7c2","reviewed":true}
+      "pt": {"text":"Leituras anônimas por IP","sourceRevision":"b0de86cdce1096e58a4efa26ec7debf2e30a70af728585aeb26402485b61e7c2","reviewed":true},
+      "ar": {"text":"عمليات القراءة المجهولة لكل IP","sourceRevision":"b0de86cdce1096e58a4efa26ec7debf2e30a70af728585aeb26402485b61e7c2","reviewed":true}
     }
   },
   "agentEnabled": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Ajan API'sini etkinleştir","sourceRevision":"8a19e28bb6146f5df768fd1b4c601a3bc2ddcb7350d1c9db5696a8c986a6642d","reviewed":true},
       "de": {"text":"Agent-API aktivieren","sourceRevision":"8a19e28bb6146f5df768fd1b4c601a3bc2ddcb7350d1c9db5696a8c986a6642d","reviewed":true},
       "es": {"text":"Activar API de agente","sourceRevision":"8a19e28bb6146f5df768fd1b4c601a3bc2ddcb7350d1c9db5696a8c986a6642d","reviewed":true},
-      "pt": {"text":"Ativar API de agente","sourceRevision":"8a19e28bb6146f5df768fd1b4c601a3bc2ddcb7350d1c9db5696a8c986a6642d","reviewed":true}
+      "pt": {"text":"Ativar API de agente","sourceRevision":"8a19e28bb6146f5df768fd1b4c601a3bc2ddcb7350d1c9db5696a8c986a6642d","reviewed":true},
+      "ar": {"text":"تفعيل واجهة Agent API","sourceRevision":"8a19e28bb6146f5df768fd1b4c601a3bc2ddcb7350d1c9db5696a8c986a6642d","reviewed":true}
     }
   },
   "agentIP": {
@@ -71,7 +75,8 @@
       "tr": {"text":"IP başına tüm istekler","sourceRevision":"58738beb1109417bb630944ad8f904662fbe2135e6cd945ace659250a120a572","reviewed":true},
       "de": {"text":"Alle Anfragen pro IP","sourceRevision":"58738beb1109417bb630944ad8f904662fbe2135e6cd945ace659250a120a572","reviewed":true},
       "es": {"text":"Todas las solicitudes por IP","sourceRevision":"58738beb1109417bb630944ad8f904662fbe2135e6cd945ace659250a120a572","reviewed":true},
-      "pt": {"text":"Todas as requisições por IP","sourceRevision":"58738beb1109417bb630944ad8f904662fbe2135e6cd945ace659250a120a572","reviewed":true}
+      "pt": {"text":"Todas as requisições por IP","sourceRevision":"58738beb1109417bb630944ad8f904662fbe2135e6cd945ace659250a120a572","reviewed":true},
+      "ar": {"text":"كل الطلبات لكل IP","sourceRevision":"58738beb1109417bb630944ad8f904662fbe2135e6cd945ace659250a120a572","reviewed":true}
     }
   },
   "agentLimits": {
@@ -86,7 +91,8 @@
       "tr": {"text":"Dakikada istek sayısı","sourceRevision":"a3fcf5ee323f2101d204079c63d3ce5ffcd8498c004aaec013ccbd2289a961d0","reviewed":true},
       "de": {"text":"Anfragen pro Minute","sourceRevision":"a3fcf5ee323f2101d204079c63d3ce5ffcd8498c004aaec013ccbd2289a961d0","reviewed":true},
       "es": {"text":"Solicitudes por minuto","sourceRevision":"a3fcf5ee323f2101d204079c63d3ce5ffcd8498c004aaec013ccbd2289a961d0","reviewed":true},
-      "pt": {"text":"Requisições por minuto","sourceRevision":"a3fcf5ee323f2101d204079c63d3ce5ffcd8498c004aaec013ccbd2289a961d0","reviewed":true}
+      "pt": {"text":"Requisições por minuto","sourceRevision":"a3fcf5ee323f2101d204079c63d3ce5ffcd8498c004aaec013ccbd2289a961d0","reviewed":true},
+      "ar": {"text":"الطلبات في الدقيقة","sourceRevision":"a3fcf5ee323f2101d204079c63d3ce5ffcd8498c004aaec013ccbd2289a961d0","reviewed":true}
     }
   },
   "agentManualTokens": {
@@ -101,7 +107,8 @@
       "tr": {"text":"Manuel belirteçlere izin ver","sourceRevision":"2124b531e45c6f38925c86a55b8c13f6f756f6c871001f6141bc0f6a9b17bf50","reviewed":true},
       "de": {"text":"Manuelle Token erlauben","sourceRevision":"2124b531e45c6f38925c86a55b8c13f6f756f6c871001f6141bc0f6a9b17bf50","reviewed":true},
       "es": {"text":"Permitir tokens manuales","sourceRevision":"2124b531e45c6f38925c86a55b8c13f6f756f6c871001f6141bc0f6a9b17bf50","reviewed":true},
-      "pt": {"text":"Permitir tokens manuais","sourceRevision":"2124b531e45c6f38925c86a55b8c13f6f756f6c871001f6141bc0f6a9b17bf50","reviewed":true}
+      "pt": {"text":"Permitir tokens manuais","sourceRevision":"2124b531e45c6f38925c86a55b8c13f6f756f6c871001f6141bc0f6a9b17bf50","reviewed":true},
+      "ar": {"text":"السماح بالرموز اليدوية","sourceRevision":"2124b531e45c6f38925c86a55b8c13f6f756f6c871001f6141bc0f6a9b17bf50","reviewed":true}
     }
   },
   "agentRead": {
@@ -116,7 +123,8 @@
       "tr": {"text":"Yetkilendirme başına","sourceRevision":"d87452b8fdabe6f248a99673cb1c5029a6abff674ca3810024a884c56231039d","reviewed":true},
       "de": {"text":"Pro Berechtigung","sourceRevision":"d87452b8fdabe6f248a99673cb1c5029a6abff674ca3810024a884c56231039d","reviewed":true},
       "es": {"text":"Por autorización","sourceRevision":"d87452b8fdabe6f248a99673cb1c5029a6abff674ca3810024a884c56231039d","reviewed":true},
-      "pt": {"text":"Por autorização","sourceRevision":"d87452b8fdabe6f248a99673cb1c5029a6abff674ca3810024a884c56231039d","reviewed":true}
+      "pt": {"text":"Por autorização","sourceRevision":"d87452b8fdabe6f248a99673cb1c5029a6abff674ca3810024a884c56231039d","reviewed":true},
+      "ar": {"text":"لكل تفويض","sourceRevision":"d87452b8fdabe6f248a99673cb1c5029a6abff674ca3810024a884c56231039d","reviewed":true}
     }
   },
   "agentRetry": {
@@ -131,7 +139,8 @@
       "tr": {"text":"Yeniden dene","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "de": {"text":"Erneut versuchen","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "es": {"text":"Reintentar","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
-      "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
+      "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
+      "ar": {"text":"إعادة المحاولة","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
     }
   },
   "agentUserRead": {
@@ -146,7 +155,8 @@
       "tr": {"text":"Hesap başına","sourceRevision":"622d836f4c6cf9bd5f46a7093642ad0f431d38b503c2ae8c7e9aab5358d003c7","reviewed":true},
       "de": {"text":"Pro Konto","sourceRevision":"622d836f4c6cf9bd5f46a7093642ad0f431d38b503c2ae8c7e9aab5358d003c7","reviewed":true},
       "es": {"text":"Por cuenta","sourceRevision":"622d836f4c6cf9bd5f46a7093642ad0f431d38b503c2ae8c7e9aab5358d003c7","reviewed":true},
-      "pt": {"text":"Por conta","sourceRevision":"622d836f4c6cf9bd5f46a7093642ad0f431d38b503c2ae8c7e9aab5358d003c7","reviewed":true}
+      "pt": {"text":"Por conta","sourceRevision":"622d836f4c6cf9bd5f46a7093642ad0f431d38b503c2ae8c7e9aab5358d003c7","reviewed":true},
+      "ar": {"text":"لكل حساب","sourceRevision":"622d836f4c6cf9bd5f46a7093642ad0f431d38b503c2ae8c7e9aab5358d003c7","reviewed":true}
     }
   },
   "agentWrite": {
@@ -161,7 +171,8 @@
       "tr": {"text":"Hesap başına yazma işlemleri","sourceRevision":"37ee4d9022dfa3c3eceff1eb614432f35c83ef2c8036c240c3834a0e3e1c5a69","reviewed":true},
       "de": {"text":"Schreibzugriffe pro Konto","sourceRevision":"37ee4d9022dfa3c3eceff1eb614432f35c83ef2c8036c240c3834a0e3e1c5a69","reviewed":true},
       "es": {"text":"Escrituras por cuenta","sourceRevision":"37ee4d9022dfa3c3eceff1eb614432f35c83ef2c8036c240c3834a0e3e1c5a69","reviewed":true},
-      "pt": {"text":"Escritas por conta","sourceRevision":"37ee4d9022dfa3c3eceff1eb614432f35c83ef2c8036c240c3834a0e3e1c5a69","reviewed":true}
+      "pt": {"text":"Escritas por conta","sourceRevision":"37ee4d9022dfa3c3eceff1eb614432f35c83ef2c8036c240c3834a0e3e1c5a69","reviewed":true},
+      "ar": {"text":"عمليات الكتابة لكل حساب","sourceRevision":"37ee4d9022dfa3c3eceff1eb614432f35c83ef2c8036c240c3834a0e3e1c5a69","reviewed":true}
     }
   },
   "captchaAltcha": {
@@ -176,7 +187,8 @@
       "tr": {"text":"İş kanıtı (ALTCHA)","sourceRevision":"95678212826d2b446b869dc5c89f6a7d3ef0a2e35a87b926825ae24738f699f6","reviewed":true},
       "de": {"text":"Proof of Work (ALTCHA)","sourceRevision":"95678212826d2b446b869dc5c89f6a7d3ef0a2e35a87b926825ae24738f699f6","reviewed":true},
       "es": {"text":"Prueba de trabajo (ALTCHA)","sourceRevision":"95678212826d2b446b869dc5c89f6a7d3ef0a2e35a87b926825ae24738f699f6","reviewed":true},
-      "pt": {"text":"Prova de trabalho (ALTCHA)","sourceRevision":"95678212826d2b446b869dc5c89f6a7d3ef0a2e35a87b926825ae24738f699f6","reviewed":true}
+      "pt": {"text":"Prova de trabalho (ALTCHA)","sourceRevision":"95678212826d2b446b869dc5c89f6a7d3ef0a2e35a87b926825ae24738f699f6","reviewed":true},
+      "ar": {"text":"إثبات العمل (ALTCHA)","sourceRevision":"95678212826d2b446b869dc5c89f6a7d3ef0a2e35a87b926825ae24738f699f6","reviewed":true}
     }
   },
   "captchaBuiltIn": {
@@ -191,7 +203,8 @@
       "tr": {"text":"Yerleşik doğrulama","sourceRevision":"862ae774724ce49d849b55afa9a3d0ae4ba5d5663727efe79b18335a39c019f4","reviewed":true},
       "de": {"text":"Integrierte Prüfung","sourceRevision":"862ae774724ce49d849b55afa9a3d0ae4ba5d5663727efe79b18335a39c019f4","reviewed":true},
       "es": {"text":"Verificación integrada","sourceRevision":"862ae774724ce49d849b55afa9a3d0ae4ba5d5663727efe79b18335a39c019f4","reviewed":true},
-      "pt": {"text":"Verificação integrada","sourceRevision":"862ae774724ce49d849b55afa9a3d0ae4ba5d5663727efe79b18335a39c019f4","reviewed":true}
+      "pt": {"text":"Verificação integrada","sourceRevision":"862ae774724ce49d849b55afa9a3d0ae4ba5d5663727efe79b18335a39c019f4","reviewed":true},
+      "ar": {"text":"التحقق المدمج","sourceRevision":"862ae774724ce49d849b55afa9a3d0ae4ba5d5663727efe79b18335a39c019f4","reviewed":true}
     }
   },
   "captchaDifficulty": {
@@ -206,7 +219,8 @@
       "tr": {"text":"Doğrulama zorluğu","sourceRevision":"27d68e18da3eb919e25f5a67a99a2990870bb5c4ecbbbd4129d0f771b4a006e5","reviewed":true},
       "de": {"text":"Schwierigkeitsgrad der Prüfung","sourceRevision":"27d68e18da3eb919e25f5a67a99a2990870bb5c4ecbbbd4129d0f771b4a006e5","reviewed":true},
       "es": {"text":"Dificultad de la verificación","sourceRevision":"27d68e18da3eb919e25f5a67a99a2990870bb5c4ecbbbd4129d0f771b4a006e5","reviewed":true},
-      "pt": {"text":"Dificuldade da verificação","sourceRevision":"27d68e18da3eb919e25f5a67a99a2990870bb5c4ecbbbd4129d0f771b4a006e5","reviewed":true}
+      "pt": {"text":"Dificuldade da verificação","sourceRevision":"27d68e18da3eb919e25f5a67a99a2990870bb5c4ecbbbd4129d0f771b4a006e5","reviewed":true},
+      "ar": {"text":"صعوبة التحقق","sourceRevision":"27d68e18da3eb919e25f5a67a99a2990870bb5c4ecbbbd4129d0f771b4a006e5","reviewed":true}
     }
   },
   "captchaDifficultyHigh": {
@@ -221,7 +235,8 @@
       "tr": {"text":"Yüksek","sourceRevision":"978e9fc28bb47e58808480b3fb5426d4a8927d6939d03d0e5bed3fada1e732c1","reviewed":true},
       "de": {"text":"Hoch","sourceRevision":"978e9fc28bb47e58808480b3fb5426d4a8927d6939d03d0e5bed3fada1e732c1","reviewed":true},
       "es": {"text":"Alta","sourceRevision":"978e9fc28bb47e58808480b3fb5426d4a8927d6939d03d0e5bed3fada1e732c1","reviewed":true},
-      "pt": {"text":"Alta","sourceRevision":"978e9fc28bb47e58808480b3fb5426d4a8927d6939d03d0e5bed3fada1e732c1","reviewed":true}
+      "pt": {"text":"Alta","sourceRevision":"978e9fc28bb47e58808480b3fb5426d4a8927d6939d03d0e5bed3fada1e732c1","reviewed":true},
+      "ar": {"text":"عالية","sourceRevision":"978e9fc28bb47e58808480b3fb5426d4a8927d6939d03d0e5bed3fada1e732c1","reviewed":true}
     }
   },
   "captchaDifficultyHint": {
@@ -236,7 +251,8 @@
       "tr": {"text":"Daha yüksek zorluk daha fazla hesaplama gerektirir ve yavaş cihazlarda daha uzun sürebilir.","sourceRevision":"56058c0819f943b28312d4d878389c1a51997cf07df755d31f5a634ad5faa877","reviewed":true},
       "de": {"text":"Ein höherer Schwierigkeitsgrad erfordert mehr Rechenaufwand und kann auf langsameren Geräten länger dauern.","sourceRevision":"56058c0819f943b28312d4d878389c1a51997cf07df755d31f5a634ad5faa877","reviewed":true},
       "es": {"text":"Una dificultad mayor requiere más cálculo y puede tardar más en dispositivos lentos.","sourceRevision":"56058c0819f943b28312d4d878389c1a51997cf07df755d31f5a634ad5faa877","reviewed":true},
-      "pt": {"text":"Dificuldade maior exige mais processamento e pode demorar mais em dispositivos mais lentos.","sourceRevision":"56058c0819f943b28312d4d878389c1a51997cf07df755d31f5a634ad5faa877","reviewed":true}
+      "pt": {"text":"Dificuldade maior exige mais processamento e pode demorar mais em dispositivos mais lentos.","sourceRevision":"56058c0819f943b28312d4d878389c1a51997cf07df755d31f5a634ad5faa877","reviewed":true},
+      "ar": {"text":"تتطلب الصعوبة الأعلى حسابات أكثر وقد تستغرق وقتاً أطول على الأجهزة الأبطأ.","sourceRevision":"56058c0819f943b28312d4d878389c1a51997cf07df755d31f5a634ad5faa877","reviewed":true}
     }
   },
   "captchaDifficultyLow": {
@@ -251,7 +267,8 @@
       "tr": {"text":"Düşük","sourceRevision":"54c4e1f32788f4a74b0f5914a39e7d13405aee53768dfd07c01ab71f8f4dbbf0","reviewed":true},
       "de": {"text":"Niedrig","sourceRevision":"54c4e1f32788f4a74b0f5914a39e7d13405aee53768dfd07c01ab71f8f4dbbf0","reviewed":true},
       "es": {"text":"Baja","sourceRevision":"54c4e1f32788f4a74b0f5914a39e7d13405aee53768dfd07c01ab71f8f4dbbf0","reviewed":true},
-      "pt": {"text":"Baixa","sourceRevision":"54c4e1f32788f4a74b0f5914a39e7d13405aee53768dfd07c01ab71f8f4dbbf0","reviewed":true}
+      "pt": {"text":"Baixa","sourceRevision":"54c4e1f32788f4a74b0f5914a39e7d13405aee53768dfd07c01ab71f8f4dbbf0","reviewed":true},
+      "ar": {"text":"منخفضة","sourceRevision":"54c4e1f32788f4a74b0f5914a39e7d13405aee53768dfd07c01ab71f8f4dbbf0","reviewed":true}
     }
   },
   "captchaDifficultyMedium": {
@@ -266,7 +283,8 @@
       "tr": {"text":"Orta","sourceRevision":"2b3db59a99ffc5cfec558c64ae2ec5fac66bdcbb08bc73e768f4ff2dd07b1b92","reviewed":true},
       "de": {"text":"Mittel","sourceRevision":"2b3db59a99ffc5cfec558c64ae2ec5fac66bdcbb08bc73e768f4ff2dd07b1b92","reviewed":true},
       "es": {"text":"Media","sourceRevision":"2b3db59a99ffc5cfec558c64ae2ec5fac66bdcbb08bc73e768f4ff2dd07b1b92","reviewed":true},
-      "pt": {"text":"Média","sourceRevision":"2b3db59a99ffc5cfec558c64ae2ec5fac66bdcbb08bc73e768f4ff2dd07b1b92","reviewed":true}
+      "pt": {"text":"Média","sourceRevision":"2b3db59a99ffc5cfec558c64ae2ec5fac66bdcbb08bc73e768f4ff2dd07b1b92","reviewed":true},
+      "ar": {"text":"متوسطة","sourceRevision":"2b3db59a99ffc5cfec558c64ae2ec5fac66bdcbb08bc73e768f4ff2dd07b1b92","reviewed":true}
     }
   },
   "captchaImage": {
@@ -281,7 +299,8 @@
       "tr": {"text":"Sayısal görsel CAPTCHA","sourceRevision":"28e82ab80c7f2819359b2c60ba0ce1aa0e02d5e9b6dce0821f16dd491feb7d6c","reviewed":true},
       "de": {"text":"Numerisches Bild-Captcha","sourceRevision":"28e82ab80c7f2819359b2c60ba0ce1aa0e02d5e9b6dce0821f16dd491feb7d6c","reviewed":true},
       "es": {"text":"CAPTCHA de imagen numérico","sourceRevision":"28e82ab80c7f2819359b2c60ba0ce1aa0e02d5e9b6dce0821f16dd491feb7d6c","reviewed":true},
-      "pt": {"text":"CAPTCHA de imagem numérico","sourceRevision":"28e82ab80c7f2819359b2c60ba0ce1aa0e02d5e9b6dce0821f16dd491feb7d6c","reviewed":true}
+      "pt": {"text":"CAPTCHA de imagem numérico","sourceRevision":"28e82ab80c7f2819359b2c60ba0ce1aa0e02d5e9b6dce0821f16dd491feb7d6c","reviewed":true},
+      "ar": {"text":"CAPTCHA صورة رقمية","sourceRevision":"28e82ab80c7f2819359b2c60ba0ce1aa0e02d5e9b6dce0821f16dd491feb7d6c","reviewed":true}
     }
   },
   "captchaNone": {
@@ -296,7 +315,8 @@
       "tr": {"text":"Giriş ve kayıt için kapalı (parola kurtarma görsel captcha kullanır)","sourceRevision":"5cf6d849411ad2a16e9bccd8f7d43bee6aae26ca5a3114841a5dbd6ba440a71c","reviewed":true},
       "de": {"text":"Für Anmeldung und Registrierung aus (Passwort-Wiederherstellung verwendet ein Bild-Captcha)","sourceRevision":"5cf6d849411ad2a16e9bccd8f7d43bee6aae26ca5a3114841a5dbd6ba440a71c","reviewed":true},
       "es": {"text":"Desactivado para el inicio de sesión y el registro (la recuperación de contraseña usa un CAPTCHA de imagen)","sourceRevision":"5cf6d849411ad2a16e9bccd8f7d43bee6aae26ca5a3114841a5dbd6ba440a71c","reviewed":true},
-      "pt": {"text":"Desativado para login e cadastro (a recuperação de senha usa CAPTCHA de imagem)","sourceRevision":"5cf6d849411ad2a16e9bccd8f7d43bee6aae26ca5a3114841a5dbd6ba440a71c","reviewed":true}
+      "pt": {"text":"Desativado para login e cadastro (a recuperação de senha usa CAPTCHA de imagem)","sourceRevision":"5cf6d849411ad2a16e9bccd8f7d43bee6aae26ca5a3114841a5dbd6ba440a71c","reviewed":true},
+      "ar": {"text":"معطّل لتسجيل الدخول والتسجيل (استعادة كلمة المرور تستخدم CAPTCHA صورة)","sourceRevision":"5cf6d849411ad2a16e9bccd8f7d43bee6aae26ca5a3114841a5dbd6ba440a71c","reviewed":true}
     }
   },
   "captchaRecaptchaV2": {
@@ -311,7 +331,8 @@
       "tr": {"text":"reCAPTCHA v2 (onay kutusu)","sourceRevision":"821419ef93faa198d1c6fba24999a5cd03932baec9d599d3ae80d9b388df375d","reviewed":true},
       "de": {"text":"reCAPTCHA v2 (Checkbox)","sourceRevision":"821419ef93faa198d1c6fba24999a5cd03932baec9d599d3ae80d9b388df375d","reviewed":true},
       "es": {"text":"reCAPTCHA v2 (casilla)","sourceRevision":"821419ef93faa198d1c6fba24999a5cd03932baec9d599d3ae80d9b388df375d","reviewed":true},
-      "pt": {"text":"reCAPTCHA v2 (caixa de seleção)","sourceRevision":"821419ef93faa198d1c6fba24999a5cd03932baec9d599d3ae80d9b388df375d","reviewed":true}
+      "pt": {"text":"reCAPTCHA v2 (caixa de seleção)","sourceRevision":"821419ef93faa198d1c6fba24999a5cd03932baec9d599d3ae80d9b388df375d","reviewed":true},
+      "ar": {"text":"reCAPTCHA v2 (مربع اختيار)","sourceRevision":"821419ef93faa198d1c6fba24999a5cd03932baec9d599d3ae80d9b388df375d","reviewed":true}
     }
   },
   "captchaRecaptchaV3": {
@@ -326,7 +347,8 @@
       "tr": {"text":"reCAPTCHA v3 (puan)","sourceRevision":"27f39b94988ad146abfac8f750b5f8100fa784fe3c3b94a7d0f2e49e96f9e888","reviewed":true},
       "de": {"text":"reCAPTCHA v3 (Bewertung)","sourceRevision":"27f39b94988ad146abfac8f750b5f8100fa784fe3c3b94a7d0f2e49e96f9e888","reviewed":true},
       "es": {"text":"reCAPTCHA v3 (puntuación)","sourceRevision":"27f39b94988ad146abfac8f750b5f8100fa784fe3c3b94a7d0f2e49e96f9e888","reviewed":true},
-      "pt": {"text":"reCAPTCHA v3 (pontuação)","sourceRevision":"27f39b94988ad146abfac8f750b5f8100fa784fe3c3b94a7d0f2e49e96f9e888","reviewed":true}
+      "pt": {"text":"reCAPTCHA v3 (pontuação)","sourceRevision":"27f39b94988ad146abfac8f750b5f8100fa784fe3c3b94a7d0f2e49e96f9e888","reviewed":true},
+      "ar": {"text":"reCAPTCHA v3 (تقييم)","sourceRevision":"27f39b94988ad146abfac8f750b5f8100fa784fe3c3b94a7d0f2e49e96f9e888","reviewed":true}
     }
   },
   "captchaScore": {
@@ -341,7 +363,8 @@
       "tr": {"text":"En düşük geçme puanı","sourceRevision":"b69f72f76124226cfc9639d22e3ee4ee19b53de07460f591fcae2caf3cace481","reviewed":true},
       "de": {"text":"Mindestpunktzahl zum Bestehen","sourceRevision":"b69f72f76124226cfc9639d22e3ee4ee19b53de07460f591fcae2caf3cace481","reviewed":true},
       "es": {"text":"Puntuación mínima para aprobar","sourceRevision":"b69f72f76124226cfc9639d22e3ee4ee19b53de07460f591fcae2caf3cace481","reviewed":true},
-      "pt": {"text":"Pontuação mínima para aprovação","sourceRevision":"b69f72f76124226cfc9639d22e3ee4ee19b53de07460f591fcae2caf3cace481","reviewed":true}
+      "pt": {"text":"Pontuação mínima para aprovação","sourceRevision":"b69f72f76124226cfc9639d22e3ee4ee19b53de07460f591fcae2caf3cace481","reviewed":true},
+      "ar": {"text":"الحد الأدنى لدرجة النجاح","sourceRevision":"b69f72f76124226cfc9639d22e3ee4ee19b53de07460f591fcae2caf3cace481","reviewed":true}
     }
   },
   "captchaSecretHint": {
@@ -356,7 +379,8 @@
       "tr": {"text":"Zaten yapılandırılmış. Mevcut gizli anahtarı korumak için boş bırakın.","sourceRevision":"d88cdfd6e7702da806b2f3b5be0291ac1cf80c24325dc03af2842b1b3610be64","reviewed":true},
       "de": {"text":"Konfiguriert. Leer lassen, um den bestehenden Schlüssel zu behalten.","sourceRevision":"d88cdfd6e7702da806b2f3b5be0291ac1cf80c24325dc03af2842b1b3610be64","reviewed":true},
       "es": {"text":"Ya está configurado. Déjalo en blanco para conservar el secreto actual.","sourceRevision":"d88cdfd6e7702da806b2f3b5be0291ac1cf80c24325dc03af2842b1b3610be64","reviewed":true},
-      "pt": {"text":"Já configurado. Deixe em branco para manter o segredo atual.","sourceRevision":"d88cdfd6e7702da806b2f3b5be0291ac1cf80c24325dc03af2842b1b3610be64","reviewed":true}
+      "pt": {"text":"Já configurado. Deixe em branco para manter o segredo atual.","sourceRevision":"d88cdfd6e7702da806b2f3b5be0291ac1cf80c24325dc03af2842b1b3610be64","reviewed":true},
+      "ar": {"text":"مُعدّ مسبقاً. اتركه فارغاً للاحتفاظ بالسر الحالي.","sourceRevision":"d88cdfd6e7702da806b2f3b5be0291ac1cf80c24325dc03af2842b1b3610be64","reviewed":true}
     }
   },
   "captchaSecretKey": {
@@ -371,7 +395,8 @@
       "tr": {"text":"Gizli anahtar","sourceRevision":"0dd2e115d78a6d6af09bcc7317402b90da49cbf381b88038764f1bb62f346d34","reviewed":true},
       "de": {"text":"Geheimer Schlüssel (Secret Key)","sourceRevision":"0dd2e115d78a6d6af09bcc7317402b90da49cbf381b88038764f1bb62f346d34","reviewed":true},
       "es": {"text":"Clave secreta","sourceRevision":"0dd2e115d78a6d6af09bcc7317402b90da49cbf381b88038764f1bb62f346d34","reviewed":true},
-      "pt": {"text":"Chave secreta","sourceRevision":"0dd2e115d78a6d6af09bcc7317402b90da49cbf381b88038764f1bb62f346d34","reviewed":true}
+      "pt": {"text":"Chave secreta","sourceRevision":"0dd2e115d78a6d6af09bcc7317402b90da49cbf381b88038764f1bb62f346d34","reviewed":true},
+      "ar": {"text":"المفتاح السري","sourceRevision":"0dd2e115d78a6d6af09bcc7317402b90da49cbf381b88038764f1bb62f346d34","reviewed":true}
     }
   },
   "captchaSecretNew": {
@@ -386,7 +411,8 @@
       "tr": {"text":"Doğrulama sağlayıcınızdan gizli anahtarı girin.","sourceRevision":"4eaabd7762474560b7760be132f062f890fc3125fd6e135b376fa9cf1cdb4969","reviewed":true},
       "de": {"text":"Gib den Secret Key ein, den du in der Konsole deines Prüfdienstes findest.","sourceRevision":"4eaabd7762474560b7760be132f062f890fc3125fd6e135b376fa9cf1cdb4969","reviewed":true},
       "es": {"text":"Introduce el secreto de tu proveedor de verificación.","sourceRevision":"4eaabd7762474560b7760be132f062f890fc3125fd6e135b376fa9cf1cdb4969","reviewed":true},
-      "pt": {"text":"Informe o segredo do seu provedor de verificação.","sourceRevision":"4eaabd7762474560b7760be132f062f890fc3125fd6e135b376fa9cf1cdb4969","reviewed":true}
+      "pt": {"text":"Informe o segredo do seu provedor de verificação.","sourceRevision":"4eaabd7762474560b7760be132f062f890fc3125fd6e135b376fa9cf1cdb4969","reviewed":true},
+      "ar": {"text":"أدخل السر من مزود التحقق.","sourceRevision":"4eaabd7762474560b7760be132f062f890fc3125fd6e135b376fa9cf1cdb4969","reviewed":true}
     }
   },
   "captchaSiteKey": {
@@ -401,7 +427,8 @@
       "tr": {"text":"Site anahtarı","sourceRevision":"3138c38d264e664e1f2af534894e5de224d6f702d71171f21086a4fb95113929","reviewed":true},
       "de": {"text":"Site-Schlüssel (Site Key)","sourceRevision":"3138c38d264e664e1f2af534894e5de224d6f702d71171f21086a4fb95113929","reviewed":true},
       "es": {"text":"Clave del sitio","sourceRevision":"3138c38d264e664e1f2af534894e5de224d6f702d71171f21086a4fb95113929","reviewed":true},
-      "pt": {"text":"Chave do site","sourceRevision":"3138c38d264e664e1f2af534894e5de224d6f702d71171f21086a4fb95113929","reviewed":true}
+      "pt": {"text":"Chave do site","sourceRevision":"3138c38d264e664e1f2af534894e5de224d6f702d71171f21086a4fb95113929","reviewed":true},
+      "ar": {"text":"مفتاح الموقع","sourceRevision":"3138c38d264e664e1f2af534894e5de224d6f702d71171f21086a4fb95113929","reviewed":true}
     }
   },
   "captchaThirdParty": {
@@ -416,7 +443,8 @@
       "tr": {"text":"Üçüncü taraf hizmetleri","sourceRevision":"3c89c783235016b9633e52f0707fd93db6cbbee3ee6ceb50b8fb7aee00c2ea0b","reviewed":true},
       "de": {"text":"Drittanbieter-Dienste","sourceRevision":"3c89c783235016b9633e52f0707fd93db6cbbee3ee6ceb50b8fb7aee00c2ea0b","reviewed":true},
       "es": {"text":"Servicios de terceros","sourceRevision":"3c89c783235016b9633e52f0707fd93db6cbbee3ee6ceb50b8fb7aee00c2ea0b","reviewed":true},
-      "pt": {"text":"Serviços de terceiros","sourceRevision":"3c89c783235016b9633e52f0707fd93db6cbbee3ee6ceb50b8fb7aee00c2ea0b","reviewed":true}
+      "pt": {"text":"Serviços de terceiros","sourceRevision":"3c89c783235016b9633e52f0707fd93db6cbbee3ee6ceb50b8fb7aee00c2ea0b","reviewed":true},
+      "ar": {"text":"خدمات طرف ثالث","sourceRevision":"3c89c783235016b9633e52f0707fd93db6cbbee3ee6ceb50b8fb7aee00c2ea0b","reviewed":true}
     }
   },
   "domainPlaceholder": {
@@ -431,7 +459,8 @@
       "tr": {"text":"example.com","sourceRevision":"b002b02243e277817b6eb06c1ec6645df9df6d6615a77dfb1c6b6d6ff195feee","reviewed":true},
       "de": {"text":"example.com","sourceRevision":"b002b02243e277817b6eb06c1ec6645df9df6d6615a77dfb1c6b6d6ff195feee","reviewed":true},
       "es": {"text":"example.com","sourceRevision":"b002b02243e277817b6eb06c1ec6645df9df6d6615a77dfb1c6b6d6ff195feee","reviewed":true},
-      "pt": {"text":"exemplo.com","sourceRevision":"b002b02243e277817b6eb06c1ec6645df9df6d6615a77dfb1c6b6d6ff195feee","reviewed":true}
+      "pt": {"text":"exemplo.com","sourceRevision":"b002b02243e277817b6eb06c1ec6645df9df6d6615a77dfb1c6b6d6ff195feee","reviewed":true},
+      "ar": {"text":"example.com","sourceRevision":"b002b02243e277817b6eb06c1ec6645df9df6d6615a77dfb1c6b6d6ff195feee","reviewed":true}
     }
   },
   "domains": {
@@ -446,7 +475,8 @@
       "tr": {"text":"İzin verilen e-posta alan adları","sourceRevision":"817e7768b6ceb7f49183e4753702891dd131fa472550e0e8c686949b2e5beec4","reviewed":true},
       "de": {"text":"Erlaubte E-Mail-Domains","sourceRevision":"817e7768b6ceb7f49183e4753702891dd131fa472550e0e8c686949b2e5beec4","reviewed":true},
       "es": {"text":"Dominios de correo permitidos","sourceRevision":"817e7768b6ceb7f49183e4753702891dd131fa472550e0e8c686949b2e5beec4","reviewed":true},
-      "pt": {"text":"Domínios de e-mail permitidos","sourceRevision":"817e7768b6ceb7f49183e4753702891dd131fa472550e0e8c686949b2e5beec4","reviewed":true}
+      "pt": {"text":"Domínios de e-mail permitidos","sourceRevision":"817e7768b6ceb7f49183e4753702891dd131fa472550e0e8c686949b2e5beec4","reviewed":true},
+      "ar": {"text":"نطاقات البريد الإلكتروني المسموح بها","sourceRevision":"817e7768b6ceb7f49183e4753702891dd131fa472550e0e8c686949b2e5beec4","reviewed":true}
     }
   },
   "domainsHint": {
@@ -461,7 +491,8 @@
       "tr": {"text":"Tüm alan adlarına izin vermek için boş bırakın.","sourceRevision":"fa5dbd8ded7c93f6c82afcc1d5cf9921281b2eaff52a7fcf9ad57e68629890dd","reviewed":true},
       "de": {"text":"Leer lassen, um alle Domains zu erlauben.","sourceRevision":"fa5dbd8ded7c93f6c82afcc1d5cf9921281b2eaff52a7fcf9ad57e68629890dd","reviewed":true},
       "es": {"text":"Déjalo vacío para permitir todos los dominios.","sourceRevision":"fa5dbd8ded7c93f6c82afcc1d5cf9921281b2eaff52a7fcf9ad57e68629890dd","reviewed":true},
-      "pt": {"text":"Deixe vazio para permitir todos os domínios.","sourceRevision":"fa5dbd8ded7c93f6c82afcc1d5cf9921281b2eaff52a7fcf9ad57e68629890dd","reviewed":true}
+      "pt": {"text":"Deixe vazio para permitir todos os domínios.","sourceRevision":"fa5dbd8ded7c93f6c82afcc1d5cf9921281b2eaff52a7fcf9ad57e68629890dd","reviewed":true},
+      "ar": {"text":"اتركه فارغاً للسماح بكل النطاقات.","sourceRevision":"fa5dbd8ded7c93f6c82afcc1d5cf9921281b2eaff52a7fcf9ad57e68629890dd","reviewed":true}
     }
   },
   "enabled": {
@@ -476,7 +507,8 @@
       "tr": {"text":"Posta göndermeyi etkinleştir","sourceRevision":"18a6966dd974072afbe9d943cf40406f7c212b17ca3be7ef113c9815de21b508","reviewed":true},
       "de": {"text":"E-Mail aktivieren","sourceRevision":"18a6966dd974072afbe9d943cf40406f7c212b17ca3be7ef113c9815de21b508","reviewed":true},
       "es": {"text":"Activar correo","sourceRevision":"18a6966dd974072afbe9d943cf40406f7c212b17ca3be7ef113c9815de21b508","reviewed":true},
-      "pt": {"text":"Ativar envio de e-mails","sourceRevision":"18a6966dd974072afbe9d943cf40406f7c212b17ca3be7ef113c9815de21b508","reviewed":true}
+      "pt": {"text":"Ativar envio de e-mails","sourceRevision":"18a6966dd974072afbe9d943cf40406f7c212b17ca3be7ef113c9815de21b508","reviewed":true},
+      "ar": {"text":"تفعيل البريد","sourceRevision":"18a6966dd974072afbe9d943cf40406f7c212b17ca3be7ef113c9815de21b508","reviewed":true}
     }
   },
   "enabledHint": {
@@ -491,7 +523,8 @@
       "tr": {"text":"GooseForum'un hesap ve bildirim postaları göndermesine izin verin.","sourceRevision":"7c64a502caad45460c9612658f543471e79ff3a6dfd647720ba406ecc5a7c5ba","reviewed":true},
       "de": {"text":"Erlaube GooseForum, Konto- und Benachrichtigungs-E-Mails zu versenden.","sourceRevision":"7c64a502caad45460c9612658f543471e79ff3a6dfd647720ba406ecc5a7c5ba","reviewed":true},
       "es": {"text":"Permite que GooseForum envíe correos de cuenta y de notificaciones.","sourceRevision":"7c64a502caad45460c9612658f543471e79ff3a6dfd647720ba406ecc5a7c5ba","reviewed":true},
-      "pt": {"text":"Permitir que o GooseForum envie e-mails de conta e de notificação.","sourceRevision":"7c64a502caad45460c9612658f543471e79ff3a6dfd647720ba406ecc5a7c5ba","reviewed":true}
+      "pt": {"text":"Permitir que o GooseForum envie e-mails de conta e de notificação.","sourceRevision":"7c64a502caad45460c9612658f543471e79ff3a6dfd647720ba406ecc5a7c5ba","reviewed":true},
+      "ar": {"text":"السماح لـ GooseForum بإرسال بريد الحسابات والإشعارات.","sourceRevision":"7c64a502caad45460c9612658f543471e79ff3a6dfd647720ba406ecc5a7c5ba","reviewed":true}
     }
   },
   "fromEmail": {
@@ -506,7 +539,8 @@
       "tr": {"text":"Gönderen e-postası","sourceRevision":"b6b2e4b9f1c02eb73e531201c4bc686d711a63bc1f0e8397382e18d1d71233e5","reviewed":true},
       "de": {"text":"Absender-E-Mail","sourceRevision":"b6b2e4b9f1c02eb73e531201c4bc686d711a63bc1f0e8397382e18d1d71233e5","reviewed":true},
       "es": {"text":"Correo del remitente","sourceRevision":"b6b2e4b9f1c02eb73e531201c4bc686d711a63bc1f0e8397382e18d1d71233e5","reviewed":true},
-      "pt": {"text":"E-mail do remetente","sourceRevision":"b6b2e4b9f1c02eb73e531201c4bc686d711a63bc1f0e8397382e18d1d71233e5","reviewed":true}
+      "pt": {"text":"E-mail do remetente","sourceRevision":"b6b2e4b9f1c02eb73e531201c4bc686d711a63bc1f0e8397382e18d1d71233e5","reviewed":true},
+      "ar": {"text":"بريد المرسل","sourceRevision":"b6b2e4b9f1c02eb73e531201c4bc686d711a63bc1f0e8397382e18d1d71233e5","reviewed":true}
     }
   },
   "fromName": {
@@ -521,7 +555,8 @@
       "tr": {"text":"Gönderen adı","sourceRevision":"89df3875d66e8a97f4e811bbc0775c09cca5ee9a75b9e9706c28152e83bfc0e6","reviewed":true},
       "de": {"text":"Absendername","sourceRevision":"89df3875d66e8a97f4e811bbc0775c09cca5ee9a75b9e9706c28152e83bfc0e6","reviewed":true},
       "es": {"text":"Nombre del remitente","sourceRevision":"89df3875d66e8a97f4e811bbc0775c09cca5ee9a75b9e9706c28152e83bfc0e6","reviewed":true},
-      "pt": {"text":"Nome do remetente","sourceRevision":"89df3875d66e8a97f4e811bbc0775c09cca5ee9a75b9e9706c28152e83bfc0e6","reviewed":true}
+      "pt": {"text":"Nome do remetente","sourceRevision":"89df3875d66e8a97f4e811bbc0775c09cca5ee9a75b9e9706c28152e83bfc0e6","reviewed":true},
+      "ar": {"text":"اسم المرسل","sourceRevision":"89df3875d66e8a97f4e811bbc0775c09cca5ee9a75b9e9706c28152e83bfc0e6","reviewed":true}
     }
   },
   "host": {
@@ -536,7 +571,8 @@
       "tr": {"text":"Sunucu","sourceRevision":"604f234584a42c7edc0dbf583e6054c08a2769db6fe7bdfbe6a2f74726d8b1bb","reviewed":true},
       "de": {"text":"Host","sourceRevision":"604f234584a42c7edc0dbf583e6054c08a2769db6fe7bdfbe6a2f74726d8b1bb","reviewed":true},
       "es": {"text":"Host","sourceRevision":"604f234584a42c7edc0dbf583e6054c08a2769db6fe7bdfbe6a2f74726d8b1bb","reviewed":true},
-      "pt": {"text":"Host","sourceRevision":"604f234584a42c7edc0dbf583e6054c08a2769db6fe7bdfbe6a2f74726d8b1bb","reviewed":true}
+      "pt": {"text":"Host","sourceRevision":"604f234584a42c7edc0dbf583e6054c08a2769db6fe7bdfbe6a2f74726d8b1bb","reviewed":true},
+      "ar": {"text":"المضيف","sourceRevision":"604f234584a42c7edc0dbf583e6054c08a2769db6fe7bdfbe6a2f74726d8b1bb","reviewed":true}
     }
   },
   "inviteOnly": {
@@ -551,7 +587,8 @@
       "tr": {"text":"Davet kodu gerektir","sourceRevision":"f5b58391632b030e4a0098e56bc31303c58b48667ae7ff1160a1f237597b65fc","reviewed":true},
       "de": {"text":"Nur Registrierung mit Einladungscode","sourceRevision":"f5b58391632b030e4a0098e56bc31303c58b48667ae7ff1160a1f237597b65fc","reviewed":true},
       "es": {"text":"Requerir un código de invitación","sourceRevision":"f5b58391632b030e4a0098e56bc31303c58b48667ae7ff1160a1f237597b65fc","reviewed":true},
-      "pt": {"text":"Exigir código de convite","sourceRevision":"f5b58391632b030e4a0098e56bc31303c58b48667ae7ff1160a1f237597b65fc","reviewed":true}
+      "pt": {"text":"Exigir código de convite","sourceRevision":"f5b58391632b030e4a0098e56bc31303c58b48667ae7ff1160a1f237597b65fc","reviewed":true},
+      "ar": {"text":"اشتراط رمز دعوة","sourceRevision":"f5b58391632b030e4a0098e56bc31303c58b48667ae7ff1160a1f237597b65fc","reviewed":true}
     }
   },
   "inviteOnlyHint": {
@@ -566,7 +603,8 @@
       "tr": {"text":"Yalnızca geçerli bir davet kodu içeren kayıtlar kabul edilir.","sourceRevision":"0434c0e2728e7afff7dc0444da1b63e730fc421f007ba4f05a9d7037c2100c52","reviewed":true},
       "de": {"text":"Nur Registrierungen mit einem gültigen Einladungscode werden angenommen.","sourceRevision":"0434c0e2728e7afff7dc0444da1b63e730fc421f007ba4f05a9d7037c2100c52","reviewed":true},
       "es": {"text":"Solo se aceptarán registros con un código de invitación válido.","sourceRevision":"0434c0e2728e7afff7dc0444da1b63e730fc421f007ba4f05a9d7037c2100c52","reviewed":true},
-      "pt": {"text":"Somente cadastros com um código de convite válido serão aceitos.","sourceRevision":"0434c0e2728e7afff7dc0444da1b63e730fc421f007ba4f05a9d7037c2100c52","reviewed":true}
+      "pt": {"text":"Somente cadastros com um código de convite válido serão aceitos.","sourceRevision":"0434c0e2728e7afff7dc0444da1b63e730fc421f007ba4f05a9d7037c2100c52","reviewed":true},
+      "ar": {"text":"لن تُقبل إلا عمليات التسجيل التي تحمل رمز دعوة صالحاً.","sourceRevision":"0434c0e2728e7afff7dc0444da1b63e730fc421f007ba4f05a9d7037c2100c52","reviewed":true}
     }
   },
   "loadFailed": {
@@ -581,7 +619,8 @@
       "tr": {"text":"Ayarlar yüklenemedi","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
       "de": {"text":"Einstellungen konnten nicht geladen werden","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
       "es": {"text":"Error al cargar la configuración","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
-      "pt": {"text":"Falha ao carregar as configurações","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true}
+      "pt": {"text":"Falha ao carregar as configurações","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
+      "ar": {"text":"تعذر تحميل الإعدادات","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true}
     }
   },
   "loading": {
@@ -596,7 +635,8 @@
       "tr": {"text":"Yükleniyor…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "de": {"text":"Wird geladen…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "es": {"text":"Cargando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
-      "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
+      "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
+      "ar": {"text":"جارٍ التحميل…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
     }
   },
   "mail": {
@@ -611,7 +651,8 @@
       "tr": {"text":"Posta","sourceRevision":"bc601861fac972e2cdb9566420e1531497e87c0ab13a243184fe3d4c48fa9b6b","reviewed":true},
       "de": {"text":"E-Mail","sourceRevision":"bc601861fac972e2cdb9566420e1531497e87c0ab13a243184fe3d4c48fa9b6b","reviewed":true},
       "es": {"text":"Correo","sourceRevision":"bc601861fac972e2cdb9566420e1531497e87c0ab13a243184fe3d4c48fa9b6b","reviewed":true},
-      "pt": {"text":"E-mail","sourceRevision":"bc601861fac972e2cdb9566420e1531497e87c0ab13a243184fe3d4c48fa9b6b","reviewed":true}
+      "pt": {"text":"E-mail","sourceRevision":"bc601861fac972e2cdb9566420e1531497e87c0ab13a243184fe3d4c48fa9b6b","reviewed":true},
+      "ar": {"text":"البريد","sourceRevision":"bc601861fac972e2cdb9566420e1531497e87c0ab13a243184fe3d4c48fa9b6b","reviewed":true}
     }
   },
   "mailHint": {
@@ -626,7 +667,8 @@
       "tr": {"text":"SMTP teslimatını ve gönderen kimliğini yapılandırın.","sourceRevision":"54c5e8db10e20aa7095df712e059538791583b5557fccb242f254c58206d3449","reviewed":true},
       "de": {"text":"Konfiguriere SMTP-Versand und Absenderidentität.","sourceRevision":"54c5e8db10e20aa7095df712e059538791583b5557fccb242f254c58206d3449","reviewed":true},
       "es": {"text":"Configura el envío por SMTP y la identidad del remitente.","sourceRevision":"54c5e8db10e20aa7095df712e059538791583b5557fccb242f254c58206d3449","reviewed":true},
-      "pt": {"text":"Configure o envio via SMTP e a identidade do remetente.","sourceRevision":"54c5e8db10e20aa7095df712e059538791583b5557fccb242f254c58206d3449","reviewed":true}
+      "pt": {"text":"Configure o envio via SMTP e a identidade do remetente.","sourceRevision":"54c5e8db10e20aa7095df712e059538791583b5557fccb242f254c58206d3449","reviewed":true},
+      "ar": {"text":"إعداد إرسال SMTP وهوية المرسل.","sourceRevision":"54c5e8db10e20aa7095df712e059538791583b5557fccb242f254c58206d3449","reviewed":true}
     }
   },
   "noDomains": {
@@ -641,7 +683,8 @@
       "tr": {"text":"Tüm e-posta alan adlarına izin veriliyor","sourceRevision":"5b89877a2704b2c8e08476d82a6e00f715da447162a992398a3de04bf89dac82","reviewed":true},
       "de": {"text":"Derzeit sind alle E-Mail-Domains erlaubt","sourceRevision":"5b89877a2704b2c8e08476d82a6e00f715da447162a992398a3de04bf89dac82","reviewed":true},
       "es": {"text":"Se permiten todos los dominios de correo","sourceRevision":"5b89877a2704b2c8e08476d82a6e00f715da447162a992398a3de04bf89dac82","reviewed":true},
-      "pt": {"text":"Todos os domínios de e-mail são permitidos","sourceRevision":"5b89877a2704b2c8e08476d82a6e00f715da447162a992398a3de04bf89dac82","reviewed":true}
+      "pt": {"text":"Todos os domínios de e-mail são permitidos","sourceRevision":"5b89877a2704b2c8e08476d82a6e00f715da447162a992398a3de04bf89dac82","reviewed":true},
+      "ar": {"text":"كل نطاقات البريد مسموح بها","sourceRevision":"5b89877a2704b2c8e08476d82a6e00f715da447162a992398a3de04bf89dac82","reviewed":true}
     }
   },
   "password": {
@@ -656,7 +699,8 @@
       "tr": {"text":"Parola","sourceRevision":"e22dca658398f0bf287fa1343c495861b836631e2f0489ab30ca9a5de56bd127","reviewed":true},
       "de": {"text":"Passwort","sourceRevision":"e22dca658398f0bf287fa1343c495861b836631e2f0489ab30ca9a5de56bd127","reviewed":true},
       "es": {"text":"Contraseña","sourceRevision":"e22dca658398f0bf287fa1343c495861b836631e2f0489ab30ca9a5de56bd127","reviewed":true},
-      "pt": {"text":"Senha","sourceRevision":"e22dca658398f0bf287fa1343c495861b836631e2f0489ab30ca9a5de56bd127","reviewed":true}
+      "pt": {"text":"Senha","sourceRevision":"e22dca658398f0bf287fa1343c495861b836631e2f0489ab30ca9a5de56bd127","reviewed":true},
+      "ar": {"text":"كلمة المرور","sourceRevision":"e22dca658398f0bf287fa1343c495861b836631e2f0489ab30ca9a5de56bd127","reviewed":true}
     }
   },
   "port": {
@@ -671,7 +715,8 @@
       "tr": {"text":"Bağlantı noktası","sourceRevision":"0c157de594645f53e30ca48772e496ecbda888ad62b65878bc7cca2e04672e9c","reviewed":true},
       "de": {"text":"Port","sourceRevision":"0c157de594645f53e30ca48772e496ecbda888ad62b65878bc7cca2e04672e9c","reviewed":true},
       "es": {"text":"Puerto","sourceRevision":"0c157de594645f53e30ca48772e496ecbda888ad62b65878bc7cca2e04672e9c","reviewed":true},
-      "pt": {"text":"Porta","sourceRevision":"0c157de594645f53e30ca48772e496ecbda888ad62b65878bc7cca2e04672e9c","reviewed":true}
+      "pt": {"text":"Porta","sourceRevision":"0c157de594645f53e30ca48772e496ecbda888ad62b65878bc7cca2e04672e9c","reviewed":true},
+      "ar": {"text":"المنفذ","sourceRevision":"0c157de594645f53e30ca48772e496ecbda888ad62b65878bc7cca2e04672e9c","reviewed":true}
     }
   },
   "registrationCaptcha": {
@@ -686,7 +731,8 @@
       "tr": {"text":"Giriş, kayıt ve parola kurtarma doğrulaması","sourceRevision":"4dbe9a3ceed1a8f0ac3786d9f507372c65fb654188cfd10f001b93e25ef418e3","reviewed":true},
       "de": {"text":"Prüfverfahren für Anmeldung, Registrierung und Passwort-Wiederherstellung","sourceRevision":"4dbe9a3ceed1a8f0ac3786d9f507372c65fb654188cfd10f001b93e25ef418e3","reviewed":true},
       "es": {"text":"Verificación para el inicio de sesión, el registro y la recuperación de contraseña","sourceRevision":"4dbe9a3ceed1a8f0ac3786d9f507372c65fb654188cfd10f001b93e25ef418e3","reviewed":true},
-      "pt": {"text":"Verificação de login, cadastro e recuperação de senha","sourceRevision":"4dbe9a3ceed1a8f0ac3786d9f507372c65fb654188cfd10f001b93e25ef418e3","reviewed":true}
+      "pt": {"text":"Verificação de login, cadastro e recuperação de senha","sourceRevision":"4dbe9a3ceed1a8f0ac3786d9f507372c65fb654188cfd10f001b93e25ef418e3","reviewed":true},
+      "ar": {"text":"التحقق عند تسجيل الدخول والتسجيل واستعادة كلمة المرور","sourceRevision":"4dbe9a3ceed1a8f0ac3786d9f507372c65fb654188cfd10f001b93e25ef418e3","reviewed":true}
     }
   },
   "registrationEmailLimit": {
@@ -701,7 +747,8 @@
       "tr": {"text":"E-posta adresi başına","sourceRevision":"64d0a61ddfc95257baa22247a23ab2d0f8a2e9122b29d14ca5a1af70d8fc23de","reviewed":true},
       "de": {"text":"Pro E-Mail-Adresse","sourceRevision":"64d0a61ddfc95257baa22247a23ab2d0f8a2e9122b29d14ca5a1af70d8fc23de","reviewed":true},
       "es": {"text":"Por dirección de correo","sourceRevision":"64d0a61ddfc95257baa22247a23ab2d0f8a2e9122b29d14ca5a1af70d8fc23de","reviewed":true},
-      "pt": {"text":"Por endereço de e-mail","sourceRevision":"64d0a61ddfc95257baa22247a23ab2d0f8a2e9122b29d14ca5a1af70d8fc23de","reviewed":true}
+      "pt": {"text":"Por endereço de e-mail","sourceRevision":"64d0a61ddfc95257baa22247a23ab2d0f8a2e9122b29d14ca5a1af70d8fc23de","reviewed":true},
+      "ar": {"text":"لكل عنوان بريد إلكتروني","sourceRevision":"64d0a61ddfc95257baa22247a23ab2d0f8a2e9122b29d14ca5a1af70d8fc23de","reviewed":true}
     }
   },
   "registrationGlobalLimit": {
@@ -716,7 +763,8 @@
       "tr": {"text":"Tüm kayıtlar","sourceRevision":"3ca6d473e143ae7cbe79df0c3051f72ed28f5c935bf0e2e67b5e3d385e464dc9","reviewed":true},
       "de": {"text":"Alle Registrierungen","sourceRevision":"3ca6d473e143ae7cbe79df0c3051f72ed28f5c935bf0e2e67b5e3d385e464dc9","reviewed":true},
       "es": {"text":"Todos los registros","sourceRevision":"3ca6d473e143ae7cbe79df0c3051f72ed28f5c935bf0e2e67b5e3d385e464dc9","reviewed":true},
-      "pt": {"text":"Todos os cadastros","sourceRevision":"3ca6d473e143ae7cbe79df0c3051f72ed28f5c935bf0e2e67b5e3d385e464dc9","reviewed":true}
+      "pt": {"text":"Todos os cadastros","sourceRevision":"3ca6d473e143ae7cbe79df0c3051f72ed28f5c935bf0e2e67b5e3d385e464dc9","reviewed":true},
+      "ar": {"text":"كل عمليات التسجيل","sourceRevision":"3ca6d473e143ae7cbe79df0c3051f72ed28f5c935bf0e2e67b5e3d385e464dc9","reviewed":true}
     }
   },
   "registrationIPLimit": {
@@ -731,7 +779,8 @@
       "tr": {"text":"IP adresi başına","sourceRevision":"09d431e7a13c443c12a57e897c490eb9594916e2f67f0e6a71567c9389773b30","reviewed":true},
       "de": {"text":"Pro IP-Adresse","sourceRevision":"09d431e7a13c443c12a57e897c490eb9594916e2f67f0e6a71567c9389773b30","reviewed":true},
       "es": {"text":"Por dirección IP","sourceRevision":"09d431e7a13c443c12a57e897c490eb9594916e2f67f0e6a71567c9389773b30","reviewed":true},
-      "pt": {"text":"Por endereço IP","sourceRevision":"09d431e7a13c443c12a57e897c490eb9594916e2f67f0e6a71567c9389773b30","reviewed":true}
+      "pt": {"text":"Por endereço IP","sourceRevision":"09d431e7a13c443c12a57e897c490eb9594916e2f67f0e6a71567c9389773b30","reviewed":true},
+      "ar": {"text":"لكل عنوان IP","sourceRevision":"09d431e7a13c443c12a57e897c490eb9594916e2f67f0e6a71567c9389773b30","reviewed":true}
     }
   },
   "registrationLimits": {
@@ -746,7 +795,8 @@
       "tr": {"text":"Kayıt sınırları","sourceRevision":"01c2be7a180d8fd7e2c26e86ad85a90929878f3787a1ef557ab96d2ed425b5b5","reviewed":true},
       "de": {"text":"Limits für Registrierungsanfragen","sourceRevision":"01c2be7a180d8fd7e2c26e86ad85a90929878f3787a1ef557ab96d2ed425b5b5","reviewed":true},
       "es": {"text":"Límites de registro","sourceRevision":"01c2be7a180d8fd7e2c26e86ad85a90929878f3787a1ef557ab96d2ed425b5b5","reviewed":true},
-      "pt": {"text":"Limites de cadastro","sourceRevision":"01c2be7a180d8fd7e2c26e86ad85a90929878f3787a1ef557ab96d2ed425b5b5","reviewed":true}
+      "pt": {"text":"Limites de cadastro","sourceRevision":"01c2be7a180d8fd7e2c26e86ad85a90929878f3787a1ef557ab96d2ed425b5b5","reviewed":true},
+      "ar": {"text":"حدود التسجيل","sourceRevision":"01c2be7a180d8fd7e2c26e86ad85a90929878f3787a1ef557ab96d2ed425b5b5","reviewed":true}
     }
   },
   "registrationLimitsHint": {
@@ -761,7 +811,8 @@
       "tr": {"text":"Saatte istek sayısı. 0 bir sınırı devre dışı bırakır.","sourceRevision":"fd9fa2f26c12cc102c07de51ea20a78c77a1dcd66198cd559da44334eb2798c1","reviewed":true},
       "de": {"text":"Erlaubte Anfragen pro Stunde. 0 bedeutet kein Limit.","sourceRevision":"fd9fa2f26c12cc102c07de51ea20a78c77a1dcd66198cd559da44334eb2798c1","reviewed":true},
       "es": {"text":"Solicitudes por hora. 0 desactiva un límite.","sourceRevision":"fd9fa2f26c12cc102c07de51ea20a78c77a1dcd66198cd559da44334eb2798c1","reviewed":true},
-      "pt": {"text":"Requisições por hora. 0 desativa um limite.","sourceRevision":"fd9fa2f26c12cc102c07de51ea20a78c77a1dcd66198cd559da44334eb2798c1","reviewed":true}
+      "pt": {"text":"Requisições por hora. 0 desativa um limite.","sourceRevision":"fd9fa2f26c12cc102c07de51ea20a78c77a1dcd66198cd559da44334eb2798c1","reviewed":true},
+      "ar": {"text":"عدد الطلبات في الساعة. القيمة 0 تعطّل الحد.","sourceRevision":"fd9fa2f26c12cc102c07de51ea20a78c77a1dcd66198cd559da44334eb2798c1","reviewed":true}
     }
   },
   "remove": {
@@ -776,7 +827,8 @@
       "tr": {"text":"Kaldır","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "de": {"text":"Entfernen","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "es": {"text":"Eliminar","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
-      "pt": {"text":"Remover","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true}
+      "pt": {"text":"Remover","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
+      "ar": {"text":"إزالة","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true}
     }
   },
   "save": {
@@ -791,7 +843,8 @@
       "tr": {"text":"Kaydet","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "de": {"text":"Speichern","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "es": {"text":"Guardar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
-      "pt": {"text":"Salvar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true}
+      "pt": {"text":"Salvar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
+      "ar": {"text":"حفظ","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true}
     }
   },
   "saveFailed": {
@@ -806,7 +859,8 @@
       "tr": {"text":"Ayarlar kaydedilemedi","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true},
       "de": {"text":"Einstellungen konnten nicht gespeichert werden","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true},
       "es": {"text":"Error al guardar la configuración","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true},
-      "pt": {"text":"Falha ao salvar as configurações","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true}
+      "pt": {"text":"Falha ao salvar as configurações","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true},
+      "ar": {"text":"فشل حفظ الإعدادات","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true}
     }
   },
   "saved": {
@@ -821,7 +875,8 @@
       "tr": {"text":"Ayarlar kaydedildi","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true},
       "de": {"text":"Einstellungen gespeichert","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true},
       "es": {"text":"Configuración guardada","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true},
-      "pt": {"text":"Configurações salvas","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true}
+      "pt": {"text":"Configurações salvas","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true},
+      "ar": {"text":"تم حفظ الإعدادات","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true}
     }
   },
   "saving": {
@@ -836,7 +891,8 @@
       "tr": {"text":"Kaydediliyor…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "de": {"text":"Wird gespeichert…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "es": {"text":"Guardando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
-      "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
+      "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
+      "ar": {"text":"جارٍ الحفظ…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
     }
   },
   "security": {
@@ -851,7 +907,8 @@
       "tr": {"text":"Güvenlik","sourceRevision":"eb95b793487795c7b7b76642603cb0fb570ca0ccf28da3b237a633b5fef42f56","reviewed":true},
       "de": {"text":"Sicherheit","sourceRevision":"eb95b793487795c7b7b76642603cb0fb570ca0ccf28da3b237a633b5fef42f56","reviewed":true},
       "es": {"text":"Seguridad","sourceRevision":"eb95b793487795c7b7b76642603cb0fb570ca0ccf28da3b237a633b5fef42f56","reviewed":true},
-      "pt": {"text":"Segurança","sourceRevision":"eb95b793487795c7b7b76642603cb0fb570ca0ccf28da3b237a633b5fef42f56","reviewed":true}
+      "pt": {"text":"Segurança","sourceRevision":"eb95b793487795c7b7b76642603cb0fb570ca0ccf28da3b237a633b5fef42f56","reviewed":true},
+      "ar": {"text":"الأمان","sourceRevision":"eb95b793487795c7b7b76642603cb0fb570ca0ccf28da3b237a633b5fef42f56","reviewed":true}
     }
   },
   "securityHint": {
@@ -866,7 +923,8 @@
       "tr": {"text":"Kayıt ve e-posta doğrulamasını yapılandırın.","sourceRevision":"3888cc26983ea11f988f923381f4f8574fe26d655f2f583925e3dcad17236e65","reviewed":true},
       "de": {"text":"Konfiguriere Registrierung und E-Mail-Verifizierung.","sourceRevision":"3888cc26983ea11f988f923381f4f8574fe26d655f2f583925e3dcad17236e65","reviewed":true},
       "es": {"text":"Configura el registro y la verificación por correo.","sourceRevision":"3888cc26983ea11f988f923381f4f8574fe26d655f2f583925e3dcad17236e65","reviewed":true},
-      "pt": {"text":"Configure o cadastro e a verificação de e-mail.","sourceRevision":"3888cc26983ea11f988f923381f4f8574fe26d655f2f583925e3dcad17236e65","reviewed":true}
+      "pt": {"text":"Configure o cadastro e a verificação de e-mail.","sourceRevision":"3888cc26983ea11f988f923381f4f8574fe26d655f2f583925e3dcad17236e65","reviewed":true},
+      "ar": {"text":"إعداد التسجيل والتحقق من البريد الإلكتروني.","sourceRevision":"3888cc26983ea11f988f923381f4f8574fe26d655f2f583925e3dcad17236e65","reviewed":true}
     }
   },
   "sendTest": {
@@ -881,7 +939,8 @@
       "tr": {"text":"Test gönder","sourceRevision":"6f75d70d57673b97712f65fc1136496a23329c6676cb8d55c5765ce484196c0f","reviewed":true},
       "de": {"text":"Testmail senden","sourceRevision":"6f75d70d57673b97712f65fc1136496a23329c6676cb8d55c5765ce484196c0f","reviewed":true},
       "es": {"text":"Enviar prueba","sourceRevision":"6f75d70d57673b97712f65fc1136496a23329c6676cb8d55c5765ce484196c0f","reviewed":true},
-      "pt": {"text":"Enviar teste","sourceRevision":"6f75d70d57673b97712f65fc1136496a23329c6676cb8d55c5765ce484196c0f","reviewed":true}
+      "pt": {"text":"Enviar teste","sourceRevision":"6f75d70d57673b97712f65fc1136496a23329c6676cb8d55c5765ce484196c0f","reviewed":true},
+      "ar": {"text":"إرسال تجريبي","sourceRevision":"6f75d70d57673b97712f65fc1136496a23329c6676cb8d55c5765ce484196c0f","reviewed":true}
     }
   },
   "sender": {
@@ -896,7 +955,8 @@
       "tr": {"text":"Gönderen","sourceRevision":"2ef948fea7155d6d6af6a5a1daef596118d7a77a496591e3e6529f943ebc7f7c","reviewed":true},
       "de": {"text":"Absender","sourceRevision":"2ef948fea7155d6d6af6a5a1daef596118d7a77a496591e3e6529f943ebc7f7c","reviewed":true},
       "es": {"text":"Remitente","sourceRevision":"2ef948fea7155d6d6af6a5a1daef596118d7a77a496591e3e6529f943ebc7f7c","reviewed":true},
-      "pt": {"text":"Remetente","sourceRevision":"2ef948fea7155d6d6af6a5a1daef596118d7a77a496591e3e6529f943ebc7f7c","reviewed":true}
+      "pt": {"text":"Remetente","sourceRevision":"2ef948fea7155d6d6af6a5a1daef596118d7a77a496591e3e6529f943ebc7f7c","reviewed":true},
+      "ar": {"text":"المرسل","sourceRevision":"2ef948fea7155d6d6af6a5a1daef596118d7a77a496591e3e6529f943ebc7f7c","reviewed":true}
     }
   },
   "signup": {
@@ -911,7 +971,8 @@
       "tr": {"text":"Kayda izin ver","sourceRevision":"cb65a482192ceaa98797787f4e34ac1b3f9d293d84002e822aa62303e260bf00","reviewed":true},
       "de": {"text":"Registrierung erlauben","sourceRevision":"cb65a482192ceaa98797787f4e34ac1b3f9d293d84002e822aa62303e260bf00","reviewed":true},
       "es": {"text":"Permitir registro","sourceRevision":"cb65a482192ceaa98797787f4e34ac1b3f9d293d84002e822aa62303e260bf00","reviewed":true},
-      "pt": {"text":"Permitir cadastro","sourceRevision":"cb65a482192ceaa98797787f4e34ac1b3f9d293d84002e822aa62303e260bf00","reviewed":true}
+      "pt": {"text":"Permitir cadastro","sourceRevision":"cb65a482192ceaa98797787f4e34ac1b3f9d293d84002e822aa62303e260bf00","reviewed":true},
+      "ar": {"text":"السماح بالتسجيل","sourceRevision":"cb65a482192ceaa98797787f4e34ac1b3f9d293d84002e822aa62303e260bf00","reviewed":true}
     }
   },
   "signupHint": {
@@ -926,7 +987,8 @@
       "tr": {"text":"Yeni kullanıcıların hesap oluşturmasına izin verin.","sourceRevision":"ebc809e1576cf4db4725cbc5313bba2b5b1cf72dabeeee72ef68ba9bbeabdfd6","reviewed":true},
       "de": {"text":"Neue Benutzer dürfen Konten erstellen.","sourceRevision":"ebc809e1576cf4db4725cbc5313bba2b5b1cf72dabeeee72ef68ba9bbeabdfd6","reviewed":true},
       "es": {"text":"Permite que los nuevos usuarios creen cuentas.","sourceRevision":"ebc809e1576cf4db4725cbc5313bba2b5b1cf72dabeeee72ef68ba9bbeabdfd6","reviewed":true},
-      "pt": {"text":"Permitir que novos usuários criem contas.","sourceRevision":"ebc809e1576cf4db4725cbc5313bba2b5b1cf72dabeeee72ef68ba9bbeabdfd6","reviewed":true}
+      "pt": {"text":"Permitir que novos usuários criem contas.","sourceRevision":"ebc809e1576cf4db4725cbc5313bba2b5b1cf72dabeeee72ef68ba9bbeabdfd6","reviewed":true},
+      "ar": {"text":"السماح للمستخدمين الجدد بإنشاء حسابات.","sourceRevision":"ebc809e1576cf4db4725cbc5313bba2b5b1cf72dabeeee72ef68ba9bbeabdfd6","reviewed":true}
     }
   },
   "smtp": {
@@ -941,7 +1003,8 @@
       "tr": {"text":"SMTP sunucusu","sourceRevision":"c130641b4ea4eb13c34304d0ea4867d93e636ee92d566d1a4af10b9a0cc72e6d","reviewed":true},
       "de": {"text":"SMTP-Server","sourceRevision":"c130641b4ea4eb13c34304d0ea4867d93e636ee92d566d1a4af10b9a0cc72e6d","reviewed":true},
       "es": {"text":"Servidor SMTP","sourceRevision":"c130641b4ea4eb13c34304d0ea4867d93e636ee92d566d1a4af10b9a0cc72e6d","reviewed":true},
-      "pt": {"text":"Servidor SMTP","sourceRevision":"c130641b4ea4eb13c34304d0ea4867d93e636ee92d566d1a4af10b9a0cc72e6d","reviewed":true}
+      "pt": {"text":"Servidor SMTP","sourceRevision":"c130641b4ea4eb13c34304d0ea4867d93e636ee92d566d1a4af10b9a0cc72e6d","reviewed":true},
+      "ar": {"text":"خادم SMTP","sourceRevision":"c130641b4ea4eb13c34304d0ea4867d93e636ee92d566d1a4af10b9a0cc72e6d","reviewed":true}
     }
   },
   "ssl": {
@@ -956,7 +1019,8 @@
       "tr": {"text":"SSL/TLS kullan","sourceRevision":"f3464c2f69aa9e9c37e093e653b994a08ea3851f61d7b65d6582162f417fa7e5","reviewed":true},
       "de": {"text":"SSL/TLS verwenden","sourceRevision":"f3464c2f69aa9e9c37e093e653b994a08ea3851f61d7b65d6582162f417fa7e5","reviewed":true},
       "es": {"text":"Usar SSL/TLS","sourceRevision":"f3464c2f69aa9e9c37e093e653b994a08ea3851f61d7b65d6582162f417fa7e5","reviewed":true},
-      "pt": {"text":"Usar SSL/TLS","sourceRevision":"f3464c2f69aa9e9c37e093e653b994a08ea3851f61d7b65d6582162f417fa7e5","reviewed":true}
+      "pt": {"text":"Usar SSL/TLS","sourceRevision":"f3464c2f69aa9e9c37e093e653b994a08ea3851f61d7b65d6582162f417fa7e5","reviewed":true},
+      "ar": {"text":"استخدام SSL/TLS","sourceRevision":"f3464c2f69aa9e9c37e093e653b994a08ea3851f61d7b65d6582162f417fa7e5","reviewed":true}
     }
   },
   "sslHint": {
@@ -971,7 +1035,8 @@
       "tr": {"text":"Şifrelenmiş bir SMTP bağlantısı kullanın.","sourceRevision":"5521f1f15687becdd52c2b6ad5d0a503ce7b32c1ef70a77cb97c2d232da5155c","reviewed":true},
       "de": {"text":"Verbinde dich über eine verschlüsselte Verbindung mit dem SMTP-Dienst.","sourceRevision":"5521f1f15687becdd52c2b6ad5d0a503ce7b32c1ef70a77cb97c2d232da5155c","reviewed":true},
       "es": {"text":"Usa una conexión SMTP cifrada.","sourceRevision":"5521f1f15687becdd52c2b6ad5d0a503ce7b32c1ef70a77cb97c2d232da5155c","reviewed":true},
-      "pt": {"text":"Use uma conexão SMTP criptografada.","sourceRevision":"5521f1f15687becdd52c2b6ad5d0a503ce7b32c1ef70a77cb97c2d232da5155c","reviewed":true}
+      "pt": {"text":"Use uma conexão SMTP criptografada.","sourceRevision":"5521f1f15687becdd52c2b6ad5d0a503ce7b32c1ef70a77cb97c2d232da5155c","reviewed":true},
+      "ar": {"text":"استخدم اتصال SMTP مشفّراً.","sourceRevision":"5521f1f15687becdd52c2b6ad5d0a503ce7b32c1ef70a77cb97c2d232da5155c","reviewed":true}
     }
   },
   "test": {
@@ -986,7 +1051,8 @@
       "tr": {"text":"Bağlantıyı test et","sourceRevision":"1eb1f3cc9d490792d25dab8580896184d2359f2671bae19834fc5e862da3afc2","reviewed":true},
       "de": {"text":"Verbindungstest","sourceRevision":"1eb1f3cc9d490792d25dab8580896184d2359f2671bae19834fc5e862da3afc2","reviewed":true},
       "es": {"text":"Probar conexión","sourceRevision":"1eb1f3cc9d490792d25dab8580896184d2359f2671bae19834fc5e862da3afc2","reviewed":true},
-      "pt": {"text":"Testar conexão","sourceRevision":"1eb1f3cc9d490792d25dab8580896184d2359f2671bae19834fc5e862da3afc2","reviewed":true}
+      "pt": {"text":"Testar conexão","sourceRevision":"1eb1f3cc9d490792d25dab8580896184d2359f2671bae19834fc5e862da3afc2","reviewed":true},
+      "ar": {"text":"اختبار الاتصال","sourceRevision":"1eb1f3cc9d490792d25dab8580896184d2359f2671bae19834fc5e862da3afc2","reviewed":true}
     }
   },
   "testEmail": {
@@ -1001,7 +1067,8 @@
       "tr": {"text":"Test alıcısı","sourceRevision":"3e01793adcc7c0876c20a2a632e2f104feadfa26d5657ff0c008ba584442b884","reviewed":true},
       "de": {"text":"Test-Empfängeradresse","sourceRevision":"3e01793adcc7c0876c20a2a632e2f104feadfa26d5657ff0c008ba584442b884","reviewed":true},
       "es": {"text":"Destinatario de prueba","sourceRevision":"3e01793adcc7c0876c20a2a632e2f104feadfa26d5657ff0c008ba584442b884","reviewed":true},
-      "pt": {"text":"Destinatário do teste","sourceRevision":"3e01793adcc7c0876c20a2a632e2f104feadfa26d5657ff0c008ba584442b884","reviewed":true}
+      "pt": {"text":"Destinatário do teste","sourceRevision":"3e01793adcc7c0876c20a2a632e2f104feadfa26d5657ff0c008ba584442b884","reviewed":true},
+      "ar": {"text":"المستلم التجريبي","sourceRevision":"3e01793adcc7c0876c20a2a632e2f104feadfa26d5657ff0c008ba584442b884","reviewed":true}
     }
   },
   "testHint": {
@@ -1016,7 +1083,8 @@
       "tr": {"text":"Kaydedilmemiş form değerlerini kullanarak bir test iletisi gönderin.","sourceRevision":"111608c822b3287b9ff9c8559636b0d41091fb18c0b5e91e73665a0731573e3a","reviewed":true},
       "de": {"text":"Sende eine Testnachricht mit den noch nicht gespeicherten Formularwerten.","sourceRevision":"111608c822b3287b9ff9c8559636b0d41091fb18c0b5e91e73665a0731573e3a","reviewed":true},
       "es": {"text":"Envía un mensaje de prueba con los valores del formulario sin guardar.","sourceRevision":"111608c822b3287b9ff9c8559636b0d41091fb18c0b5e91e73665a0731573e3a","reviewed":true},
-      "pt": {"text":"Envie uma mensagem de teste usando os valores do formulário não salvos.","sourceRevision":"111608c822b3287b9ff9c8559636b0d41091fb18c0b5e91e73665a0731573e3a","reviewed":true}
+      "pt": {"text":"Envie uma mensagem de teste usando os valores do formulário não salvos.","sourceRevision":"111608c822b3287b9ff9c8559636b0d41091fb18c0b5e91e73665a0731573e3a","reviewed":true},
+      "ar": {"text":"أرسل رسالة تجريبية باستخدام القيم غير المحفوظة في النموذج.","sourceRevision":"111608c822b3287b9ff9c8559636b0d41091fb18c0b5e91e73665a0731573e3a","reviewed":true}
     }
   },
   "testSent": {
@@ -1031,7 +1099,8 @@
       "tr": {"text":"Test iletisi gönderildi","sourceRevision":"25072db76a1606c74fb653f26221cc29910cd18fc75afa4593cd9c2915ab1428","reviewed":true},
       "de": {"text":"Testmail gesendet","sourceRevision":"25072db76a1606c74fb653f26221cc29910cd18fc75afa4593cd9c2915ab1428","reviewed":true},
       "es": {"text":"Mensaje de prueba enviado","sourceRevision":"25072db76a1606c74fb653f26221cc29910cd18fc75afa4593cd9c2915ab1428","reviewed":true},
-      "pt": {"text":"Mensagem de teste enviada","sourceRevision":"25072db76a1606c74fb653f26221cc29910cd18fc75afa4593cd9c2915ab1428","reviewed":true}
+      "pt": {"text":"Mensagem de teste enviada","sourceRevision":"25072db76a1606c74fb653f26221cc29910cd18fc75afa4593cd9c2915ab1428","reviewed":true},
+      "ar": {"text":"تم إرسال الرسالة التجريبية","sourceRevision":"25072db76a1606c74fb653f26221cc29910cd18fc75afa4593cd9c2915ab1428","reviewed":true}
     }
   },
   "username": {
@@ -1046,7 +1115,8 @@
       "tr": {"text":"Kullanıcı adı","sourceRevision":"2fa97210a2c096604f37f2f3254afdb96e13b1665d251f35a12ba8e679bf8e91","reviewed":true},
       "de": {"text":"Benutzername","sourceRevision":"2fa97210a2c096604f37f2f3254afdb96e13b1665d251f35a12ba8e679bf8e91","reviewed":true},
       "es": {"text":"Usuario","sourceRevision":"2fa97210a2c096604f37f2f3254afdb96e13b1665d251f35a12ba8e679bf8e91","reviewed":true},
-      "pt": {"text":"Nome de usuário","sourceRevision":"2fa97210a2c096604f37f2f3254afdb96e13b1665d251f35a12ba8e679bf8e91","reviewed":true}
+      "pt": {"text":"Nome de usuário","sourceRevision":"2fa97210a2c096604f37f2f3254afdb96e13b1665d251f35a12ba8e679bf8e91","reviewed":true},
+      "ar": {"text":"اسم المستخدم","sourceRevision":"2fa97210a2c096604f37f2f3254afdb96e13b1665d251f35a12ba8e679bf8e91","reviewed":true}
     }
   },
   "verification": {
@@ -1061,7 +1131,8 @@
       "tr": {"text":"E-posta doğrulamasını zorunlu kıl","sourceRevision":"f6ea322283e295e2e2e9c62ed1c38cb3458896d9aae9cbff152264100cdc05cf","reviewed":true},
       "de": {"text":"E-Mail-Verifizierung verlangen","sourceRevision":"f6ea322283e295e2e2e9c62ed1c38cb3458896d9aae9cbff152264100cdc05cf","reviewed":true},
       "es": {"text":"Requerir verificación de correo","sourceRevision":"f6ea322283e295e2e2e9c62ed1c38cb3458896d9aae9cbff152264100cdc05cf","reviewed":true},
-      "pt": {"text":"Exigir verificação de e-mail","sourceRevision":"f6ea322283e295e2e2e9c62ed1c38cb3458896d9aae9cbff152264100cdc05cf","reviewed":true}
+      "pt": {"text":"Exigir verificação de e-mail","sourceRevision":"f6ea322283e295e2e2e9c62ed1c38cb3458896d9aae9cbff152264100cdc05cf","reviewed":true},
+      "ar": {"text":"اشتراط التحقق من البريد الإلكتروني","sourceRevision":"f6ea322283e295e2e2e9c62ed1c38cb3458896d9aae9cbff152264100cdc05cf","reviewed":true}
     }
   },
   "verificationHint": {
@@ -1076,7 +1147,8 @@
       "tr": {"text":"Yeni hesaplar e-posta adreslerini doğrulamalıdır.","sourceRevision":"cad940104e0856ed7d78d4bc48af6e4c28db6062e42cd1efd808db031dd899a2","reviewed":true},
       "de": {"text":"Neue Konten müssen ihre E-Mail-Adresse verifizieren.","sourceRevision":"cad940104e0856ed7d78d4bc48af6e4c28db6062e42cd1efd808db031dd899a2","reviewed":true},
       "es": {"text":"Las cuentas nuevas deben verificar su dirección de correo.","sourceRevision":"cad940104e0856ed7d78d4bc48af6e4c28db6062e42cd1efd808db031dd899a2","reviewed":true},
-      "pt": {"text":"Novas contas devem verificar o endereço de e-mail.","sourceRevision":"cad940104e0856ed7d78d4bc48af6e4c28db6062e42cd1efd808db031dd899a2","reviewed":true}
+      "pt": {"text":"Novas contas devem verificar o endereço de e-mail.","sourceRevision":"cad940104e0856ed7d78d4bc48af6e4c28db6062e42cd1efd808db031dd899a2","reviewed":true},
+      "ar": {"text":"يجب على الحسابات الجديدة التحقق من عنوان بريدها الإلكتروني.","sourceRevision":"cad940104e0856ed7d78d4bc48af6e4c28db6062e42cd1efd808db031dd899a2","reviewed":true}
     }
   }
 }

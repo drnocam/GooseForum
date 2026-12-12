@@ -11,7 +11,8 @@
       "tr": {"text":"İşlemler","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "de": {"text":"Aktionen","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "es": {"text":"Acciones","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
-      "pt": {"text":"Ações","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
+      "pt": {"text":"Ações","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "ar": {"text":"الإجراءات","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
   },
   "all": {
@@ -26,7 +27,8 @@
       "tr": {"text":"Tümü","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true},
       "de": {"text":"Alle","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true},
       "es": {"text":"Todos","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true},
-      "pt": {"text":"Todos","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true}
+      "pt": {"text":"Todos","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true},
+      "ar": {"text":"الكل","sourceRevision":"423a71a067925da5802656cf9f3257f28706c7068b99fa1cd16f6c053999dba0","reviewed":true}
     }
   },
   "cancel": {
@@ -41,7 +43,8 @@
       "tr": {"text":"İptal","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "de": {"text":"Abbrechen","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "es": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
-      "pt": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true}
+      "pt": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
+      "ar": {"text":"إلغاء","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true}
     }
   },
   "create": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Yeni rol","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true},
       "de": {"text":"Neue Rolle","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true},
       "es": {"text":"Nuevo rol","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true},
-      "pt": {"text":"Nova função","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true}
+      "pt": {"text":"Nova função","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true},
+      "ar": {"text":"دور جديد","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true}
     }
   },
   "createTitle": {
@@ -71,7 +75,8 @@
       "tr": {"text":"Rol oluştur","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true},
       "de": {"text":"Rolle erstellen","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true},
       "es": {"text":"Crear rol","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true},
-      "pt": {"text":"Criar função","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true}
+      "pt": {"text":"Criar função","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true},
+      "ar": {"text":"إنشاء دور","sourceRevision":"f89fa1df2cc89b6f73c2acd244ee5762af98000b4e51fa942b6659a2521b235d","reviewed":true}
     }
   },
   "createdAt": {
@@ -86,7 +91,8 @@
       "tr": {"text":"Oluşturulma","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true},
       "de": {"text":"Erstellt","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true},
       "es": {"text":"Creado","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true},
-      "pt": {"text":"Criado em","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true}
+      "pt": {"text":"Criado em","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true},
+      "ar": {"text":"تاريخ الإنشاء","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true}
     }
   },
   "delete": {
@@ -101,7 +107,8 @@
       "tr": {"text":"Sil","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "de": {"text":"Löschen","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "es": {"text":"Eliminar","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
-      "pt": {"text":"Excluir","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true}
+      "pt": {"text":"Excluir","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
+      "ar": {"text":"حذف","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true}
     }
   },
   "deleteConfirm": {
@@ -116,7 +123,8 @@
       "tr": {"text":"Bu rol silinsin mi?","sourceRevision":"9d79282a8644a5332b85d42a78bb322f41fe2453367723ae80a58f961368841b","reviewed":true},
       "de": {"text":"Diese Rolle wirklich löschen?","sourceRevision":"9d79282a8644a5332b85d42a78bb322f41fe2453367723ae80a58f961368841b","reviewed":true},
       "es": {"text":"¿Eliminar este rol?","sourceRevision":"9d79282a8644a5332b85d42a78bb322f41fe2453367723ae80a58f961368841b","reviewed":true},
-      "pt": {"text":"Excluir esta função?","sourceRevision":"9d79282a8644a5332b85d42a78bb322f41fe2453367723ae80a58f961368841b","reviewed":true}
+      "pt": {"text":"Excluir esta função?","sourceRevision":"9d79282a8644a5332b85d42a78bb322f41fe2453367723ae80a58f961368841b","reviewed":true},
+      "ar": {"text":"هل تريد حذف هذا الدور؟","sourceRevision":"9d79282a8644a5332b85d42a78bb322f41fe2453367723ae80a58f961368841b","reviewed":true}
     }
   },
   "deleteFailed": {
@@ -131,7 +139,8 @@
       "tr": {"text":"Rol silinemedi","sourceRevision":"a38a8aba08642e0986b2150c2a05a83645c1332f60d3fbce4f58a22a30eeee4a","reviewed":true},
       "de": {"text":"Rolle konnte nicht gelöscht werden","sourceRevision":"a38a8aba08642e0986b2150c2a05a83645c1332f60d3fbce4f58a22a30eeee4a","reviewed":true},
       "es": {"text":"Error al eliminar el rol","sourceRevision":"a38a8aba08642e0986b2150c2a05a83645c1332f60d3fbce4f58a22a30eeee4a","reviewed":true},
-      "pt": {"text":"Falha ao excluir a função","sourceRevision":"a38a8aba08642e0986b2150c2a05a83645c1332f60d3fbce4f58a22a30eeee4a","reviewed":true}
+      "pt": {"text":"Falha ao excluir a função","sourceRevision":"a38a8aba08642e0986b2150c2a05a83645c1332f60d3fbce4f58a22a30eeee4a","reviewed":true},
+      "ar": {"text":"فشل حذف الدور","sourceRevision":"a38a8aba08642e0986b2150c2a05a83645c1332f60d3fbce4f58a22a30eeee4a","reviewed":true}
     }
   },
   "deleteTitle": {
@@ -146,7 +155,8 @@
       "tr": {"text":"Rolü sil","sourceRevision":"4fe87a283bdcdb57b84970b4b1c29834120956a9fd6e3e53ccf02bd14b68dd3d","reviewed":true},
       "de": {"text":"Rolle löschen","sourceRevision":"4fe87a283bdcdb57b84970b4b1c29834120956a9fd6e3e53ccf02bd14b68dd3d","reviewed":true},
       "es": {"text":"Eliminar rol","sourceRevision":"4fe87a283bdcdb57b84970b4b1c29834120956a9fd6e3e53ccf02bd14b68dd3d","reviewed":true},
-      "pt": {"text":"Excluir função","sourceRevision":"4fe87a283bdcdb57b84970b4b1c29834120956a9fd6e3e53ccf02bd14b68dd3d","reviewed":true}
+      "pt": {"text":"Excluir função","sourceRevision":"4fe87a283bdcdb57b84970b4b1c29834120956a9fd6e3e53ccf02bd14b68dd3d","reviewed":true},
+      "ar": {"text":"حذف الدور","sourceRevision":"4fe87a283bdcdb57b84970b4b1c29834120956a9fd6e3e53ccf02bd14b68dd3d","reviewed":true}
     }
   },
   "deleted": {
@@ -161,7 +171,8 @@
       "tr": {"text":"Rol silindi","sourceRevision":"5dda2c250f88704d29100a970cf6a4c29f4a580e8b59423c1aba5ef8dbc565a3","reviewed":true},
       "de": {"text":"Rolle gelöscht","sourceRevision":"5dda2c250f88704d29100a970cf6a4c29f4a580e8b59423c1aba5ef8dbc565a3","reviewed":true},
       "es": {"text":"Rol eliminado","sourceRevision":"5dda2c250f88704d29100a970cf6a4c29f4a580e8b59423c1aba5ef8dbc565a3","reviewed":true},
-      "pt": {"text":"Função excluída","sourceRevision":"5dda2c250f88704d29100a970cf6a4c29f4a580e8b59423c1aba5ef8dbc565a3","reviewed":true}
+      "pt": {"text":"Função excluída","sourceRevision":"5dda2c250f88704d29100a970cf6a4c29f4a580e8b59423c1aba5ef8dbc565a3","reviewed":true},
+      "ar": {"text":"تم حذف الدور","sourceRevision":"5dda2c250f88704d29100a970cf6a4c29f4a580e8b59423c1aba5ef8dbc565a3","reviewed":true}
     }
   },
   "description": {
@@ -176,7 +187,8 @@
       "tr": {"text":"Yönetici rollerini ve yetki kümelerini yönetin.","sourceRevision":"3ce9a9796259e6dbe14fc3c2305daf23c157761461c2b265fbfae0779c2f5f81","reviewed":true},
       "de": {"text":"Verwalte Administratorrollen und ihre Berechtigungssätze.","sourceRevision":"3ce9a9796259e6dbe14fc3c2305daf23c157761461c2b265fbfae0779c2f5f81","reviewed":true},
       "es": {"text":"Gestiona los roles de administrador y los conjuntos de permisos.","sourceRevision":"3ce9a9796259e6dbe14fc3c2305daf23c157761461c2b265fbfae0779c2f5f81","reviewed":true},
-      "pt": {"text":"Gerencie as funções de administrador e os conjuntos de permissões.","sourceRevision":"3ce9a9796259e6dbe14fc3c2305daf23c157761461c2b265fbfae0779c2f5f81","reviewed":true}
+      "pt": {"text":"Gerencie as funções de administrador e os conjuntos de permissões.","sourceRevision":"3ce9a9796259e6dbe14fc3c2305daf23c157761461c2b265fbfae0779c2f5f81","reviewed":true},
+      "ar": {"text":"إدارة أدوار المديرين ومجموعات الصلاحيات.","sourceRevision":"3ce9a9796259e6dbe14fc3c2305daf23c157761461c2b265fbfae0779c2f5f81","reviewed":true}
     }
   },
   "disabled": {
@@ -191,7 +203,8 @@
       "tr": {"text":"Devre dışı","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true},
       "de": {"text":"Deaktiviert","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true},
       "es": {"text":"Desactivado","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true},
-      "pt": {"text":"Desativado","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true}
+      "pt": {"text":"Desativado","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true},
+      "ar": {"text":"معطّل","sourceRevision":"2b2101dedf25167c264f41a136b105ae235c8f3aed610c3f66d17e7364350994","reviewed":true}
     }
   },
   "edit": {
@@ -206,7 +219,8 @@
       "tr": {"text":"Düzenle","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "de": {"text":"Bearbeiten","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "es": {"text":"Editar","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
-      "pt": {"text":"Editar","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true}
+      "pt": {"text":"Editar","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
+      "ar": {"text":"تعديل","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true}
     }
   },
   "editTitle": {
@@ -221,7 +235,8 @@
       "tr": {"text":"Rolü düzenle","sourceRevision":"064d0fe35eed89eed0bf4aeb773922d7d091ba7024d748dd6b9c0e446ce602de","reviewed":true},
       "de": {"text":"Rolle bearbeiten","sourceRevision":"064d0fe35eed89eed0bf4aeb773922d7d091ba7024d748dd6b9c0e446ce602de","reviewed":true},
       "es": {"text":"Editar rol","sourceRevision":"064d0fe35eed89eed0bf4aeb773922d7d091ba7024d748dd6b9c0e446ce602de","reviewed":true},
-      "pt": {"text":"Editar função","sourceRevision":"064d0fe35eed89eed0bf4aeb773922d7d091ba7024d748dd6b9c0e446ce602de","reviewed":true}
+      "pt": {"text":"Editar função","sourceRevision":"064d0fe35eed89eed0bf4aeb773922d7d091ba7024d748dd6b9c0e446ce602de","reviewed":true},
+      "ar": {"text":"تعديل الدور","sourceRevision":"064d0fe35eed89eed0bf4aeb773922d7d091ba7024d748dd6b9c0e446ce602de","reviewed":true}
     }
   },
   "empty": {
@@ -236,7 +251,8 @@
       "tr": {"text":"Eşleşen rol yok","sourceRevision":"88379a69a754f99d458633d7ed422c235d24d76b44e5cc9c298ae80ee8d95f50","reviewed":true},
       "de": {"text":"Keine passenden Rollen","sourceRevision":"88379a69a754f99d458633d7ed422c235d24d76b44e5cc9c298ae80ee8d95f50","reviewed":true},
       "es": {"text":"No hay roles coincidentes","sourceRevision":"88379a69a754f99d458633d7ed422c235d24d76b44e5cc9c298ae80ee8d95f50","reviewed":true},
-      "pt": {"text":"Nenhuma função correspondente","sourceRevision":"88379a69a754f99d458633d7ed422c235d24d76b44e5cc9c298ae80ee8d95f50","reviewed":true}
+      "pt": {"text":"Nenhuma função correspondente","sourceRevision":"88379a69a754f99d458633d7ed422c235d24d76b44e5cc9c298ae80ee8d95f50","reviewed":true},
+      "ar": {"text":"لا توجد أدوار مطابقة","sourceRevision":"88379a69a754f99d458633d7ed422c235d24d76b44e5cc9c298ae80ee8d95f50","reviewed":true}
     }
   },
   "enabled": {
@@ -251,7 +267,8 @@
       "tr": {"text":"Etkin","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "de": {"text":"Aktiviert","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "es": {"text":"Activado","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
-      "pt": {"text":"Ativado","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true}
+      "pt": {"text":"Ativado","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
+      "ar": {"text":"مفعّل","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true}
     }
   },
   "formHint": {
@@ -266,7 +283,8 @@
       "tr": {"text":"Bu rolün verdiği yetkileri seçin.","sourceRevision":"c209f26fff3dce863779aa8ecbfe69f3ff039256c781ec7d317481d556dc158d","reviewed":true},
       "de": {"text":"Wähle die Berechtigungen aus, die diese Rolle erhält.","sourceRevision":"c209f26fff3dce863779aa8ecbfe69f3ff039256c781ec7d317481d556dc158d","reviewed":true},
       "es": {"text":"Selecciona los permisos que concede este rol.","sourceRevision":"c209f26fff3dce863779aa8ecbfe69f3ff039256c781ec7d317481d556dc158d","reviewed":true},
-      "pt": {"text":"Selecione as permissões concedidas por esta função.","sourceRevision":"c209f26fff3dce863779aa8ecbfe69f3ff039256c781ec7d317481d556dc158d","reviewed":true}
+      "pt": {"text":"Selecione as permissões concedidas por esta função.","sourceRevision":"c209f26fff3dce863779aa8ecbfe69f3ff039256c781ec7d317481d556dc158d","reviewed":true},
+      "ar": {"text":"اختر الصلاحيات التي يمنحها هذا الدور.","sourceRevision":"c209f26fff3dce863779aa8ecbfe69f3ff039256c781ec7d317481d556dc158d","reviewed":true}
     }
   },
   "id": {
@@ -281,7 +299,8 @@
       "tr": {"text":"Kimlik","sourceRevision":"e99b266d95f3ae122de8bbed8bed0e676113cd4e12ed565b998e150f83ec59b6","reviewed":true},
       "de": {"text":"ID","sourceRevision":"e99b266d95f3ae122de8bbed8bed0e676113cd4e12ed565b998e150f83ec59b6","reviewed":true},
       "es": {"text":"ID","sourceRevision":"e99b266d95f3ae122de8bbed8bed0e676113cd4e12ed565b998e150f83ec59b6","reviewed":true},
-      "pt": {"text":"ID","sourceRevision":"e99b266d95f3ae122de8bbed8bed0e676113cd4e12ed565b998e150f83ec59b6","reviewed":true}
+      "pt": {"text":"ID","sourceRevision":"e99b266d95f3ae122de8bbed8bed0e676113cd4e12ed565b998e150f83ec59b6","reviewed":true},
+      "ar": {"text":"المعرّف","sourceRevision":"e99b266d95f3ae122de8bbed8bed0e676113cd4e12ed565b998e150f83ec59b6","reviewed":true}
     }
   },
   "loadFailed": {
@@ -296,7 +315,8 @@
       "tr": {"text":"Roller yüklenemedi","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true},
       "de": {"text":"Rollen konnten nicht geladen werden","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true},
       "es": {"text":"Error al cargar los roles","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true},
-      "pt": {"text":"Falha ao carregar as funções","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true}
+      "pt": {"text":"Falha ao carregar as funções","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true},
+      "ar": {"text":"تعذر تحميل الأدوار","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true}
     }
   },
   "loading": {
@@ -311,7 +331,8 @@
       "tr": {"text":"Yükleniyor…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "de": {"text":"Wird geladen…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "es": {"text":"Cargando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
-      "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
+      "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
+      "ar": {"text":"جارٍ التحميل…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
     }
   },
   "name": {
@@ -326,7 +347,8 @@
       "tr": {"text":"Rol adı","sourceRevision":"f7fd144c6ff002c8a53e737a1484e4dc6e2e70823e8a9643bf6e5145ea912ac8","reviewed":true},
       "de": {"text":"Rollenname","sourceRevision":"f7fd144c6ff002c8a53e737a1484e4dc6e2e70823e8a9643bf6e5145ea912ac8","reviewed":true},
       "es": {"text":"Nombre del rol","sourceRevision":"f7fd144c6ff002c8a53e737a1484e4dc6e2e70823e8a9643bf6e5145ea912ac8","reviewed":true},
-      "pt": {"text":"Nome da função","sourceRevision":"f7fd144c6ff002c8a53e737a1484e4dc6e2e70823e8a9643bf6e5145ea912ac8","reviewed":true}
+      "pt": {"text":"Nome da função","sourceRevision":"f7fd144c6ff002c8a53e737a1484e4dc6e2e70823e8a9643bf6e5145ea912ac8","reviewed":true},
+      "ar": {"text":"اسم الدور","sourceRevision":"f7fd144c6ff002c8a53e737a1484e4dc6e2e70823e8a9643bf6e5145ea912ac8","reviewed":true}
     }
   },
   "namePlaceholder": {
@@ -341,7 +363,8 @@
       "tr": {"text":"Bir rol adı girin","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true},
       "de": {"text":"Gib einen Rollennamen ein","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true},
       "es": {"text":"Introduce un nombre de rol","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true},
-      "pt": {"text":"Informe um nome para a função","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true}
+      "pt": {"text":"Informe um nome para a função","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true},
+      "ar": {"text":"أدخل اسم الدور","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true}
     }
   },
   "nameRequired": {
@@ -356,7 +379,8 @@
       "tr": {"text":"Bir rol adı girin","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true},
       "de": {"text":"Gib einen Rollennamen ein","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true},
       "es": {"text":"Introduce un nombre de rol","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true},
-      "pt": {"text":"Informe um nome para a função","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true}
+      "pt": {"text":"Informe um nome para a função","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true},
+      "ar": {"text":"أدخل اسم الدور","sourceRevision":"4549e784a8ca15b11fc87c3847da4162a078c30f7ec1920dd9346d9eb8813dce","reviewed":true}
     }
   },
   "next": {
@@ -371,7 +395,8 @@
       "tr": {"text":"İleri","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "de": {"text":"Weiter","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "es": {"text":"Siguiente","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
-      "pt": {"text":"Próximo","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true}
+      "pt": {"text":"Próximo","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
+      "ar": {"text":"التالي","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true}
     }
   },
   "page": {
@@ -386,7 +411,8 @@
       "tr": {"text":"Sayfa","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true},
       "de": {"text":"Seite","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true},
       "es": {"text":"Página","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true},
-      "pt": {"text":"Página","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true}
+      "pt": {"text":"Página","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true},
+      "ar": {"text":"الصفحة","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true}
     }
   },
   "perPage": {
@@ -401,7 +427,8 @@
       "tr": {"text":"sayfa başına","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true},
       "de": {"text":"pro Seite","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true},
       "es": {"text":"por página","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true},
-      "pt": {"text":"por página","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true}
+      "pt": {"text":"por página","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true},
+      "ar": {"text":"لكل صفحة","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true}
     }
   },
   "permissionRequired": {
@@ -416,7 +443,8 @@
       "tr": {"text":"En az bir yetki seçin","sourceRevision":"fabd8de88517251e7fa38f4645340be81f3f4e19dc28eccd5fd53007dc0b296b","reviewed":true},
       "de": {"text":"Wähle mindestens eine Berechtigung aus","sourceRevision":"fabd8de88517251e7fa38f4645340be81f3f4e19dc28eccd5fd53007dc0b296b","reviewed":true},
       "es": {"text":"Selecciona al menos un permiso","sourceRevision":"fabd8de88517251e7fa38f4645340be81f3f4e19dc28eccd5fd53007dc0b296b","reviewed":true},
-      "pt": {"text":"Selecione pelo menos uma permissão","sourceRevision":"fabd8de88517251e7fa38f4645340be81f3f4e19dc28eccd5fd53007dc0b296b","reviewed":true}
+      "pt": {"text":"Selecione pelo menos uma permissão","sourceRevision":"fabd8de88517251e7fa38f4645340be81f3f4e19dc28eccd5fd53007dc0b296b","reviewed":true},
+      "ar": {"text":"اختر صلاحية واحدة على الأقل","sourceRevision":"fabd8de88517251e7fa38f4645340be81f3f4e19dc28eccd5fd53007dc0b296b","reviewed":true}
     }
   },
   "permissions": {
@@ -431,7 +459,8 @@
       "tr": {"text":"Yetkiler","sourceRevision":"cc0dd306c7d5a11bc16c3cf2e6ad35183734b0b3e8cfa6ace8978ee472d58ebb","reviewed":true},
       "de": {"text":"Berechtigungen","sourceRevision":"cc0dd306c7d5a11bc16c3cf2e6ad35183734b0b3e8cfa6ace8978ee472d58ebb","reviewed":true},
       "es": {"text":"Permisos","sourceRevision":"cc0dd306c7d5a11bc16c3cf2e6ad35183734b0b3e8cfa6ace8978ee472d58ebb","reviewed":true},
-      "pt": {"text":"Permissões","sourceRevision":"cc0dd306c7d5a11bc16c3cf2e6ad35183734b0b3e8cfa6ace8978ee472d58ebb","reviewed":true}
+      "pt": {"text":"Permissões","sourceRevision":"cc0dd306c7d5a11bc16c3cf2e6ad35183734b0b3e8cfa6ace8978ee472d58ebb","reviewed":true},
+      "ar": {"text":"الصلاحيات","sourceRevision":"cc0dd306c7d5a11bc16c3cf2e6ad35183734b0b3e8cfa6ace8978ee472d58ebb","reviewed":true}
     }
   },
   "previous": {
@@ -446,7 +475,8 @@
       "tr": {"text":"Geri","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "de": {"text":"Zurück","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "es": {"text":"Anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
-      "pt": {"text":"Anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true}
+      "pt": {"text":"Anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
+      "ar": {"text":"السابق","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true}
     }
   },
   "refresh": {
@@ -461,7 +491,8 @@
       "tr": {"text":"Yenile","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "de": {"text":"Aktualisieren","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "es": {"text":"Actualizar","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
-      "pt": {"text":"Atualizar","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true}
+      "pt": {"text":"Atualizar","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
+      "ar": {"text":"تحديث","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true}
     }
   },
   "retry": {
@@ -476,7 +507,8 @@
       "tr": {"text":"Yeniden dene","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "de": {"text":"Erneut versuchen","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "es": {"text":"Reintentar","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
-      "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
+      "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
+      "ar": {"text":"إعادة المحاولة","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
     }
   },
   "save": {
@@ -491,7 +523,8 @@
       "tr": {"text":"Kaydet","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "de": {"text":"Speichern","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "es": {"text":"Guardar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
-      "pt": {"text":"Salvar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true}
+      "pt": {"text":"Salvar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
+      "ar": {"text":"حفظ","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true}
     }
   },
   "saveFailed": {
@@ -506,7 +539,8 @@
       "tr": {"text":"Rol kaydedilemedi","sourceRevision":"737846ae62120da68ea84740301658d4e30343b22ec491311ee6ce63bb1dae41","reviewed":true},
       "de": {"text":"Rolle konnte nicht gespeichert werden","sourceRevision":"737846ae62120da68ea84740301658d4e30343b22ec491311ee6ce63bb1dae41","reviewed":true},
       "es": {"text":"Error al guardar el rol","sourceRevision":"737846ae62120da68ea84740301658d4e30343b22ec491311ee6ce63bb1dae41","reviewed":true},
-      "pt": {"text":"Falha ao salvar a função","sourceRevision":"737846ae62120da68ea84740301658d4e30343b22ec491311ee6ce63bb1dae41","reviewed":true}
+      "pt": {"text":"Falha ao salvar a função","sourceRevision":"737846ae62120da68ea84740301658d4e30343b22ec491311ee6ce63bb1dae41","reviewed":true},
+      "ar": {"text":"فشل حفظ الدور","sourceRevision":"737846ae62120da68ea84740301658d4e30343b22ec491311ee6ce63bb1dae41","reviewed":true}
     }
   },
   "saved": {
@@ -521,7 +555,8 @@
       "tr": {"text":"Rol kaydedildi","sourceRevision":"69a7f1c106154bdb3e616653c9bc312e1873744b9d58ff5010a8403a2e8574b9","reviewed":true},
       "de": {"text":"Rolle gespeichert","sourceRevision":"69a7f1c106154bdb3e616653c9bc312e1873744b9d58ff5010a8403a2e8574b9","reviewed":true},
       "es": {"text":"Rol guardado","sourceRevision":"69a7f1c106154bdb3e616653c9bc312e1873744b9d58ff5010a8403a2e8574b9","reviewed":true},
-      "pt": {"text":"Função salva","sourceRevision":"69a7f1c106154bdb3e616653c9bc312e1873744b9d58ff5010a8403a2e8574b9","reviewed":true}
+      "pt": {"text":"Função salva","sourceRevision":"69a7f1c106154bdb3e616653c9bc312e1873744b9d58ff5010a8403a2e8574b9","reviewed":true},
+      "ar": {"text":"تم حفظ الدور","sourceRevision":"69a7f1c106154bdb3e616653c9bc312e1873744b9d58ff5010a8403a2e8574b9","reviewed":true}
     }
   },
   "saving": {
@@ -536,7 +571,8 @@
       "tr": {"text":"Kaydediliyor…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "de": {"text":"Wird gespeichert…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "es": {"text":"Guardando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
-      "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
+      "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
+      "ar": {"text":"جارٍ الحفظ…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
     }
   },
   "search": {
@@ -551,7 +587,8 @@
       "tr": {"text":"Rol ara…","sourceRevision":"f137b637f6076c4cc0c28e8497b2d4dff504ffa576e92826594608105b0a2330","reviewed":true},
       "de": {"text":"Rollen suchen…","sourceRevision":"f137b637f6076c4cc0c28e8497b2d4dff504ffa576e92826594608105b0a2330","reviewed":true},
       "es": {"text":"Buscar roles…","sourceRevision":"f137b637f6076c4cc0c28e8497b2d4dff504ffa576e92826594608105b0a2330","reviewed":true},
-      "pt": {"text":"Pesquisar funções…","sourceRevision":"f137b637f6076c4cc0c28e8497b2d4dff504ffa576e92826594608105b0a2330","reviewed":true}
+      "pt": {"text":"Pesquisar funções…","sourceRevision":"f137b637f6076c4cc0c28e8497b2d4dff504ffa576e92826594608105b0a2330","reviewed":true},
+      "ar": {"text":"ابحث عن الأدوار…","sourceRevision":"f137b637f6076c4cc0c28e8497b2d4dff504ffa576e92826594608105b0a2330","reviewed":true}
     }
   },
   "searchAction": {
@@ -566,7 +603,8 @@
       "tr": {"text":"Ara","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
       "de": {"text":"Suchen","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
       "es": {"text":"Buscar","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
-      "pt": {"text":"Pesquisar","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true}
+      "pt": {"text":"Pesquisar","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
+      "ar": {"text":"بحث","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true}
     }
   },
   "status": {
@@ -581,7 +619,8 @@
       "tr": {"text":"Durum","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
       "de": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
       "es": {"text":"Estado","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
-      "pt": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true}
+      "pt": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
+      "ar": {"text":"الحالة","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true}
     }
   },
   "title": {
@@ -596,7 +635,8 @@
       "tr": {"text":"Roller","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "de": {"text":"Rollen","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "es": {"text":"Roles","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
-      "pt": {"text":"Funções","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true}
+      "pt": {"text":"Funções","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
+      "ar": {"text":"الأدوار","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true}
     }
   }
 }

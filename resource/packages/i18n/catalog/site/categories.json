@@ -11,7 +11,8 @@
       "tr": {"text":"Şu anda görüntüleyebileceğiniz bir kategori yok.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true},
       "de": {"text":"Momentan gibt es keine Kategorien, die für dich verfügbar sind.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true},
       "es": {"text":"Ahora mismo no hay categorías disponibles para ti.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true},
-      "pt": {"text":"No momento, não há categorias disponíveis para você.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true}
+      "pt": {"text":"No momento, não há categorias disponíveis para você.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true},
+      "ar": {"text":"لا توجد فئات متاحة لك حاليًا.","sourceRevision":"22718181cb1cb1bbeca358ebdcaabffc7795eebd51d5370bf366366729008d71","reviewed":true}
     }
   },
   "emptyTitle": {
@@ -26,7 +27,8 @@
       "tr": {"text":"Henüz kategori yok","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true},
       "de": {"text":"Keine Kategorien","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true},
       "es": {"text":"Sin categorías","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true},
-      "pt": {"text":"Nenhuma categoria","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true}
+      "pt": {"text":"Nenhuma categoria","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true},
+      "ar": {"text":"لا توجد فئات","sourceRevision":"a0529af51b4f78d09e3fcb8c1eba316fb00965296018c4f5053df610357a69ea","reviewed":true}
     }
   },
   "noDescription": {
@@ -41,7 +43,8 @@
       "tr": {"text":"Bu kategorinin henüz açıklaması yok.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true},
       "de": {"text":"Diese Kategorie hat noch keine Beschreibung.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true},
       "es": {"text":"Esta categoría aún no tiene descripción.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true},
-      "pt": {"text":"Esta categoria ainda não tem descrição.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true}
+      "pt": {"text":"Esta categoria ainda não tem descrição.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true},
+      "ar": {"text":"لا يوجد وصف لهذه الفئة بعد.","sourceRevision":"a9eb18553fe0cf1a12869b1e028fdbaaf871fc05ca4ffa7bd106be65c3cd148c","reviewed":true}
     }
   },
   "subtitle": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Topluluğun tartışma alanlarına göz atın ve ilginizi çeken konuları bulun.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true},
       "de": {"text":"Stöbere in Community-Bereichen und finde Diskussionen, die dich interessieren.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true},
       "es": {"text":"Explora los espacios de la comunidad y encuentra conversaciones que te interesen.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true},
-      "pt": {"text":"Explore os espaços de discussão da comunidade e encontre conversas que interessam a você.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true}
+      "pt": {"text":"Explore os espaços de discussão da comunidade e encontre conversas que interessam a você.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true},
+      "ar": {"text":"تصفّح مساحات المجتمع واعثر على النقاشات التي تهمك.","sourceRevision":"af7b5265699c942c6c2f8d07abd8d71c18fff299f29838996e2368bf6e0fbd09","reviewed":true}
     }
   },
   "title": {
@@ -71,7 +75,8 @@
       "tr": {"text":"Tüm kategoriler","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true},
       "de": {"text":"Alle Kategorien","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true},
       "es": {"text":"Todas las categorías","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true},
-      "pt": {"text":"Todas as categorias","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true}
+      "pt": {"text":"Todas as categorias","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true},
+      "ar": {"text":"جميع الفئات","sourceRevision":"ed0a0e9871e2f473f2b39b5b0d1d4fb2408cd646b2eb5c70fd6eaa25acf9e44c","reviewed":true}
     }
   },
   "topicCount": {
@@ -86,7 +91,8 @@
       "tr": {"text":"{total} konu","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true},
       "de": {"text":"{total} Themen","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true},
       "es": {"text":"{total} temas","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true},
-      "pt": {"text":"{total} tópicos","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true}
+      "pt": {"text":"{total} tópicos","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true},
+      "ar": {"text":"المواضيع: {total}","sourceRevision":"f05ae47fb3f9794276a079e0573e06036be49b85cf1b0b5fd235cd4f88fbc1e3","reviewed":true}
     }
   },
   "total": {
@@ -101,7 +107,8 @@
       "tr": {"text":"{count} kategori","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true},
       "de": {"text":"{count} Kategorien","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true},
       "es": {"text":"{count} categorías","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true},
-      "pt": {"text":"{count} categorias","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true}
+      "pt": {"text":"{count} categorias","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true},
+      "ar": {"text":"الفئات: {count}","sourceRevision":"637280ce829e7dd58f85ab7fe23cca9be5e398ec157a1363eb904b212538b428","reviewed":true}
     }
   }
 }

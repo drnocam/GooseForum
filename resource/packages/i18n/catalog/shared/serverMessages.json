@@ -11,7 +11,8 @@
       "tr": {"text":"Rozet kodu gerekli.","sourceRevision":"3162aef211943090269e32b683e1206b7cb47539907ccaeb0b8eb826dad85c78","reviewed":true},
       "de": {"text":"Der Abzeichen-Code darf nicht leer sein.","sourceRevision":"3162aef211943090269e32b683e1206b7cb47539907ccaeb0b8eb826dad85c78","reviewed":true},
       "es": {"text":"Se requiere el código de la insignia.","sourceRevision":"3162aef211943090269e32b683e1206b7cb47539907ccaeb0b8eb826dad85c78","reviewed":true},
-      "pt": {"text":"O código do distintivo é obrigatório.","sourceRevision":"3162aef211943090269e32b683e1206b7cb47539907ccaeb0b8eb826dad85c78","reviewed":true}
+      "pt": {"text":"O código do distintivo é obrigatório.","sourceRevision":"3162aef211943090269e32b683e1206b7cb47539907ccaeb0b8eb826dad85c78","reviewed":true},
+      "ar": {"text":"رمز الشارة مطلوب.","sourceRevision":"3162aef211943090269e32b683e1206b7cb47539907ccaeb0b8eb826dad85c78","reviewed":true}
     }
   },
   "admin.badge.deleteFailed": {
@@ -26,7 +27,8 @@
       "tr": {"text":"Rozet silinemedi.","sourceRevision":"82e4318c0a640599b49b10ad22b7a4e9925e2e5eaeb3988ce56fbe80ffca2313","reviewed":true},
       "de": {"text":"Das Abzeichen konnte nicht gelöscht werden.","sourceRevision":"82e4318c0a640599b49b10ad22b7a4e9925e2e5eaeb3988ce56fbe80ffca2313","reviewed":true},
       "es": {"text":"Error al eliminar la insignia.","sourceRevision":"82e4318c0a640599b49b10ad22b7a4e9925e2e5eaeb3988ce56fbe80ffca2313","reviewed":true},
-      "pt": {"text":"Falha ao excluir o distintivo.","sourceRevision":"82e4318c0a640599b49b10ad22b7a4e9925e2e5eaeb3988ce56fbe80ffca2313","reviewed":true}
+      "pt": {"text":"Falha ao excluir o distintivo.","sourceRevision":"82e4318c0a640599b49b10ad22b7a4e9925e2e5eaeb3988ce56fbe80ffca2313","reviewed":true},
+      "ar": {"text":"فشل حذف الشارة.","sourceRevision":"82e4318c0a640599b49b10ad22b7a4e9925e2e5eaeb3988ce56fbe80ffca2313","reviewed":true}
     }
   },
   "admin.badge.grantModeInvalid": {
@@ -41,7 +43,8 @@
       "tr": {"text":"Rozet verme modu geçersiz.","sourceRevision":"c44d9b16139a0a75eb265301d7cf5e7b0997968414f602085fe66d8f35cb3089","reviewed":true},
       "de": {"text":"Die Vergabeart des Abzeichens ist ungültig.","sourceRevision":"c44d9b16139a0a75eb265301d7cf5e7b0997968414f602085fe66d8f35cb3089","reviewed":true},
       "es": {"text":"El modo de concesión de la insignia no es válido.","sourceRevision":"c44d9b16139a0a75eb265301d7cf5e7b0997968414f602085fe66d8f35cb3089","reviewed":true},
-      "pt": {"text":"O modo de concessão do distintivo é inválido.","sourceRevision":"c44d9b16139a0a75eb265301d7cf5e7b0997968414f602085fe66d8f35cb3089","reviewed":true}
+      "pt": {"text":"O modo de concessão do distintivo é inválido.","sourceRevision":"c44d9b16139a0a75eb265301d7cf5e7b0997968414f602085fe66d8f35cb3089","reviewed":true},
+      "ar": {"text":"طريقة منح الشارة غير صالحة.","sourceRevision":"c44d9b16139a0a75eb265301d7cf5e7b0997968414f602085fe66d8f35cb3089","reviewed":true}
     }
   },
   "admin.badge.inUse": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Bu rozetin verilme geçmişi var, bu yüzden silinemez. Bunun yerine devre dışı bırakın.","sourceRevision":"646b84b4af7bbff55123486cf26fd3b9ff362012b61bd078a588cf9939c11007","reviewed":true},
       "de": {"text":"Dieses Abzeichen wurde bereits vergeben und kann nicht gelöscht werden. Deaktiviere es stattdessen.","sourceRevision":"646b84b4af7bbff55123486cf26fd3b9ff362012b61bd078a588cf9939c11007","reviewed":true},
       "es": {"text":"Esta insignia tiene historial de concesiones y no se puede eliminar. Desactívala en su lugar.","sourceRevision":"646b84b4af7bbff55123486cf26fd3b9ff362012b61bd078a588cf9939c11007","reviewed":true},
-      "pt": {"text":"Este distintivo tem histórico de concessões e não pode ser excluído. Desative-o em vez disso.","sourceRevision":"646b84b4af7bbff55123486cf26fd3b9ff362012b61bd078a588cf9939c11007","reviewed":true}
+      "pt": {"text":"Este distintivo tem histórico de concessões e não pode ser excluído. Desative-o em vez disso.","sourceRevision":"646b84b4af7bbff55123486cf26fd3b9ff362012b61bd078a588cf9939c11007","reviewed":true},
+      "ar": {"text":"لهذه الشارة سجل منح ولا يمكن حذفها. عطّلها بدلاً من ذلك.","sourceRevision":"646b84b4af7bbff55123486cf26fd3b9ff362012b61bd078a588cf9939c11007","reviewed":true}
     }
   },
   "admin.badge.nameRequired": {
@@ -71,7 +75,8 @@
       "tr": {"text":"Rozet adı gerekli.","sourceRevision":"c773cbbd5ae33cd187469b67543c7697101b475fcec17c9fc04789981bb13c22","reviewed":true},
       "de": {"text":"Der Abzeichenname darf nicht leer sein.","sourceRevision":"c773cbbd5ae33cd187469b67543c7697101b475fcec17c9fc04789981bb13c22","reviewed":true},
       "es": {"text":"Se requiere el nombre de la insignia.","sourceRevision":"c773cbbd5ae33cd187469b67543c7697101b475fcec17c9fc04789981bb13c22","reviewed":true},
-      "pt": {"text":"O nome do distintivo é obrigatório.","sourceRevision":"c773cbbd5ae33cd187469b67543c7697101b475fcec17c9fc04789981bb13c22","reviewed":true}
+      "pt": {"text":"O nome do distintivo é obrigatório.","sourceRevision":"c773cbbd5ae33cd187469b67543c7697101b475fcec17c9fc04789981bb13c22","reviewed":true},
+      "ar": {"text":"اسم الشارة مطلوب.","sourceRevision":"c773cbbd5ae33cd187469b67543c7697101b475fcec17c9fc04789981bb13c22","reviewed":true}
     }
   },
   "admin.badge.saveFailed": {
@@ -86,7 +91,8 @@
       "tr": {"text":"Rozet kaydedilemedi.","sourceRevision":"e8c1f709b6ce8d61dba6de6efbe772895d78e358bf5239055cf1f5b97f6713fd","reviewed":true},
       "de": {"text":"Das Abzeichen konnte nicht gespeichert werden.","sourceRevision":"e8c1f709b6ce8d61dba6de6efbe772895d78e358bf5239055cf1f5b97f6713fd","reviewed":true},
       "es": {"text":"Error al guardar la insignia.","sourceRevision":"e8c1f709b6ce8d61dba6de6efbe772895d78e358bf5239055cf1f5b97f6713fd","reviewed":true},
-      "pt": {"text":"Falha ao salvar o distintivo.","sourceRevision":"e8c1f709b6ce8d61dba6de6efbe772895d78e358bf5239055cf1f5b97f6713fd","reviewed":true}
+      "pt": {"text":"Falha ao salvar o distintivo.","sourceRevision":"e8c1f709b6ce8d61dba6de6efbe772895d78e358bf5239055cf1f5b97f6713fd","reviewed":true},
+      "ar": {"text":"فشل حفظ الشارة.","sourceRevision":"e8c1f709b6ce8d61dba6de6efbe772895d78e358bf5239055cf1f5b97f6713fd","reviewed":true}
     }
   },
   "admin.badge.systemDeleteBlocked": {
@@ -101,7 +107,8 @@
       "tr": {"text":"Varsayılan sistem rozetleri silinemez.","sourceRevision":"06a2ccd5d35e5bf35855c8ca4cb3bd6528c65f1af26669ec97306cc6b7f430d7","reviewed":true},
       "de": {"text":"Standard-Systemabzeichen können nicht gelöscht werden.","sourceRevision":"06a2ccd5d35e5bf35855c8ca4cb3bd6528c65f1af26669ec97306cc6b7f430d7","reviewed":true},
       "es": {"text":"Las insignias predeterminadas del sistema no se pueden eliminar.","sourceRevision":"06a2ccd5d35e5bf35855c8ca4cb3bd6528c65f1af26669ec97306cc6b7f430d7","reviewed":true},
-      "pt": {"text":"Os distintivos padrão do sistema não podem ser excluídos.","sourceRevision":"06a2ccd5d35e5bf35855c8ca4cb3bd6528c65f1af26669ec97306cc6b7f430d7","reviewed":true}
+      "pt": {"text":"Os distintivos padrão do sistema não podem ser excluídos.","sourceRevision":"06a2ccd5d35e5bf35855c8ca4cb3bd6528c65f1af26669ec97306cc6b7f430d7","reviewed":true},
+      "ar": {"text":"لا يمكن حذف الشارات النظامية الافتراضية.","sourceRevision":"06a2ccd5d35e5bf35855c8ca4cb3bd6528c65f1af26669ec97306cc6b7f430d7","reviewed":true}
     }
   },
   "admin.badge.systemNotFound": {
@@ -116,7 +123,8 @@
       "tr": {"text":"Sistem rozeti bulunamadı.","sourceRevision":"48ffa4403f0ece1abc76d4ea1e88bdd48fe277226cafa5883aa2b63318d51a5f","reviewed":true},
       "de": {"text":"Systemabzeichen nicht gefunden.","sourceRevision":"48ffa4403f0ece1abc76d4ea1e88bdd48fe277226cafa5883aa2b63318d51a5f","reviewed":true},
       "es": {"text":"No se encontró la insignia del sistema.","sourceRevision":"48ffa4403f0ece1abc76d4ea1e88bdd48fe277226cafa5883aa2b63318d51a5f","reviewed":true},
-      "pt": {"text":"Distintivo do sistema não encontrado.","sourceRevision":"48ffa4403f0ece1abc76d4ea1e88bdd48fe277226cafa5883aa2b63318d51a5f","reviewed":true}
+      "pt": {"text":"Distintivo do sistema não encontrado.","sourceRevision":"48ffa4403f0ece1abc76d4ea1e88bdd48fe277226cafa5883aa2b63318d51a5f","reviewed":true},
+      "ar": {"text":"لم يتم العثور على الشارة النظامية.","sourceRevision":"48ffa4403f0ece1abc76d4ea1e88bdd48fe277226cafa5883aa2b63318d51a5f","reviewed":true}
     }
   },
   "admin.badge.typeInvalid": {
@@ -131,7 +139,8 @@
       "tr": {"text":"Rozet türü geçersiz.","sourceRevision":"010054cc0c9919c12f4032c1a34e15c359121e8a6c2ad38ee697fd539092a9cf","reviewed":true},
       "de": {"text":"Der Abzeichentyp ist ungültig.","sourceRevision":"010054cc0c9919c12f4032c1a34e15c359121e8a6c2ad38ee697fd539092a9cf","reviewed":true},
       "es": {"text":"El tipo de insignia no es válido.","sourceRevision":"010054cc0c9919c12f4032c1a34e15c359121e8a6c2ad38ee697fd539092a9cf","reviewed":true},
-      "pt": {"text":"O tipo de distintivo é inválido.","sourceRevision":"010054cc0c9919c12f4032c1a34e15c359121e8a6c2ad38ee697fd539092a9cf","reviewed":true}
+      "pt": {"text":"O tipo de distintivo é inválido.","sourceRevision":"010054cc0c9919c12f4032c1a34e15c359121e8a6c2ad38ee697fd539092a9cf","reviewed":true},
+      "ar": {"text":"نوع الشارة غير صالح.","sourceRevision":"010054cc0c9919c12f4032c1a34e15c359121e8a6c2ad38ee697fd539092a9cf","reviewed":true}
     }
   },
   "admin.category.dataNotFound": {
@@ -146,7 +155,8 @@
       "tr": {"text":"Kategori verisi bulunamadı.","sourceRevision":"e968f4c06a9d2a64b8532e0c93ca32effdb369a0ed8e561be35a2f362c9861d5","reviewed":true},
       "de": {"text":"Kategoriedaten nicht gefunden.","sourceRevision":"e968f4c06a9d2a64b8532e0c93ca32effdb369a0ed8e561be35a2f362c9861d5","reviewed":true},
       "es": {"text":"No se encontraron los datos de la categoría.","sourceRevision":"e968f4c06a9d2a64b8532e0c93ca32effdb369a0ed8e561be35a2f362c9861d5","reviewed":true},
-      "pt": {"text":"Dados da categoria não encontrados.","sourceRevision":"e968f4c06a9d2a64b8532e0c93ca32effdb369a0ed8e561be35a2f362c9861d5","reviewed":true}
+      "pt": {"text":"Dados da categoria não encontrados.","sourceRevision":"e968f4c06a9d2a64b8532e0c93ca32effdb369a0ed8e561be35a2f362c9861d5","reviewed":true},
+      "ar": {"text":"لم يتم العثور على بيانات الفئة.","sourceRevision":"e968f4c06a9d2a64b8532e0c93ca32effdb369a0ed8e561be35a2f362c9861d5","reviewed":true}
     }
   },
   "admin.category.hasTopics": {
@@ -161,7 +171,8 @@
       "tr": {"text":"Bu kategoride hâlâ etkin konular var.","sourceRevision":"ba65e3b8e51a518882fda01f8f61b5c1b0b12efdf44b082da4b73f74406c3c6f","reviewed":true},
       "de": {"text":"In dieser Kategorie befinden sich noch aktive Themen.","sourceRevision":"ba65e3b8e51a518882fda01f8f61b5c1b0b12efdf44b082da4b73f74406c3c6f","reviewed":true},
       "es": {"text":"Esta categoría todavía contiene temas activos.","sourceRevision":"ba65e3b8e51a518882fda01f8f61b5c1b0b12efdf44b082da4b73f74406c3c6f","reviewed":true},
-      "pt": {"text":"Esta categoria ainda contém tópicos ativos.","sourceRevision":"ba65e3b8e51a518882fda01f8f61b5c1b0b12efdf44b082da4b73f74406c3c6f","reviewed":true}
+      "pt": {"text":"Esta categoria ainda contém tópicos ativos.","sourceRevision":"ba65e3b8e51a518882fda01f8f61b5c1b0b12efdf44b082da4b73f74406c3c6f","reviewed":true},
+      "ar": {"text":"ما زالت هذه الفئة تحتوي على مواضيع نشطة.","sourceRevision":"ba65e3b8e51a518882fda01f8f61b5c1b0b12efdf44b082da4b73f74406c3c6f","reviewed":true}
     }
   },
   "admin.category.keepOne": {
@@ -176,7 +187,8 @@
       "tr": {"text":"En az bir kategori kalmalıdır.","sourceRevision":"c82fa9d5c4dbca3b6a2bc2d66371ea59e1683e2b5ae0bb86b51aec9d4163138d","reviewed":true},
       "de": {"text":"Mindestens eine Kategorie muss erhalten bleiben.","sourceRevision":"c82fa9d5c4dbca3b6a2bc2d66371ea59e1683e2b5ae0bb86b51aec9d4163138d","reviewed":true},
       "es": {"text":"Debe quedar al menos una categoría.","sourceRevision":"c82fa9d5c4dbca3b6a2bc2d66371ea59e1683e2b5ae0bb86b51aec9d4163138d","reviewed":true},
-      "pt": {"text":"Pelo menos uma categoria deve permanecer.","sourceRevision":"c82fa9d5c4dbca3b6a2bc2d66371ea59e1683e2b5ae0bb86b51aec9d4163138d","reviewed":true}
+      "pt": {"text":"Pelo menos uma categoria deve permanecer.","sourceRevision":"c82fa9d5c4dbca3b6a2bc2d66371ea59e1683e2b5ae0bb86b51aec9d4163138d","reviewed":true},
+      "ar": {"text":"يجب أن تبقى فئة واحدة على الأقل.","sourceRevision":"c82fa9d5c4dbca3b6a2bc2d66371ea59e1683e2b5ae0bb86b51aec9d4163138d","reviewed":true}
     }
   },
   "admin.category.nameRequired": {
@@ -191,7 +203,8 @@
       "tr": {"text":"Kategori adı gerekli.","sourceRevision":"f28248ea5c3ca17e0b2a58b86ba8ce93897aa63bdcf0669123474e79d2441df9","reviewed":true},
       "de": {"text":"Der Kategoriename darf nicht leer sein.","sourceRevision":"f28248ea5c3ca17e0b2a58b86ba8ce93897aa63bdcf0669123474e79d2441df9","reviewed":true},
       "es": {"text":"Se requiere el nombre de la categoría.","sourceRevision":"f28248ea5c3ca17e0b2a58b86ba8ce93897aa63bdcf0669123474e79d2441df9","reviewed":true},
-      "pt": {"text":"O nome da categoria é obrigatório.","sourceRevision":"f28248ea5c3ca17e0b2a58b86ba8ce93897aa63bdcf0669123474e79d2441df9","reviewed":true}
+      "pt": {"text":"O nome da categoria é obrigatório.","sourceRevision":"f28248ea5c3ca17e0b2a58b86ba8ce93897aa63bdcf0669123474e79d2441df9","reviewed":true},
+      "ar": {"text":"اسم الفئة مطلوب.","sourceRevision":"f28248ea5c3ca17e0b2a58b86ba8ce93897aa63bdcf0669123474e79d2441df9","reviewed":true}
     }
   },
   "admin.category.notFound": {
@@ -206,7 +219,8 @@
       "tr": {"text":"Kategori bulunamadı.","sourceRevision":"19ad15aa3e84488075aa1b2ca7415b2581292bd10e9cac3c0cf74348590d086e","reviewed":true},
       "de": {"text":"Kategorie nicht gefunden.","sourceRevision":"19ad15aa3e84488075aa1b2ca7415b2581292bd10e9cac3c0cf74348590d086e","reviewed":true},
       "es": {"text":"No se encontró la categoría.","sourceRevision":"19ad15aa3e84488075aa1b2ca7415b2581292bd10e9cac3c0cf74348590d086e","reviewed":true},
-      "pt": {"text":"Categoria não encontrada.","sourceRevision":"19ad15aa3e84488075aa1b2ca7415b2581292bd10e9cac3c0cf74348590d086e","reviewed":true}
+      "pt": {"text":"Categoria não encontrada.","sourceRevision":"19ad15aa3e84488075aa1b2ca7415b2581292bd10e9cac3c0cf74348590d086e","reviewed":true},
+      "ar": {"text":"الفئة غير موجودة.","sourceRevision":"19ad15aa3e84488075aa1b2ca7415b2581292bd10e9cac3c0cf74348590d086e","reviewed":true}
     }
   },
   "admin.category.restrictionConflict": {
@@ -221,7 +235,8 @@
       "tr": {"text":"Bu kategori hâlâ {count} çok kategorili konu tarafından kullanılıyor.","sourceRevision":"e7a03c95493f05d52b3d5abb120de756888007bd3b121af4edd0e285a5adb10a","reviewed":true},
       "de": {"text":"{count} Themen mit mehreren Kategorien verweisen noch auf diese Kategorie.","sourceRevision":"e7a03c95493f05d52b3d5abb120de756888007bd3b121af4edd0e285a5adb10a","reviewed":true},
       "es": {"text":"Esta categoría todavía la usan {count} temas de varias categorías.","sourceRevision":"e7a03c95493f05d52b3d5abb120de756888007bd3b121af4edd0e285a5adb10a","reviewed":true},
-      "pt": {"text":"Esta categoria ainda é usada por {count} tópicos com várias categorias.","sourceRevision":"e7a03c95493f05d52b3d5abb120de756888007bd3b121af4edd0e285a5adb10a","reviewed":true}
+      "pt": {"text":"Esta categoria ainda é usada por {count} tópicos com várias categorias.","sourceRevision":"e7a03c95493f05d52b3d5abb120de756888007bd3b121af4edd0e285a5adb10a","reviewed":true},
+      "ar": {"text":"ما زالت هذه الفئة مستخدمة في {count} مواضيع متعددة الفئات.","sourceRevision":"e7a03c95493f05d52b3d5abb120de756888007bd3b121af4edd0e285a5adb10a","reviewed":true}
     }
   },
   "admin.config.publishFailed": {
@@ -236,7 +251,8 @@
       "tr": {"text":"Ayarlar kaydedildi, ancak diğer örnekler bilgilendirilemedi.","sourceRevision":"4ea202d42c4c318aaeda62e3fed3a13b71225f5dd4733086ca5c49098409638b","reviewed":true},
       "de": {"text":"Einstellungen gespeichert, aber andere Instanzen konnten nicht benachrichtigt werden.","sourceRevision":"4ea202d42c4c318aaeda62e3fed3a13b71225f5dd4733086ca5c49098409638b","reviewed":true},
       "es": {"text":"Configuración guardada, pero no se pudo notificar a las demás instancias.","sourceRevision":"4ea202d42c4c318aaeda62e3fed3a13b71225f5dd4733086ca5c49098409638b","reviewed":true},
-      "pt": {"text":"Configurações salvas, mas não foi possível notificar as outras instâncias.","sourceRevision":"4ea202d42c4c318aaeda62e3fed3a13b71225f5dd4733086ca5c49098409638b","reviewed":true}
+      "pt": {"text":"Configurações salvas, mas não foi possível notificar as outras instâncias.","sourceRevision":"4ea202d42c4c318aaeda62e3fed3a13b71225f5dd4733086ca5c49098409638b","reviewed":true},
+      "ar": {"text":"تم حفظ الإعدادات، لكن تعذر إبلاغ النسخ الأخرى.","sourceRevision":"4ea202d42c4c318aaeda62e3fed3a13b71225f5dd4733086ca5c49098409638b","reviewed":true}
     }
   },
   "admin.config.refreshFailed": {
@@ -251,7 +267,8 @@
       "tr": {"text":"Ayarlar kaydedildi, ancak bu örnek ayarları yenileyemedi.","sourceRevision":"9c2c54db688ab46733b012384a3fbf321abed233d2b69b252b27ee6d90bc30e9","reviewed":true},
       "de": {"text":"Einstellungen gespeichert, aber diese Instanz konnte sie nicht neu laden.","sourceRevision":"9c2c54db688ab46733b012384a3fbf321abed233d2b69b252b27ee6d90bc30e9","reviewed":true},
       "es": {"text":"Configuración guardada, pero esta instancia no pudo actualizarla.","sourceRevision":"9c2c54db688ab46733b012384a3fbf321abed233d2b69b252b27ee6d90bc30e9","reviewed":true},
-      "pt": {"text":"Configurações salvas, mas esta instância não conseguiu atualizá-las.","sourceRevision":"9c2c54db688ab46733b012384a3fbf321abed233d2b69b252b27ee6d90bc30e9","reviewed":true}
+      "pt": {"text":"Configurações salvas, mas esta instância não conseguiu atualizá-las.","sourceRevision":"9c2c54db688ab46733b012384a3fbf321abed233d2b69b252b27ee6d90bc30e9","reviewed":true},
+      "ar": {"text":"تم حفظ الإعدادات، لكن تعذر على هذه النسخة تحديثها.","sourceRevision":"9c2c54db688ab46733b012384a3fbf321abed233d2b69b252b27ee6d90bc30e9","reviewed":true}
     }
   },
   "admin.mail.testEmailRequired": {
@@ -266,7 +283,8 @@
       "tr": {"text":"Bir test e-posta adresi girin.","sourceRevision":"ec51c9b1feba094528a02b0eb9519fcdc5a07299aa1504b25696871560ea3ff4","reviewed":true},
       "de": {"text":"Gib eine Test-E-Mail-Adresse ein.","sourceRevision":"ec51c9b1feba094528a02b0eb9519fcdc5a07299aa1504b25696871560ea3ff4","reviewed":true},
       "es": {"text":"Introduce una dirección de correo de prueba.","sourceRevision":"ec51c9b1feba094528a02b0eb9519fcdc5a07299aa1504b25696871560ea3ff4","reviewed":true},
-      "pt": {"text":"Informe um endereço de e-mail para o teste.","sourceRevision":"ec51c9b1feba094528a02b0eb9519fcdc5a07299aa1504b25696871560ea3ff4","reviewed":true}
+      "pt": {"text":"Informe um endereço de e-mail para o teste.","sourceRevision":"ec51c9b1feba094528a02b0eb9519fcdc5a07299aa1504b25696871560ea3ff4","reviewed":true},
+      "ar": {"text":"أدخل عنوان بريد إلكتروني للتجربة.","sourceRevision":"ec51c9b1feba094528a02b0eb9519fcdc5a07299aa1504b25696871560ea3ff4","reviewed":true}
     }
   },
   "admin.mail.testFailed": {
@@ -281,7 +299,8 @@
       "tr": {"text":"Test e-postası gönderilemedi.","sourceRevision":"e0bc7cc2ca6a60c39a88dfb36a44b181779ed58ed8b158b907fbc1a0759c4112","reviewed":true},
       "de": {"text":"Die Test-E-Mail konnte nicht gesendet werden.","sourceRevision":"e0bc7cc2ca6a60c39a88dfb36a44b181779ed58ed8b158b907fbc1a0759c4112","reviewed":true},
       "es": {"text":"Error al enviar el correo de prueba.","sourceRevision":"e0bc7cc2ca6a60c39a88dfb36a44b181779ed58ed8b158b907fbc1a0759c4112","reviewed":true},
-      "pt": {"text":"Falha ao enviar o e-mail de teste.","sourceRevision":"e0bc7cc2ca6a60c39a88dfb36a44b181779ed58ed8b158b907fbc1a0759c4112","reviewed":true}
+      "pt": {"text":"Falha ao enviar o e-mail de teste.","sourceRevision":"e0bc7cc2ca6a60c39a88dfb36a44b181779ed58ed8b158b907fbc1a0759c4112","reviewed":true},
+      "ar": {"text":"فشل إرسال رسالة البريد التجريبية.","sourceRevision":"e0bc7cc2ca6a60c39a88dfb36a44b181779ed58ed8b158b907fbc1a0759c4112","reviewed":true}
     }
   },
   "admin.mail.testSuccess": {
@@ -296,7 +315,8 @@
       "tr": {"text":"{email} adresine test e-postası gönderildi.","sourceRevision":"6900f3a21e7ceeef19c0f263f3a08548264ad87d90a7e1091e468ea4844172c0","reviewed":true},
       "de": {"text":"Test-E-Mail an {email} gesendet.","sourceRevision":"6900f3a21e7ceeef19c0f263f3a08548264ad87d90a7e1091e468ea4844172c0","reviewed":true},
       "es": {"text":"Correo de prueba enviado a {email}.","sourceRevision":"6900f3a21e7ceeef19c0f263f3a08548264ad87d90a7e1091e468ea4844172c0","reviewed":true},
-      "pt": {"text":"E-mail de teste enviado para {email}.","sourceRevision":"6900f3a21e7ceeef19c0f263f3a08548264ad87d90a7e1091e468ea4844172c0","reviewed":true}
+      "pt": {"text":"E-mail de teste enviado para {email}.","sourceRevision":"6900f3a21e7ceeef19c0f263f3a08548264ad87d90a7e1091e468ea4844172c0","reviewed":true},
+      "ar": {"text":"تم إرسال رسالة البريد التجريبية إلى {email}.","sourceRevision":"6900f3a21e7ceeef19c0f263f3a08548264ad87d90a7e1091e468ea4844172c0","reviewed":true}
     }
   },
   "admin.moderator.notFound": {
@@ -311,7 +331,8 @@
       "tr": {"text":"Moderatör kaydı bulunamadı.","sourceRevision":"290b1dce3d3119ae56c4e71edc644a195be67e2cbc40d310432f2e66b8121aba","reviewed":true},
       "de": {"text":"Moderatoreintrag nicht gefunden.","sourceRevision":"290b1dce3d3119ae56c4e71edc644a195be67e2cbc40d310432f2e66b8121aba","reviewed":true},
       "es": {"text":"No se encontró el registro del moderador.","sourceRevision":"290b1dce3d3119ae56c4e71edc644a195be67e2cbc40d310432f2e66b8121aba","reviewed":true},
-      "pt": {"text":"Registro do moderador não encontrado.","sourceRevision":"290b1dce3d3119ae56c4e71edc644a195be67e2cbc40d310432f2e66b8121aba","reviewed":true}
+      "pt": {"text":"Registro do moderador não encontrado.","sourceRevision":"290b1dce3d3119ae56c4e71edc644a195be67e2cbc40d310432f2e66b8121aba","reviewed":true},
+      "ar": {"text":"لم يتم العثور على سجل المشرف.","sourceRevision":"290b1dce3d3119ae56c4e71edc644a195be67e2cbc40d310432f2e66b8121aba","reviewed":true}
     }
   },
   "admin.moderator.userNotFound": {
@@ -326,7 +347,8 @@
       "tr": {"text":"Moderatör kullanıcısı bulunamadı.","sourceRevision":"d0570ad41656eca64fbf1e1ee917fdff0e0e4d5f7dacca54578fafe6230bdf69","reviewed":true},
       "de": {"text":"Moderator-Benutzer nicht gefunden.","sourceRevision":"d0570ad41656eca64fbf1e1ee917fdff0e0e4d5f7dacca54578fafe6230bdf69","reviewed":true},
       "es": {"text":"No se encontró el usuario moderador.","sourceRevision":"d0570ad41656eca64fbf1e1ee917fdff0e0e4d5f7dacca54578fafe6230bdf69","reviewed":true},
-      "pt": {"text":"Usuário moderador não encontrado.","sourceRevision":"d0570ad41656eca64fbf1e1ee917fdff0e0e4d5f7dacca54578fafe6230bdf69","reviewed":true}
+      "pt": {"text":"Usuário moderador não encontrado.","sourceRevision":"d0570ad41656eca64fbf1e1ee917fdff0e0e4d5f7dacca54578fafe6230bdf69","reviewed":true},
+      "ar": {"text":"لم يتم العثور على المستخدم المشرف.","sourceRevision":"d0570ad41656eca64fbf1e1ee917fdff0e0e4d5f7dacca54578fafe6230bdf69","reviewed":true}
     }
   },
   "admin.moderator.userRequired": {
@@ -341,7 +363,8 @@
       "tr": {"text":"Lütfen bir moderatör kullanıcısı girin.","sourceRevision":"2c8d235005faffd01e848c514aa4ec0322e0e7afdd0806989b4fdac93a85499a","reviewed":true},
       "de": {"text":"Bitte gib einen Moderator-Benutzer ein.","sourceRevision":"2c8d235005faffd01e848c514aa4ec0322e0e7afdd0806989b4fdac93a85499a","reviewed":true},
       "es": {"text":"Introduce un usuario moderador.","sourceRevision":"2c8d235005faffd01e848c514aa4ec0322e0e7afdd0806989b4fdac93a85499a","reviewed":true},
-      "pt": {"text":"Informe um usuário moderador.","sourceRevision":"2c8d235005faffd01e848c514aa4ec0322e0e7afdd0806989b4fdac93a85499a","reviewed":true}
+      "pt": {"text":"Informe um usuário moderador.","sourceRevision":"2c8d235005faffd01e848c514aa4ec0322e0e7afdd0806989b4fdac93a85499a","reviewed":true},
+      "ar": {"text":"يرجى إدخال مستخدم مشرف.","sourceRevision":"2c8d235005faffd01e848c514aa4ec0322e0e7afdd0806989b4fdac93a85499a","reviewed":true}
     }
   },
   "admin.restriction.invalid": {
@@ -356,7 +379,8 @@
       "tr": {"text":"Geçerli bir durum, gelecekteki bir bitiş zamanı ve kısıtlamayı değiştirmek için bir neden girin.","sourceRevision":"9324312cc906f1ba892d3b417418ed725f4a1f0f38cb03c4707c1f1fc7c5e582","reviewed":true},
       "de": {"text":"Gib einen gültigen Status, einen Ablaufzeitpunkt in der Zukunft und einen Grund für die Änderung der Einschränkung ein.","sourceRevision":"9324312cc906f1ba892d3b417418ed725f4a1f0f38cb03c4707c1f1fc7c5e582","reviewed":true},
       "es": {"text":"Introduce un estado válido, una fecha de caducidad futura y un motivo para cambiar la restricción.","sourceRevision":"9324312cc906f1ba892d3b417418ed725f4a1f0f38cb03c4707c1f1fc7c5e582","reviewed":true},
-      "pt": {"text":"Informe um status válido, uma data de expiração futura e um motivo para alterar a restrição.","sourceRevision":"9324312cc906f1ba892d3b417418ed725f4a1f0f38cb03c4707c1f1fc7c5e582","reviewed":true}
+      "pt": {"text":"Informe um status válido, uma data de expiração futura e um motivo para alterar a restrição.","sourceRevision":"9324312cc906f1ba892d3b417418ed725f4a1f0f38cb03c4707c1f1fc7c5e582","reviewed":true},
+      "ar": {"text":"أدخل حالة صالحة ووقت انتهاء مستقبلي وسبباً لتغيير التقييد.","sourceRevision":"9324312cc906f1ba892d3b417418ed725f4a1f0f38cb03c4707c1f1fc7c5e582","reviewed":true}
     }
   },
   "admin.restriction.protected": {
@@ -371,7 +395,8 @@
       "tr": {"text":"Kendinizi kısıtlayamaz, daha yetkili bir hesabı değiştiremez veya son yöneticiyi kaldıramazsınız.","sourceRevision":"be5972df7aac15631f5a84c1ba12f8cae2a695db1f3dec6707f1c38bd5031ceb","reviewed":true},
       "de": {"text":"Du kannst dich nicht selbst einschränken, Konten mit höheren Rechten nicht ändern und nicht den letzten Administrator einschränken oder herabstufen.","sourceRevision":"be5972df7aac15631f5a84c1ba12f8cae2a695db1f3dec6707f1c38bd5031ceb","reviewed":true},
       "es": {"text":"No puedes restringirte a ti mismo, cambiar una cuenta con más privilegios ni eliminar al último administrador.","sourceRevision":"be5972df7aac15631f5a84c1ba12f8cae2a695db1f3dec6707f1c38bd5031ceb","reviewed":true},
-      "pt": {"text":"Você não pode se restringir, alterar uma conta com privilégios superiores nem remover o último administrador.","sourceRevision":"be5972df7aac15631f5a84c1ba12f8cae2a695db1f3dec6707f1c38bd5031ceb","reviewed":true}
+      "pt": {"text":"Você não pode se restringir, alterar uma conta com privilégios superiores nem remover o último administrador.","sourceRevision":"be5972df7aac15631f5a84c1ba12f8cae2a695db1f3dec6707f1c38bd5031ceb","reviewed":true},
+      "ar": {"text":"لا يمكنك تقييد نفسك، أو تغيير حساب ذي صلاحيات أعلى، أو إزالة آخر مدير.","sourceRevision":"be5972df7aac15631f5a84c1ba12f8cae2a695db1f3dec6707f1c38bd5031ceb","reviewed":true}
     }
   },
   "admin.role.notFound": {
@@ -386,7 +411,8 @@
       "tr": {"text":"Rol bulunamadı.","sourceRevision":"353edc29458c218186a4614c326762a6c48beef6bd0bc9bf6cc92a35e64709a8","reviewed":true},
       "de": {"text":"Rolle nicht gefunden.","sourceRevision":"353edc29458c218186a4614c326762a6c48beef6bd0bc9bf6cc92a35e64709a8","reviewed":true},
       "es": {"text":"No se encontró el rol.","sourceRevision":"353edc29458c218186a4614c326762a6c48beef6bd0bc9bf6cc92a35e64709a8","reviewed":true},
-      "pt": {"text":"Função não encontrada.","sourceRevision":"353edc29458c218186a4614c326762a6c48beef6bd0bc9bf6cc92a35e64709a8","reviewed":true}
+      "pt": {"text":"Função não encontrada.","sourceRevision":"353edc29458c218186a4614c326762a6c48beef6bd0bc9bf6cc92a35e64709a8","reviewed":true},
+      "ar": {"text":"الدور غير موجود.","sourceRevision":"353edc29458c218186a4614c326762a6c48beef6bd0bc9bf6cc92a35e64709a8","reviewed":true}
     }
   },
   "admin.stats.fetchFailed": {
@@ -401,7 +427,8 @@
       "tr": {"text":"Yönetim istatistikleri yüklenemedi.","sourceRevision":"60e10a27f0ca841b423a03540ac457f80177ba3852c63ecd1fc80ed9aaf01be4","reviewed":true},
       "de": {"text":"Die Statistiken der Administration konnten nicht geladen werden.","sourceRevision":"60e10a27f0ca841b423a03540ac457f80177ba3852c63ecd1fc80ed9aaf01be4","reviewed":true},
       "es": {"text":"Error al cargar las estadísticas de administración.","sourceRevision":"60e10a27f0ca841b423a03540ac457f80177ba3852c63ecd1fc80ed9aaf01be4","reviewed":true},
-      "pt": {"text":"Falha ao carregar as estatísticas administrativas.","sourceRevision":"60e10a27f0ca841b423a03540ac457f80177ba3852c63ecd1fc80ed9aaf01be4","reviewed":true}
+      "pt": {"text":"Falha ao carregar as estatísticas administrativas.","sourceRevision":"60e10a27f0ca841b423a03540ac457f80177ba3852c63ecd1fc80ed9aaf01be4","reviewed":true},
+      "ar": {"text":"تعذر تحميل إحصاءات الإدارة.","sourceRevision":"60e10a27f0ca841b423a03540ac457f80177ba3852c63ecd1fc80ed9aaf01be4","reviewed":true}
     }
   },
   "admin.topic.categoryRequired": {
@@ -416,7 +443,8 @@
       "tr": {"text":"Bir konunun en az bir kategorisi olmalıdır.","sourceRevision":"46af866716a3af4e90b1691d5791bf5c220280f5b96242c9eca5573db3d550a3","reviewed":true},
       "de": {"text":"Ein Thema braucht mindestens eine Kategorie.","sourceRevision":"46af866716a3af4e90b1691d5791bf5c220280f5b96242c9eca5573db3d550a3","reviewed":true},
       "es": {"text":"Un tema debe tener al menos una categoría.","sourceRevision":"46af866716a3af4e90b1691d5791bf5c220280f5b96242c9eca5573db3d550a3","reviewed":true},
-      "pt": {"text":"Um tópico deve ter pelo menos uma categoria.","sourceRevision":"46af866716a3af4e90b1691d5791bf5c220280f5b96242c9eca5573db3d550a3","reviewed":true}
+      "pt": {"text":"Um tópico deve ter pelo menos uma categoria.","sourceRevision":"46af866716a3af4e90b1691d5791bf5c220280f5b96242c9eca5573db3d550a3","reviewed":true},
+      "ar": {"text":"يجب أن يكون للموضوع فئة واحدة على الأقل.","sourceRevision":"46af866716a3af4e90b1691d5791bf5c220280f5b96242c9eca5573db3d550a3","reviewed":true}
     }
   },
   "admin.topic.categoryTooMany": {
@@ -431,7 +459,8 @@
       "tr": {"text":"Bir konu en fazla üç kategoriye sahip olabilir.","sourceRevision":"6cc7b1afeb69c7d142caaf2187a7e9abcdbbe894e8782b5362d0505db1507b87","reviewed":true},
       "de": {"text":"Ein Thema kann höchstens drei Kategorien haben.","sourceRevision":"6cc7b1afeb69c7d142caaf2187a7e9abcdbbe894e8782b5362d0505db1507b87","reviewed":true},
       "es": {"text":"Un tema puede tener como máximo tres categorías.","sourceRevision":"6cc7b1afeb69c7d142caaf2187a7e9abcdbbe894e8782b5362d0505db1507b87","reviewed":true},
-      "pt": {"text":"Um tópico pode ter no máximo três categorias.","sourceRevision":"6cc7b1afeb69c7d142caaf2187a7e9abcdbbe894e8782b5362d0505db1507b87","reviewed":true}
+      "pt": {"text":"Um tópico pode ter no máximo três categorias.","sourceRevision":"6cc7b1afeb69c7d142caaf2187a7e9abcdbbe894e8782b5362d0505db1507b87","reviewed":true},
+      "ar": {"text":"يمكن أن يكون للموضوع ثلاث فئات كحد أقصى.","sourceRevision":"6cc7b1afeb69c7d142caaf2187a7e9abcdbbe894e8782b5362d0505db1507b87","reviewed":true}
     }
   },
   "admin.topic.deleteFailed": {
@@ -446,7 +475,8 @@
       "tr": {"text":"Konu silinemedi.","sourceRevision":"a392f106553072c62b064c8cae382ab039d3a126a79704fcc79261493aa55f75","reviewed":true},
       "de": {"text":"Das Thema konnte nicht gelöscht werden.","sourceRevision":"a392f106553072c62b064c8cae382ab039d3a126a79704fcc79261493aa55f75","reviewed":true},
       "es": {"text":"Error al eliminar el tema.","sourceRevision":"a392f106553072c62b064c8cae382ab039d3a126a79704fcc79261493aa55f75","reviewed":true},
-      "pt": {"text":"Falha ao excluir o tópico.","sourceRevision":"a392f106553072c62b064c8cae382ab039d3a126a79704fcc79261493aa55f75","reviewed":true}
+      "pt": {"text":"Falha ao excluir o tópico.","sourceRevision":"a392f106553072c62b064c8cae382ab039d3a126a79704fcc79261493aa55f75","reviewed":true},
+      "ar": {"text":"فشل حذف الموضوع.","sourceRevision":"a392f106553072c62b064c8cae382ab039d3a126a79704fcc79261493aa55f75","reviewed":true}
     }
   },
   "admin.user.targetFetchFailed": {
@@ -461,7 +491,8 @@
       "tr": {"text":"Hedef kullanıcı bulunamadı.","sourceRevision":"c8b092a09360e0aff7f51e9123f5c058a069609dbce8b9aa3c6da9e239e4cedb","reviewed":true},
       "de": {"text":"Der Zielbenutzer konnte nicht gefunden werden.","sourceRevision":"c8b092a09360e0aff7f51e9123f5c058a069609dbce8b9aa3c6da9e239e4cedb","reviewed":true},
       "es": {"text":"No se encontró el usuario de destino.","sourceRevision":"c8b092a09360e0aff7f51e9123f5c058a069609dbce8b9aa3c6da9e239e4cedb","reviewed":true},
-      "pt": {"text":"Não foi possível encontrar o usuário de destino.","sourceRevision":"c8b092a09360e0aff7f51e9123f5c058a069609dbce8b9aa3c6da9e239e4cedb","reviewed":true}
+      "pt": {"text":"Não foi possível encontrar o usuário de destino.","sourceRevision":"c8b092a09360e0aff7f51e9123f5c058a069609dbce8b9aa3c6da9e239e4cedb","reviewed":true},
+      "ar": {"text":"تعذر العثور على المستخدم المستهدف.","sourceRevision":"c8b092a09360e0aff7f51e9123f5c058a069609dbce8b9aa3c6da9e239e4cedb","reviewed":true}
     }
   },
   "attachment.conflict": {
@@ -476,7 +507,8 @@
       "tr": {"text":"İçerik değişti. Tekrar düzenlemeden önce sayfayı yenileyin.","sourceRevision":"cbf430e089875a9d49e06d9e2c7e574d50b60da76636f6e40116380df94be21a","reviewed":true},
       "de": {"text":"Der Inhalt wurde geändert. Lade die Seite neu, bevor du erneut bearbeitest.","sourceRevision":"cbf430e089875a9d49e06d9e2c7e574d50b60da76636f6e40116380df94be21a","reviewed":true},
       "es": {"text":"El contenido ha cambiado. Recarga la página antes de editar de nuevo.","sourceRevision":"cbf430e089875a9d49e06d9e2c7e574d50b60da76636f6e40116380df94be21a","reviewed":true},
-      "pt": {"text":"O conteúdo foi alterado. Recarregue a página antes de editar novamente.","sourceRevision":"cbf430e089875a9d49e06d9e2c7e574d50b60da76636f6e40116380df94be21a","reviewed":true}
+      "pt": {"text":"O conteúdo foi alterado. Recarregue a página antes de editar novamente.","sourceRevision":"cbf430e089875a9d49e06d9e2c7e574d50b60da76636f6e40116380df94be21a","reviewed":true},
+      "ar": {"text":"تغيّر المحتوى. أعد التحميل قبل التعديل مرة أخرى.","sourceRevision":"cbf430e089875a9d49e06d9e2c7e574d50b60da76636f6e40116380df94be21a","reviewed":true}
     }
   },
   "attachment.invalidFile": {
@@ -491,7 +523,8 @@
       "tr": {"text":"Desteklenmeyen dosya türü veya geçersiz dosya adı/içeriği.","sourceRevision":"9c882fe78378a6450e517edebe774201ddc74d1d292047d7f33be213f37e733a","reviewed":true},
       "de": {"text":"Dateityp nicht unterstützt oder Dateiname bzw. Inhalt ungültig.","sourceRevision":"9c882fe78378a6450e517edebe774201ddc74d1d292047d7f33be213f37e733a","reviewed":true},
       "es": {"text":"Tipo de archivo no admitido o nombre o contenido no válidos.","sourceRevision":"9c882fe78378a6450e517edebe774201ddc74d1d292047d7f33be213f37e733a","reviewed":true},
-      "pt": {"text":"Tipo de arquivo não suportado ou nome/conteúdo do arquivo inválido.","sourceRevision":"9c882fe78378a6450e517edebe774201ddc74d1d292047d7f33be213f37e733a","reviewed":true}
+      "pt": {"text":"Tipo de arquivo não suportado ou nome/conteúdo do arquivo inválido.","sourceRevision":"9c882fe78378a6450e517edebe774201ddc74d1d292047d7f33be213f37e733a","reviewed":true},
+      "ar": {"text":"نوع الملف غير مدعوم أو اسم الملف أو محتواه غير صالح.","sourceRevision":"9c882fe78378a6450e517edebe774201ddc74d1d292047d7f33be213f37e733a","reviewed":true}
     }
   },
   "attachment.invalidReference": {
@@ -506,7 +539,8 @@
       "tr": {"text":"Bir ek kullanılamıyor. Kaldırıp yeniden yükleyin.","sourceRevision":"6e616252086f10121c79f5bc466018b568fa8f9cb73ca73259ab9791f7e830fc","reviewed":true},
       "de": {"text":"Ein Anhang ist nicht verfügbar. Entferne ihn und lade ihn erneut hoch.","sourceRevision":"6e616252086f10121c79f5bc466018b568fa8f9cb73ca73259ab9791f7e830fc","reviewed":true},
       "es": {"text":"Un archivo adjunto no está disponible. Elimínalo y vuelve a subirlo.","sourceRevision":"6e616252086f10121c79f5bc466018b568fa8f9cb73ca73259ab9791f7e830fc","reviewed":true},
-      "pt": {"text":"Um anexo está indisponível. Remova-o e envie novamente.","sourceRevision":"6e616252086f10121c79f5bc466018b568fa8f9cb73ca73259ab9791f7e830fc","reviewed":true}
+      "pt": {"text":"Um anexo está indisponível. Remova-o e envie novamente.","sourceRevision":"6e616252086f10121c79f5bc466018b568fa8f9cb73ca73259ab9791f7e830fc","reviewed":true},
+      "ar": {"text":"المرفق غير متاح. احذفه وأعد رفعه.","sourceRevision":"6e616252086f10121c79f5bc466018b568fa8f9cb73ca73259ab9791f7e830fc","reviewed":true}
     }
   },
   "attachment.limit": {
@@ -521,7 +555,8 @@
       "tr": {"text":"Çok fazla ek var.","sourceRevision":"02222965141a6b70db52f4adb8593a2b3670555e8361a8a703ced45081ad80c3","reviewed":true},
       "de": {"text":"Zu viele Anhänge.","sourceRevision":"02222965141a6b70db52f4adb8593a2b3670555e8361a8a703ced45081ad80c3","reviewed":true},
       "es": {"text":"Demasiados archivos adjuntos.","sourceRevision":"02222965141a6b70db52f4adb8593a2b3670555e8361a8a703ced45081ad80c3","reviewed":true},
-      "pt": {"text":"Anexos demais.","sourceRevision":"02222965141a6b70db52f4adb8593a2b3670555e8361a8a703ced45081ad80c3","reviewed":true}
+      "pt": {"text":"Anexos demais.","sourceRevision":"02222965141a6b70db52f4adb8593a2b3670555e8361a8a703ced45081ad80c3","reviewed":true},
+      "ar": {"text":"عدد المرفقات كبير جداً.","sourceRevision":"02222965141a6b70db52f4adb8593a2b3670555e8361a8a703ced45081ad80c3","reviewed":true}
     }
   },
   "attachment.tooLarge": {
@@ -536,7 +571,8 @@
       "tr": {"text":"Dosya boş veya ek boyut sınırını aşıyor.","sourceRevision":"52f9cd5dc832c81cc47e69aad847de3a1d4fe6ceae52fb24841ea500a5a869ed","reviewed":true},
       "de": {"text":"Die Datei ist leer oder überschreitet die Größenbegrenzung für Anhänge.","sourceRevision":"52f9cd5dc832c81cc47e69aad847de3a1d4fe6ceae52fb24841ea500a5a869ed","reviewed":true},
       "es": {"text":"El archivo está vacío o supera el tamaño máximo de archivo adjunto.","sourceRevision":"52f9cd5dc832c81cc47e69aad847de3a1d4fe6ceae52fb24841ea500a5a869ed","reviewed":true},
-      "pt": {"text":"O arquivo está vazio ou excede o tamanho máximo de anexo.","sourceRevision":"52f9cd5dc832c81cc47e69aad847de3a1d4fe6ceae52fb24841ea500a5a869ed","reviewed":true}
+      "pt": {"text":"O arquivo está vazio ou excede o tamanho máximo de anexo.","sourceRevision":"52f9cd5dc832c81cc47e69aad847de3a1d4fe6ceae52fb24841ea500a5a869ed","reviewed":true},
+      "ar": {"text":"الملف فارغ أو يتجاوز حد حجم المرفقات.","sourceRevision":"52f9cd5dc832c81cc47e69aad847de3a1d4fe6ceae52fb24841ea500a5a869ed","reviewed":true}
     }
   },
   "auth.account.banned": {
@@ -551,7 +587,8 @@
       "tr": {"text":"Bu hesap yasaklanmış. {reason}","sourceRevision":"ee86aab2b8b9595294ff87f8c62e4ce8be6badb4fba45e16b85a0b912de9493a","reviewed":true},
       "de": {"text":"Dieses Konto ist gesperrt. {reason}","sourceRevision":"ee86aab2b8b9595294ff87f8c62e4ce8be6badb4fba45e16b85a0b912de9493a","reviewed":true},
       "es": {"text":"Esta cuenta está bloqueada. {reason}","sourceRevision":"ee86aab2b8b9595294ff87f8c62e4ce8be6badb4fba45e16b85a0b912de9493a","reviewed":true},
-      "pt": {"text":"Esta conta está banida. {reason}","sourceRevision":"ee86aab2b8b9595294ff87f8c62e4ce8be6badb4fba45e16b85a0b912de9493a","reviewed":true}
+      "pt": {"text":"Esta conta está banida. {reason}","sourceRevision":"ee86aab2b8b9595294ff87f8c62e4ce8be6badb4fba45e16b85a0b912de9493a","reviewed":true},
+      "ar": {"text":"هذا الحساب محظور. {reason}","sourceRevision":"ee86aab2b8b9595294ff87f8c62e4ce8be6badb4fba45e16b85a0b912de9493a","reviewed":true}
     }
   },
   "auth.account.frozen": {
@@ -566,7 +603,8 @@
       "tr": {"text":"Bu hesap askıya alınmıştır.","sourceRevision":"5bbe9df8795886ab9d6c59fd6f410b2771c333fdd6754c56bc3b57fc21c204fb","reviewed":true},
       "de": {"text":"Dieses Konto wurde vorübergehend gesperrt.","sourceRevision":"5bbe9df8795886ab9d6c59fd6f410b2771c333fdd6754c56bc3b57fc21c204fb","reviewed":true},
       "es": {"text":"Esta cuenta ha sido suspendida.","sourceRevision":"5bbe9df8795886ab9d6c59fd6f410b2771c333fdd6754c56bc3b57fc21c204fb","reviewed":true},
-      "pt": {"text":"Esta conta foi suspensa.","sourceRevision":"5bbe9df8795886ab9d6c59fd6f410b2771c333fdd6754c56bc3b57fc21c204fb","reviewed":true}
+      "pt": {"text":"Esta conta foi suspensa.","sourceRevision":"5bbe9df8795886ab9d6c59fd6f410b2771c333fdd6754c56bc3b57fc21c204fb","reviewed":true},
+      "ar": {"text":"تم إيقاف هذا الحساب.","sourceRevision":"5bbe9df8795886ab9d6c59fd6f410b2771c333fdd6754c56bc3b57fc21c204fb","reviewed":true}
     }
   },
   "auth.activation.alreadyVerified": {
@@ -581,7 +619,8 @@
       "tr": {"text":"Bu hesap zaten doğrulanmış.","sourceRevision":"6c61a95675d3379d4d4a6e7d16e78cc1f7bd87483683ef8064e0907a22e76ba1","reviewed":true},
       "de": {"text":"Dieses Konto ist bereits verifiziert.","sourceRevision":"6c61a95675d3379d4d4a6e7d16e78cc1f7bd87483683ef8064e0907a22e76ba1","reviewed":true},
       "es": {"text":"Esta cuenta ya está verificada.","sourceRevision":"6c61a95675d3379d4d4a6e7d16e78cc1f7bd87483683ef8064e0907a22e76ba1","reviewed":true},
-      "pt": {"text":"Esta conta já está verificada.","sourceRevision":"6c61a95675d3379d4d4a6e7d16e78cc1f7bd87483683ef8064e0907a22e76ba1","reviewed":true}
+      "pt": {"text":"Esta conta já está verificada.","sourceRevision":"6c61a95675d3379d4d4a6e7d16e78cc1f7bd87483683ef8064e0907a22e76ba1","reviewed":true},
+      "ar": {"text":"هذا الحساب موثّق بالفعل.","sourceRevision":"6c61a95675d3379d4d4a6e7d16e78cc1f7bd87483683ef8064e0907a22e76ba1","reviewed":true}
     }
   },
   "auth.activation.disabled": {
@@ -596,7 +635,8 @@
       "tr": {"text":"Bu sitede e-posta doğrulaması etkin değil.","sourceRevision":"3703153422222b619a71068b6760ca87a457111fda6ee5f19e02fc80c9475225","reviewed":true},
       "de": {"text":"Die E-Mail-Verifizierung ist auf dieser Website nicht aktiviert.","sourceRevision":"3703153422222b619a71068b6760ca87a457111fda6ee5f19e02fc80c9475225","reviewed":true},
       "es": {"text":"La verificación por correo no está activada en este sitio.","sourceRevision":"3703153422222b619a71068b6760ca87a457111fda6ee5f19e02fc80c9475225","reviewed":true},
-      "pt": {"text":"A verificação de e-mail não está ativada neste site.","sourceRevision":"3703153422222b619a71068b6760ca87a457111fda6ee5f19e02fc80c9475225","reviewed":true}
+      "pt": {"text":"A verificação de e-mail não está ativada neste site.","sourceRevision":"3703153422222b619a71068b6760ca87a457111fda6ee5f19e02fc80c9475225","reviewed":true},
+      "ar": {"text":"التحقق من البريد الإلكتروني غير مفعّل في هذا الموقع.","sourceRevision":"3703153422222b619a71068b6760ca87a457111fda6ee5f19e02fc80c9475225","reviewed":true}
     }
   },
   "auth.activation.resendCooldown": {
@@ -611,7 +651,8 @@
       "tr": {"text":"Çok fazla istek. {retryAfterSeconds} saniye sonra yeniden deneyin.","sourceRevision":"d7e061be81a565af07bdfdcd42db3cb25996e39be6d45f81f2583bc3bdf7fe2d","reviewed":true},
       "de": {"text":"Zu viele Anfragen. Versuche es in {retryAfterSeconds} Sekunden erneut.","sourceRevision":"d7e061be81a565af07bdfdcd42db3cb25996e39be6d45f81f2583bc3bdf7fe2d","reviewed":true},
       "es": {"text":"Demasiadas solicitudes. Inténtalo de nuevo en {retryAfterSeconds} segundos.","sourceRevision":"d7e061be81a565af07bdfdcd42db3cb25996e39be6d45f81f2583bc3bdf7fe2d","reviewed":true},
-      "pt": {"text":"Muitas requisições. Tente novamente em {retryAfterSeconds} segundos.","sourceRevision":"d7e061be81a565af07bdfdcd42db3cb25996e39be6d45f81f2583bc3bdf7fe2d","reviewed":true}
+      "pt": {"text":"Muitas requisições. Tente novamente em {retryAfterSeconds} segundos.","sourceRevision":"d7e061be81a565af07bdfdcd42db3cb25996e39be6d45f81f2583bc3bdf7fe2d","reviewed":true},
+      "ar": {"text":"طلبات كثيرة جداً. أعد المحاولة بعد {retryAfterSeconds} ثانية.","sourceRevision":"d7e061be81a565af07bdfdcd42db3cb25996e39be6d45f81f2583bc3bdf7fe2d","reviewed":true}
     }
   },
   "auth.activation.resendDaily": {
@@ -626,7 +667,8 @@
       "tr": {"text":"Günlük {limit} doğrulama e-postası sınırına ulaşıldı.","sourceRevision":"8a3d9684edd754c51958b76d1b597f3379d38de96dc426eabfc090cef2c2ea41","reviewed":true},
       "de": {"text":"Das tägliche Limit von {limit} Verifizierungs-E-Mails wurde erreicht.","sourceRevision":"8a3d9684edd754c51958b76d1b597f3379d38de96dc426eabfc090cef2c2ea41","reviewed":true},
       "es": {"text":"Se ha alcanzado el límite diario de {limit} correos de verificación.","sourceRevision":"8a3d9684edd754c51958b76d1b597f3379d38de96dc426eabfc090cef2c2ea41","reviewed":true},
-      "pt": {"text":"O limite diário de {limit} e-mails de verificação foi atingido.","sourceRevision":"8a3d9684edd754c51958b76d1b597f3379d38de96dc426eabfc090cef2c2ea41","reviewed":true}
+      "pt": {"text":"O limite diário de {limit} e-mails de verificação foi atingido.","sourceRevision":"8a3d9684edd754c51958b76d1b597f3379d38de96dc426eabfc090cef2c2ea41","reviewed":true},
+      "ar": {"text":"تم بلوغ الحد اليومي البالغ {limit} رسائل تحقق.","sourceRevision":"8a3d9684edd754c51958b76d1b597f3379d38de96dc426eabfc090cef2c2ea41","reviewed":true}
     }
   },
   "auth.activation.resendFailed": {
@@ -641,7 +683,8 @@
       "tr": {"text":"Doğrulama e-postası yeniden gönderilemedi.","sourceRevision":"5e53fa8ec597f254de891d5a1658f634002a03384f86dd9b67c02ff62e233bb1","reviewed":true},
       "de": {"text":"Die Verifizierungs-E-Mail konnte nicht erneut gesendet werden.","sourceRevision":"5e53fa8ec597f254de891d5a1658f634002a03384f86dd9b67c02ff62e233bb1","reviewed":true},
       "es": {"text":"Error al reenviar el correo de verificación.","sourceRevision":"5e53fa8ec597f254de891d5a1658f634002a03384f86dd9b67c02ff62e233bb1","reviewed":true},
-      "pt": {"text":"Falha ao reenviar o e-mail de verificação.","sourceRevision":"5e53fa8ec597f254de891d5a1658f634002a03384f86dd9b67c02ff62e233bb1","reviewed":true}
+      "pt": {"text":"Falha ao reenviar o e-mail de verificação.","sourceRevision":"5e53fa8ec597f254de891d5a1658f634002a03384f86dd9b67c02ff62e233bb1","reviewed":true},
+      "ar": {"text":"فشل إعادة إرسال رسالة التحقق.","sourceRevision":"5e53fa8ec597f254de891d5a1658f634002a03384f86dd9b67c02ff62e233bb1","reviewed":true}
     }
   },
   "auth.activation.resendSuccess": {
@@ -656,7 +699,8 @@
       "tr": {"text":"Doğrulama e-postası yeniden gönderildi.","sourceRevision":"39c732abe20ff047505bddef0c78ff3913d6cfd0f8256f4273d4e04a893c3da3","reviewed":true},
       "de": {"text":"Die Verifizierungs-E-Mail wurde erneut gesendet.","sourceRevision":"39c732abe20ff047505bddef0c78ff3913d6cfd0f8256f4273d4e04a893c3da3","reviewed":true},
       "es": {"text":"Correo de verificación reenviado.","sourceRevision":"39c732abe20ff047505bddef0c78ff3913d6cfd0f8256f4273d4e04a893c3da3","reviewed":true},
-      "pt": {"text":"E-mail de verificação reenviado.","sourceRevision":"39c732abe20ff047505bddef0c78ff3913d6cfd0f8256f4273d4e04a893c3da3","reviewed":true}
+      "pt": {"text":"E-mail de verificação reenviado.","sourceRevision":"39c732abe20ff047505bddef0c78ff3913d6cfd0f8256f4273d4e04a893c3da3","reviewed":true},
+      "ar": {"text":"أُعيد إرسال رسالة التحقق.","sourceRevision":"39c732abe20ff047505bddef0c78ff3913d6cfd0f8256f4273d4e04a893c3da3","reviewed":true}
     }
   },
   "auth.captcha.invalid": {
@@ -671,7 +715,8 @@
       "tr": {"text":"Doğrulama kodu yanlış veya süresi dolmuş.","sourceRevision":"620e5d128ea05f433ba995f15ec2e03d3b581869a2000c4e3b4c4537a4a3720b","reviewed":true},
       "de": {"text":"Der Bestätigungscode ist falsch oder abgelaufen.","sourceRevision":"620e5d128ea05f433ba995f15ec2e03d3b581869a2000c4e3b4c4537a4a3720b","reviewed":true},
       "es": {"text":"El código de verificación es incorrecto o ha caducado.","sourceRevision":"620e5d128ea05f433ba995f15ec2e03d3b581869a2000c4e3b4c4537a4a3720b","reviewed":true},
-      "pt": {"text":"O código de verificação está incorreto ou expirou.","sourceRevision":"620e5d128ea05f433ba995f15ec2e03d3b581869a2000c4e3b4c4537a4a3720b","reviewed":true}
+      "pt": {"text":"O código de verificação está incorreto ou expirou.","sourceRevision":"620e5d128ea05f433ba995f15ec2e03d3b581869a2000c4e3b4c4537a4a3720b","reviewed":true},
+      "ar": {"text":"رمز التحقق غير صحيح أو انتهت صلاحيته.","sourceRevision":"620e5d128ea05f433ba995f15ec2e03d3b581869a2000c4e3b4c4537a4a3720b","reviewed":true}
     }
   },
   "auth.credentials.invalid": {
@@ -686,7 +731,8 @@
       "tr": {"text":"Kullanıcı adı, e-posta adresi veya parola yanlış.","sourceRevision":"3b233e8f24ab791efe880c72abd4a3693d00d01f536e8c81befadabfc7301d68","reviewed":true},
       "de": {"text":"Benutzername, E-Mail-Adresse oder Passwort ist falsch.","sourceRevision":"3b233e8f24ab791efe880c72abd4a3693d00d01f536e8c81befadabfc7301d68","reviewed":true},
       "es": {"text":"El nombre de usuario, la dirección de correo o la contraseña son incorrectos.","sourceRevision":"3b233e8f24ab791efe880c72abd4a3693d00d01f536e8c81befadabfc7301d68","reviewed":true},
-      "pt": {"text":"O nome de usuário, o e-mail ou a senha está incorreto.","sourceRevision":"3b233e8f24ab791efe880c72abd4a3693d00d01f536e8c81befadabfc7301d68","reviewed":true}
+      "pt": {"text":"O nome de usuário, o e-mail ou a senha está incorreto.","sourceRevision":"3b233e8f24ab791efe880c72abd4a3693d00d01f536e8c81befadabfc7301d68","reviewed":true},
+      "ar": {"text":"اسم المستخدم أو البريد الإلكتروني أو كلمة المرور غير صحيح.","sourceRevision":"3b233e8f24ab791efe880c72abd4a3693d00d01f536e8c81befadabfc7301d68","reviewed":true}
     }
   },
   "auth.email.exists": {
@@ -701,7 +747,8 @@
       "tr": {"text":"Bu e-posta adresi zaten kullanılıyor.","sourceRevision":"f10f9b035add4efa04fac0cd5fbb3a7084de53673d5e81e3659902c2cd6db1c3","reviewed":true},
       "de": {"text":"Diese E-Mail-Adresse wird bereits verwendet.","sourceRevision":"f10f9b035add4efa04fac0cd5fbb3a7084de53673d5e81e3659902c2cd6db1c3","reviewed":true},
       "es": {"text":"Esta dirección de correo ya está en uso.","sourceRevision":"f10f9b035add4efa04fac0cd5fbb3a7084de53673d5e81e3659902c2cd6db1c3","reviewed":true},
-      "pt": {"text":"Este endereço de e-mail já está em uso.","sourceRevision":"f10f9b035add4efa04fac0cd5fbb3a7084de53673d5e81e3659902c2cd6db1c3","reviewed":true}
+      "pt": {"text":"Este endereço de e-mail já está em uso.","sourceRevision":"f10f9b035add4efa04fac0cd5fbb3a7084de53673d5e81e3659902c2cd6db1c3","reviewed":true},
+      "ar": {"text":"عنوان البريد الإلكتروني هذا مستخدم بالفعل.","sourceRevision":"f10f9b035add4efa04fac0cd5fbb3a7084de53673d5e81e3659902c2cd6db1c3","reviewed":true}
     }
   },
   "auth.email.unverified": {
@@ -716,7 +763,8 @@
       "tr": {"text":"Lütfen önce e-posta adresinizi doğrulayın.","sourceRevision":"e71279bed83ecf97cd0c307b171cd199046ac7f302a719313dafc8c30fadf0bb","reviewed":true},
       "de": {"text":"Bitte bestätige zuerst deine E-Mail-Adresse.","sourceRevision":"e71279bed83ecf97cd0c307b171cd199046ac7f302a719313dafc8c30fadf0bb","reviewed":true},
       "es": {"text":"Verifica primero tu dirección de correo.","sourceRevision":"e71279bed83ecf97cd0c307b171cd199046ac7f302a719313dafc8c30fadf0bb","reviewed":true},
-      "pt": {"text":"Verifique primeiro o seu endereço de e-mail.","sourceRevision":"e71279bed83ecf97cd0c307b171cd199046ac7f302a719313dafc8c30fadf0bb","reviewed":true}
+      "pt": {"text":"Verifique primeiro o seu endereço de e-mail.","sourceRevision":"e71279bed83ecf97cd0c307b171cd199046ac7f302a719313dafc8c30fadf0bb","reviewed":true},
+      "ar": {"text":"يرجى التحقق من عنوان بريدك الإلكتروني أولاً.","sourceRevision":"e71279bed83ecf97cd0c307b171cd199046ac7f302a719313dafc8c30fadf0bb","reviewed":true}
     }
   },
   "auth.emailDomain.invalid": {
@@ -731,7 +779,8 @@
       "tr": {"text":"E-posta adresi geçersiz.","sourceRevision":"4a995aaf89d46a635535d24a3dcff7c3f2a55a0a7286d3fecaab5d5c7cb0790e","reviewed":true},
       "de": {"text":"Die E-Mail-Adresse ist ungültig.","sourceRevision":"4a995aaf89d46a635535d24a3dcff7c3f2a55a0a7286d3fecaab5d5c7cb0790e","reviewed":true},
       "es": {"text":"La dirección de correo no es válida.","sourceRevision":"4a995aaf89d46a635535d24a3dcff7c3f2a55a0a7286d3fecaab5d5c7cb0790e","reviewed":true},
-      "pt": {"text":"O endereço de e-mail é inválido.","sourceRevision":"4a995aaf89d46a635535d24a3dcff7c3f2a55a0a7286d3fecaab5d5c7cb0790e","reviewed":true}
+      "pt": {"text":"O endereço de e-mail é inválido.","sourceRevision":"4a995aaf89d46a635535d24a3dcff7c3f2a55a0a7286d3fecaab5d5c7cb0790e","reviewed":true},
+      "ar": {"text":"عنوان البريد الإلكتروني غير صالح.","sourceRevision":"4a995aaf89d46a635535d24a3dcff7c3f2a55a0a7286d3fecaab5d5c7cb0790e","reviewed":true}
     }
   },
   "auth.emailDomain.notAllowed": {
@@ -746,7 +795,8 @@
       "tr": {"text":"Bu e-posta alan adına izin verilmiyor.","sourceRevision":"a22ee8e0e55232055998fac4023636f21c4562b1da24e9fc498464b8015cc606","reviewed":true},
       "de": {"text":"Diese E-Mail-Domain ist nicht erlaubt.","sourceRevision":"a22ee8e0e55232055998fac4023636f21c4562b1da24e9fc498464b8015cc606","reviewed":true},
       "es": {"text":"Este dominio de correo no está permitido.","sourceRevision":"a22ee8e0e55232055998fac4023636f21c4562b1da24e9fc498464b8015cc606","reviewed":true},
-      "pt": {"text":"Este domínio de e-mail não é permitido.","sourceRevision":"a22ee8e0e55232055998fac4023636f21c4562b1da24e9fc498464b8015cc606","reviewed":true}
+      "pt": {"text":"Este domínio de e-mail não é permitido.","sourceRevision":"a22ee8e0e55232055998fac4023636f21c4562b1da24e9fc498464b8015cc606","reviewed":true},
+      "ar": {"text":"نطاق البريد الإلكتروني هذا غير مسموح به.","sourceRevision":"a22ee8e0e55232055998fac4023636f21c4562b1da24e9fc498464b8015cc606","reviewed":true}
     }
   },
   "auth.invitation.invalid": {
@@ -761,7 +811,8 @@
       "tr": {"text":"Davet kodu geçersiz, süresi dolmuş, iptal edilmiş veya zaten kullanılmış.","sourceRevision":"fb32ddf291703df0a760f74d22e0f3b489ff12faa0f32ea1cf6de96272c448d2","reviewed":true},
       "de": {"text":"Der Einladungscode ist ungültig, abgelaufen, widerrufen oder bereits aufgebraucht.","sourceRevision":"fb32ddf291703df0a760f74d22e0f3b489ff12faa0f32ea1cf6de96272c448d2","reviewed":true},
       "es": {"text":"El código de invitación no es válido, ha caducado, ha sido revocado o ya se ha usado.","sourceRevision":"fb32ddf291703df0a760f74d22e0f3b489ff12faa0f32ea1cf6de96272c448d2","reviewed":true},
-      "pt": {"text":"O código de convite é inválido, expirou, foi revogado ou já foi usado.","sourceRevision":"fb32ddf291703df0a760f74d22e0f3b489ff12faa0f32ea1cf6de96272c448d2","reviewed":true}
+      "pt": {"text":"O código de convite é inválido, expirou, foi revogado ou já foi usado.","sourceRevision":"fb32ddf291703df0a760f74d22e0f3b489ff12faa0f32ea1cf6de96272c448d2","reviewed":true},
+      "ar": {"text":"رمز الدعوة غير صالح أو منتهٍ أو مسحوب أو مستخدم بالفعل.","sourceRevision":"fb32ddf291703df0a760f74d22e0f3b489ff12faa0f32ea1cf6de96272c448d2","reviewed":true}
     }
   },
   "auth.invitation.required": {
@@ -776,7 +827,8 @@
       "tr": {"text":"Bu site kayıt için bir davet kodu gerektiriyor.","sourceRevision":"41c3c406846d41358be85366185e4f25c4d2643ad3705c0c5cafab75b13eba8e","reviewed":true},
       "de": {"text":"Für die Registrierung auf dieser Website ist ein Einladungscode erforderlich.","sourceRevision":"41c3c406846d41358be85366185e4f25c4d2643ad3705c0c5cafab75b13eba8e","reviewed":true},
       "es": {"text":"Este sitio requiere un código de invitación para registrarse.","sourceRevision":"41c3c406846d41358be85366185e4f25c4d2643ad3705c0c5cafab75b13eba8e","reviewed":true},
-      "pt": {"text":"Este site exige um código de convite para o cadastro.","sourceRevision":"41c3c406846d41358be85366185e4f25c4d2643ad3705c0c5cafab75b13eba8e","reviewed":true}
+      "pt": {"text":"Este site exige um código de convite para o cadastro.","sourceRevision":"41c3c406846d41358be85366185e4f25c4d2643ad3705c0c5cafab75b13eba8e","reviewed":true},
+      "ar": {"text":"يتطلب هذا الموقع رمز دعوة للتسجيل.","sourceRevision":"41c3c406846d41358be85366185e4f25c4d2643ad3705c0c5cafab75b13eba8e","reviewed":true}
     }
   },
   "auth.login.failed": {
@@ -791,7 +843,8 @@
       "tr": {"text":"Giriş başarısız. Lütfen daha sonra tekrar deneyin.","sourceRevision":"3f3b44c2b08ba1fdccd4dccae3e9d60e0cd608ff9dab2edac1dee8ed75fd0b1d","reviewed":true},
       "de": {"text":"Anmeldung fehlgeschlagen. Bitte versuche es später erneut.","sourceRevision":"3f3b44c2b08ba1fdccd4dccae3e9d60e0cd608ff9dab2edac1dee8ed75fd0b1d","reviewed":true},
       "es": {"text":"Error al iniciar sesión. Inténtalo de nuevo más tarde.","sourceRevision":"3f3b44c2b08ba1fdccd4dccae3e9d60e0cd608ff9dab2edac1dee8ed75fd0b1d","reviewed":true},
-      "pt": {"text":"Falha no login. Tente novamente mais tarde.","sourceRevision":"3f3b44c2b08ba1fdccd4dccae3e9d60e0cd608ff9dab2edac1dee8ed75fd0b1d","reviewed":true}
+      "pt": {"text":"Falha no login. Tente novamente mais tarde.","sourceRevision":"3f3b44c2b08ba1fdccd4dccae3e9d60e0cd608ff9dab2edac1dee8ed75fd0b1d","reviewed":true},
+      "ar": {"text":"فشل تسجيل الدخول. حاول مرة أخرى لاحقاً.","sourceRevision":"3f3b44c2b08ba1fdccd4dccae3e9d60e0cd608ff9dab2edac1dee8ed75fd0b1d","reviewed":true}
     }
   },
   "auth.login.invalidRequest": {
@@ -806,7 +859,8 @@
       "tr": {"text":"Giriş isteğinin süresi doldu. Sayfayı yenileyip tekrar deneyin.","sourceRevision":"3a3057bb12a3a6b0f18b175d2dd95d9c3fb1bf25f45d86be9c385d61e77e5de5","reviewed":true},
       "de": {"text":"Die Anmeldeanfrage ist abgelaufen. Lade die Seite neu und versuche es erneut.","sourceRevision":"3a3057bb12a3a6b0f18b175d2dd95d9c3fb1bf25f45d86be9c385d61e77e5de5","reviewed":true},
       "es": {"text":"La solicitud de inicio de sesión ha caducado. Actualiza la página e inténtalo de nuevo.","sourceRevision":"3a3057bb12a3a6b0f18b175d2dd95d9c3fb1bf25f45d86be9c385d61e77e5de5","reviewed":true},
-      "pt": {"text":"A requisição de login expirou. Atualize a página e tente novamente.","sourceRevision":"3a3057bb12a3a6b0f18b175d2dd95d9c3fb1bf25f45d86be9c385d61e77e5de5","reviewed":true}
+      "pt": {"text":"A requisição de login expirou. Atualize a página e tente novamente.","sourceRevision":"3a3057bb12a3a6b0f18b175d2dd95d9c3fb1bf25f45d86be9c385d61e77e5de5","reviewed":true},
+      "ar": {"text":"انتهت صلاحية طلب تسجيل الدخول. حدّث الصفحة وأعد المحاولة.","sourceRevision":"3a3057bb12a3a6b0f18b175d2dd95d9c3fb1bf25f45d86be9c385d61e77e5de5","reviewed":true}
     }
   },
   "auth.login.rateLimited": {
@@ -821,7 +875,8 @@
       "tr": {"text":"Çok fazla istek. Lütfen daha sonra tekrar deneyin.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true},
       "de": {"text":"Zu viele Anfragen. Bitte versuche es später erneut.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true},
       "es": {"text":"Demasiadas solicitudes. Inténtalo de nuevo más tarde.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true},
-      "pt": {"text":"Muitas requisições. Tente novamente mais tarde.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true}
+      "pt": {"text":"Muitas requisições. Tente novamente mais tarde.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true},
+      "ar": {"text":"طلبات كثيرة جداً. يرجى المحاولة لاحقاً.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true}
     }
   },
   "auth.login.success": {
@@ -836,7 +891,8 @@
       "tr": {"text":"Giriş başarılı.","sourceRevision":"bd155b9566eb2dfd3ed6461c33f28a9686ec6133c58d9eed5da015e3f296976a","reviewed":true},
       "de": {"text":"Erfolgreich angemeldet.","sourceRevision":"bd155b9566eb2dfd3ed6461c33f28a9686ec6133c58d9eed5da015e3f296976a","reviewed":true},
       "es": {"text":"Inicio de sesión correcto.","sourceRevision":"bd155b9566eb2dfd3ed6461c33f28a9686ec6133c58d9eed5da015e3f296976a","reviewed":true},
-      "pt": {"text":"Login realizado com sucesso.","sourceRevision":"bd155b9566eb2dfd3ed6461c33f28a9686ec6133c58d9eed5da015e3f296976a","reviewed":true}
+      "pt": {"text":"Login realizado com sucesso.","sourceRevision":"bd155b9566eb2dfd3ed6461c33f28a9686ec6133c58d9eed5da015e3f296976a","reviewed":true},
+      "ar": {"text":"تم تسجيل الدخول بنجاح.","sourceRevision":"bd155b9566eb2dfd3ed6461c33f28a9686ec6133c58d9eed5da015e3f296976a","reviewed":true}
     }
   },
   "auth.password.invalidFormat": {
@@ -851,7 +907,8 @@
       "tr": {"text":"Parola biçimi geçersiz.","sourceRevision":"a602a402a5d607853917f8f2a4aaba6d9b1814908830fedca037cce280558883","reviewed":true},
       "de": {"text":"Das Passwortformat ist ungültig.","sourceRevision":"a602a402a5d607853917f8f2a4aaba6d9b1814908830fedca037cce280558883","reviewed":true},
       "es": {"text":"El formato de la contraseña no es válido.","sourceRevision":"a602a402a5d607853917f8f2a4aaba6d9b1814908830fedca037cce280558883","reviewed":true},
-      "pt": {"text":"O formato da senha é inválido.","sourceRevision":"a602a402a5d607853917f8f2a4aaba6d9b1814908830fedca037cce280558883","reviewed":true}
+      "pt": {"text":"O formato da senha é inválido.","sourceRevision":"a602a402a5d607853917f8f2a4aaba6d9b1814908830fedca037cce280558883","reviewed":true},
+      "ar": {"text":"تنسيق كلمة المرور غير صالح.","sourceRevision":"a602a402a5d607853917f8f2a4aaba6d9b1814908830fedca037cce280558883","reviewed":true}
     }
   },
   "auth.password.needsLetterNumber": {
@@ -866,7 +923,8 @@
       "tr": {"text":"Parola hem harf hem rakam içermelidir.","sourceRevision":"5a63de0a38a80124293438279687d90f93317b12ecdc110a9adb4a6fe083a467","reviewed":true},
       "de": {"text":"Das Passwort muss sowohl Buchstaben als auch Zahlen enthalten.","sourceRevision":"5a63de0a38a80124293438279687d90f93317b12ecdc110a9adb4a6fe083a467","reviewed":true},
       "es": {"text":"La contraseña debe contener letras y números.","sourceRevision":"5a63de0a38a80124293438279687d90f93317b12ecdc110a9adb4a6fe083a467","reviewed":true},
-      "pt": {"text":"A senha deve conter letras e números.","sourceRevision":"5a63de0a38a80124293438279687d90f93317b12ecdc110a9adb4a6fe083a467","reviewed":true}
+      "pt": {"text":"A senha deve conter letras e números.","sourceRevision":"5a63de0a38a80124293438279687d90f93317b12ecdc110a9adb4a6fe083a467","reviewed":true},
+      "ar": {"text":"يجب أن تحتوي كلمة المرور على أحرف وأرقام معاً.","sourceRevision":"5a63de0a38a80124293438279687d90f93317b12ecdc110a9adb4a6fe083a467","reviewed":true}
     }
   },
   "auth.password.oldInvalid": {
@@ -881,7 +939,8 @@
       "tr": {"text":"Mevcut parola yanlış.","sourceRevision":"380fd21a6438b11559d62808851599678816d011583744ac4708305d8c096b6b","reviewed":true},
       "de": {"text":"Das aktuelle Passwort ist falsch.","sourceRevision":"380fd21a6438b11559d62808851599678816d011583744ac4708305d8c096b6b","reviewed":true},
       "es": {"text":"La contraseña actual es incorrecta.","sourceRevision":"380fd21a6438b11559d62808851599678816d011583744ac4708305d8c096b6b","reviewed":true},
-      "pt": {"text":"A senha atual está incorreta.","sourceRevision":"380fd21a6438b11559d62808851599678816d011583744ac4708305d8c096b6b","reviewed":true}
+      "pt": {"text":"A senha atual está incorreta.","sourceRevision":"380fd21a6438b11559d62808851599678816d011583744ac4708305d8c096b6b","reviewed":true},
+      "ar": {"text":"كلمة المرور الحالية غير صحيحة.","sourceRevision":"380fd21a6438b11559d62808851599678816d011583744ac4708305d8c096b6b","reviewed":true}
     }
   },
   "auth.password.tooLong": {
@@ -896,7 +955,8 @@
       "tr": {"text":"Parola çok uzun.","sourceRevision":"9dcef5668bb980861eedb3f8319656ffb2e1b327b6fc6284d1d730175ea87a69","reviewed":true},
       "de": {"text":"Das Passwort ist zu lang.","sourceRevision":"9dcef5668bb980861eedb3f8319656ffb2e1b327b6fc6284d1d730175ea87a69","reviewed":true},
       "es": {"text":"La contraseña es demasiado larga.","sourceRevision":"9dcef5668bb980861eedb3f8319656ffb2e1b327b6fc6284d1d730175ea87a69","reviewed":true},
-      "pt": {"text":"A senha é muito longa.","sourceRevision":"9dcef5668bb980861eedb3f8319656ffb2e1b327b6fc6284d1d730175ea87a69","reviewed":true}
+      "pt": {"text":"A senha é muito longa.","sourceRevision":"9dcef5668bb980861eedb3f8319656ffb2e1b327b6fc6284d1d730175ea87a69","reviewed":true},
+      "ar": {"text":"كلمة المرور طويلة جداً.","sourceRevision":"9dcef5668bb980861eedb3f8319656ffb2e1b327b6fc6284d1d730175ea87a69","reviewed":true}
     }
   },
   "auth.password.tooShort": {
@@ -911,7 +971,8 @@
       "tr": {"text":"Parola en az {minLength} karakter olmalıdır.","sourceRevision":"8f7fe7fae6b7363ed99501ad6828f2a168f53205a466cec19ba02a5ae52bec20","reviewed":true},
       "de": {"text":"Das Passwort muss mindestens {minLength} Zeichen lang sein.","sourceRevision":"8f7fe7fae6b7363ed99501ad6828f2a168f53205a466cec19ba02a5ae52bec20","reviewed":true},
       "es": {"text":"La contraseña debe tener al menos {minLength} caracteres.","sourceRevision":"8f7fe7fae6b7363ed99501ad6828f2a168f53205a466cec19ba02a5ae52bec20","reviewed":true},
-      "pt": {"text":"A senha deve ter pelo menos {minLength} caracteres.","sourceRevision":"8f7fe7fae6b7363ed99501ad6828f2a168f53205a466cec19ba02a5ae52bec20","reviewed":true}
+      "pt": {"text":"A senha deve ter pelo menos {minLength} caracteres.","sourceRevision":"8f7fe7fae6b7363ed99501ad6828f2a168f53205a466cec19ba02a5ae52bec20","reviewed":true},
+      "ar": {"text":"يجب ألا تقل كلمة المرور عن {minLength} أحرف.","sourceRevision":"8f7fe7fae6b7363ed99501ad6828f2a168f53205a466cec19ba02a5ae52bec20","reviewed":true}
     }
   },
   "auth.password.updateFailed": {
@@ -926,7 +987,8 @@
       "tr": {"text":"Parola güncellenemedi.","sourceRevision":"959419db372a5054a9cc16cb08e01b063d09b444a18c0ac3a80404808d6a3cf3","reviewed":true},
       "de": {"text":"Das Passwort konnte nicht geändert werden.","sourceRevision":"959419db372a5054a9cc16cb08e01b063d09b444a18c0ac3a80404808d6a3cf3","reviewed":true},
       "es": {"text":"Error al actualizar la contraseña.","sourceRevision":"959419db372a5054a9cc16cb08e01b063d09b444a18c0ac3a80404808d6a3cf3","reviewed":true},
-      "pt": {"text":"Falha ao atualizar a senha.","sourceRevision":"959419db372a5054a9cc16cb08e01b063d09b444a18c0ac3a80404808d6a3cf3","reviewed":true}
+      "pt": {"text":"Falha ao atualizar a senha.","sourceRevision":"959419db372a5054a9cc16cb08e01b063d09b444a18c0ac3a80404808d6a3cf3","reviewed":true},
+      "ar": {"text":"فشل تحديث كلمة المرور.","sourceRevision":"959419db372a5054a9cc16cb08e01b063d09b444a18c0ac3a80404808d6a3cf3","reviewed":true}
     }
   },
   "auth.password.updateSuccess": {
@@ -941,7 +1003,8 @@
       "tr": {"text":"Parola güncellendi.","sourceRevision":"aed519caa65513e092a006d85d1b421ca425e1706d7247bbe5a2edcbd1a637c5","reviewed":true},
       "de": {"text":"Passwort aktualisiert.","sourceRevision":"aed519caa65513e092a006d85d1b421ca425e1706d7247bbe5a2edcbd1a637c5","reviewed":true},
       "es": {"text":"Contraseña actualizada.","sourceRevision":"aed519caa65513e092a006d85d1b421ca425e1706d7247bbe5a2edcbd1a637c5","reviewed":true},
-      "pt": {"text":"Senha atualizada.","sourceRevision":"aed519caa65513e092a006d85d1b421ca425e1706d7247bbe5a2edcbd1a637c5","reviewed":true}
+      "pt": {"text":"Senha atualizada.","sourceRevision":"aed519caa65513e092a006d85d1b421ca425e1706d7247bbe5a2edcbd1a637c5","reviewed":true},
+      "ar": {"text":"تم تحديث كلمة المرور.","sourceRevision":"aed519caa65513e092a006d85d1b421ca425e1706d7247bbe5a2edcbd1a637c5","reviewed":true}
     }
   },
   "auth.passwordReset.failed": {
@@ -956,7 +1019,8 @@
       "tr": {"text":"Parola sıfırlanamadı.","sourceRevision":"2a40efe4e60b5be0bb910abc252735beee0bb5c00ac658062d66f3ae547001fb","reviewed":true},
       "de": {"text":"Das Passwort konnte nicht zurückgesetzt werden.","sourceRevision":"2a40efe4e60b5be0bb910abc252735beee0bb5c00ac658062d66f3ae547001fb","reviewed":true},
       "es": {"text":"Error al restablecer la contraseña.","sourceRevision":"2a40efe4e60b5be0bb910abc252735beee0bb5c00ac658062d66f3ae547001fb","reviewed":true},
-      "pt": {"text":"Falha ao redefinir a senha.","sourceRevision":"2a40efe4e60b5be0bb910abc252735beee0bb5c00ac658062d66f3ae547001fb","reviewed":true}
+      "pt": {"text":"Falha ao redefinir a senha.","sourceRevision":"2a40efe4e60b5be0bb910abc252735beee0bb5c00ac658062d66f3ae547001fb","reviewed":true},
+      "ar": {"text":"فشلت إعادة تعيين كلمة المرور.","sourceRevision":"2a40efe4e60b5be0bb910abc252735beee0bb5c00ac658062d66f3ae547001fb","reviewed":true}
     }
   },
   "auth.passwordReset.mailFailed": {
@@ -971,7 +1035,8 @@
       "tr": {"text":"Parola sıfırlama e-postası gönderilemedi.","sourceRevision":"c42869cda77457e1162d1f39a54af08486e540efaaee472b98327386d4f64dcb","reviewed":true},
       "de": {"text":"Die E-Mail zum Zurücksetzen des Passworts konnte nicht gesendet werden.","sourceRevision":"c42869cda77457e1162d1f39a54af08486e540efaaee472b98327386d4f64dcb","reviewed":true},
       "es": {"text":"Error al enviar el correo para restablecer la contraseña.","sourceRevision":"c42869cda77457e1162d1f39a54af08486e540efaaee472b98327386d4f64dcb","reviewed":true},
-      "pt": {"text":"Falha ao enviar o e-mail de redefinição de senha.","sourceRevision":"c42869cda77457e1162d1f39a54af08486e540efaaee472b98327386d4f64dcb","reviewed":true}
+      "pt": {"text":"Falha ao enviar o e-mail de redefinição de senha.","sourceRevision":"c42869cda77457e1162d1f39a54af08486e540efaaee472b98327386d4f64dcb","reviewed":true},
+      "ar": {"text":"فشل إرسال بريد إعادة تعيين كلمة المرور.","sourceRevision":"c42869cda77457e1162d1f39a54af08486e540efaaee472b98327386d4f64dcb","reviewed":true}
     }
   },
   "auth.passwordReset.mailQueued": {
@@ -986,7 +1051,8 @@
       "tr": {"text":"E-posta adresi kayıtlıysa parola sıfırlama e-postası alacaksınız.","sourceRevision":"8d71f99a143e3ba787c5139b1b4790d82efa06b11c2aa4f32b835f9d95629c19","reviewed":true},
       "de": {"text":"Wenn die E-Mail-Adresse registriert ist, erhältst du eine E-Mail zum Zurücksetzen des Passworts.","sourceRevision":"8d71f99a143e3ba787c5139b1b4790d82efa06b11c2aa4f32b835f9d95629c19","reviewed":true},
       "es": {"text":"Si la dirección de correo está registrada, recibirás un correo para restablecer la contraseña.","sourceRevision":"8d71f99a143e3ba787c5139b1b4790d82efa06b11c2aa4f32b835f9d95629c19","reviewed":true},
-      "pt": {"text":"Se o endereço de e-mail estiver cadastrado, você receberá um e-mail para redefinir a senha.","sourceRevision":"8d71f99a143e3ba787c5139b1b4790d82efa06b11c2aa4f32b835f9d95629c19","reviewed":true}
+      "pt": {"text":"Se o endereço de e-mail estiver cadastrado, você receberá um e-mail para redefinir a senha.","sourceRevision":"8d71f99a143e3ba787c5139b1b4790d82efa06b11c2aa4f32b835f9d95629c19","reviewed":true},
+      "ar": {"text":"إذا كان عنوان البريد الإلكتروني مسجلاً، فستتلقى رسالة لإعادة تعيين كلمة المرور.","sourceRevision":"8d71f99a143e3ba787c5139b1b4790d82efa06b11c2aa4f32b835f9d95629c19","reviewed":true}
     }
   },
   "auth.passwordReset.success": {
@@ -1001,7 +1067,8 @@
       "tr": {"text":"Parola başarıyla sıfırlandı.","sourceRevision":"6034e6528c6a108b38a1faf822c621d2bba2b4d9fb00f41cff02a71179964b39","reviewed":true},
       "de": {"text":"Passwort erfolgreich zurückgesetzt.","sourceRevision":"6034e6528c6a108b38a1faf822c621d2bba2b4d9fb00f41cff02a71179964b39","reviewed":true},
       "es": {"text":"Contraseña restablecida correctamente.","sourceRevision":"6034e6528c6a108b38a1faf822c621d2bba2b4d9fb00f41cff02a71179964b39","reviewed":true},
-      "pt": {"text":"Senha redefinida com sucesso.","sourceRevision":"6034e6528c6a108b38a1faf822c621d2bba2b4d9fb00f41cff02a71179964b39","reviewed":true}
+      "pt": {"text":"Senha redefinida com sucesso.","sourceRevision":"6034e6528c6a108b38a1faf822c621d2bba2b4d9fb00f41cff02a71179964b39","reviewed":true},
+      "ar": {"text":"تمت إعادة تعيين كلمة المرور بنجاح.","sourceRevision":"6034e6528c6a108b38a1faf822c621d2bba2b4d9fb00f41cff02a71179964b39","reviewed":true}
     }
   },
   "auth.passwordReset.tokenFailed": {
@@ -1016,7 +1083,8 @@
       "tr": {"text":"Parola sıfırlama bağlantısı oluşturulamadı.","sourceRevision":"bdad8c77f04005a0cdc3f7d0494a2ba0e731fc962c1285fdd3da48c0199a1122","reviewed":true},
       "de": {"text":"Der Link zum Zurücksetzen des Passworts konnte nicht erstellt werden.","sourceRevision":"bdad8c77f04005a0cdc3f7d0494a2ba0e731fc962c1285fdd3da48c0199a1122","reviewed":true},
       "es": {"text":"Error al crear el enlace para restablecer la contraseña.","sourceRevision":"bdad8c77f04005a0cdc3f7d0494a2ba0e731fc962c1285fdd3da48c0199a1122","reviewed":true},
-      "pt": {"text":"Falha ao criar o link de redefinição de senha.","sourceRevision":"bdad8c77f04005a0cdc3f7d0494a2ba0e731fc962c1285fdd3da48c0199a1122","reviewed":true}
+      "pt": {"text":"Falha ao criar o link de redefinição de senha.","sourceRevision":"bdad8c77f04005a0cdc3f7d0494a2ba0e731fc962c1285fdd3da48c0199a1122","reviewed":true},
+      "ar": {"text":"فشل إنشاء رابط إعادة تعيين كلمة المرور.","sourceRevision":"bdad8c77f04005a0cdc3f7d0494a2ba0e731fc962c1285fdd3da48c0199a1122","reviewed":true}
     }
   },
   "auth.passwordReset.tokenInvalid": {
@@ -1031,7 +1099,8 @@
       "tr": {"text":"Parola sıfırlama bağlantısı geçersiz veya süresi dolmuş.","sourceRevision":"849dd67e4b9942d336dca8e781aa8e39291470ff8b328d7fc51f315c6d6bc0d3","reviewed":true},
       "de": {"text":"Der Link zum Zurücksetzen des Passworts ist ungültig oder abgelaufen.","sourceRevision":"849dd67e4b9942d336dca8e781aa8e39291470ff8b328d7fc51f315c6d6bc0d3","reviewed":true},
       "es": {"text":"El enlace para restablecer la contraseña no es válido o ha caducado.","sourceRevision":"849dd67e4b9942d336dca8e781aa8e39291470ff8b328d7fc51f315c6d6bc0d3","reviewed":true},
-      "pt": {"text":"O link de redefinição de senha é inválido ou expirou.","sourceRevision":"849dd67e4b9942d336dca8e781aa8e39291470ff8b328d7fc51f315c6d6bc0d3","reviewed":true}
+      "pt": {"text":"O link de redefinição de senha é inválido ou expirou.","sourceRevision":"849dd67e4b9942d336dca8e781aa8e39291470ff8b328d7fc51f315c6d6bc0d3","reviewed":true},
+      "ar": {"text":"رابط إعادة تعيين كلمة المرور غير صالح أو منتهٍ.","sourceRevision":"849dd67e4b9942d336dca8e781aa8e39291470ff8b328d7fc51f315c6d6bc0d3","reviewed":true}
     }
   },
   "auth.register.emailVerify": {
@@ -1046,7 +1115,8 @@
       "tr": {"text":"Kayıt başarılı. Lütfen e-posta adresinizi doğrulayın.","sourceRevision":"872fa75cbfe849f5daa98336a49b71b8a6cb1a7ec5b115907e7f4ca97efc8153","reviewed":true},
       "de": {"text":"Registrierung erfolgreich. Bitte prüfe deine E-Mails und bestätige deine E-Mail-Adresse.","sourceRevision":"872fa75cbfe849f5daa98336a49b71b8a6cb1a7ec5b115907e7f4ca97efc8153","reviewed":true},
       "es": {"text":"Registro completado. Verifica tu dirección de correo.","sourceRevision":"872fa75cbfe849f5daa98336a49b71b8a6cb1a7ec5b115907e7f4ca97efc8153","reviewed":true},
-      "pt": {"text":"Cadastro realizado. Verifique o seu endereço de e-mail.","sourceRevision":"872fa75cbfe849f5daa98336a49b71b8a6cb1a7ec5b115907e7f4ca97efc8153","reviewed":true}
+      "pt": {"text":"Cadastro realizado. Verifique o seu endereço de e-mail.","sourceRevision":"872fa75cbfe849f5daa98336a49b71b8a6cb1a7ec5b115907e7f4ca97efc8153","reviewed":true},
+      "ar": {"text":"تم التسجيل بنجاح. يرجى التحقق من عنوان بريدك الإلكتروني.","sourceRevision":"872fa75cbfe849f5daa98336a49b71b8a6cb1a7ec5b115907e7f4ca97efc8153","reviewed":true}
     }
   },
   "auth.register.failed": {
@@ -1061,7 +1131,8 @@
       "tr": {"text":"Kayıt başarısız. Lütfen daha sonra tekrar deneyin.","sourceRevision":"e08ade23ba77a9a8ee074a76f8e559a4e1024d887116c54c9eba91899882166e","reviewed":true},
       "de": {"text":"Registrierung fehlgeschlagen. Bitte versuche es später erneut.","sourceRevision":"e08ade23ba77a9a8ee074a76f8e559a4e1024d887116c54c9eba91899882166e","reviewed":true},
       "es": {"text":"Error en el registro. Inténtalo de nuevo más tarde.","sourceRevision":"e08ade23ba77a9a8ee074a76f8e559a4e1024d887116c54c9eba91899882166e","reviewed":true},
-      "pt": {"text":"Falha no cadastro. Tente novamente mais tarde.","sourceRevision":"e08ade23ba77a9a8ee074a76f8e559a4e1024d887116c54c9eba91899882166e","reviewed":true}
+      "pt": {"text":"Falha no cadastro. Tente novamente mais tarde.","sourceRevision":"e08ade23ba77a9a8ee074a76f8e559a4e1024d887116c54c9eba91899882166e","reviewed":true},
+      "ar": {"text":"فشل التسجيل. حاول مرة أخرى لاحقاً.","sourceRevision":"e08ade23ba77a9a8ee074a76f8e559a4e1024d887116c54c9eba91899882166e","reviewed":true}
     }
   },
   "auth.register.retryLogin": {
@@ -1076,7 +1147,8 @@
       "tr": {"text":"Kayıt başarılı, ancak otomatik giriş yapılamadı. Lütfen elle giriş yapın.","sourceRevision":"9f65330c7d6db04d2624d4776b480e55fda61712c0a05e45d4f798fe5faa31d4","reviewed":true},
       "de": {"text":"Registrierung erfolgreich, aber die automatische Anmeldung ist fehlgeschlagen. Bitte melde dich manuell an.","sourceRevision":"9f65330c7d6db04d2624d4776b480e55fda61712c0a05e45d4f798fe5faa31d4","reviewed":true},
       "es": {"text":"El registro se ha completado, pero el inicio de sesión automático ha fallado. Inicia sesión manualmente.","sourceRevision":"9f65330c7d6db04d2624d4776b480e55fda61712c0a05e45d4f798fe5faa31d4","reviewed":true},
-      "pt": {"text":"Cadastro realizado, mas o login automático falhou. Entre manualmente.","sourceRevision":"9f65330c7d6db04d2624d4776b480e55fda61712c0a05e45d4f798fe5faa31d4","reviewed":true}
+      "pt": {"text":"Cadastro realizado, mas o login automático falhou. Entre manualmente.","sourceRevision":"9f65330c7d6db04d2624d4776b480e55fda61712c0a05e45d4f798fe5faa31d4","reviewed":true},
+      "ar": {"text":"تم التسجيل بنجاح، لكن فشل تسجيل الدخول التلقائي. يرجى تسجيل الدخول يدوياً.","sourceRevision":"9f65330c7d6db04d2624d4776b480e55fda61712c0a05e45d4f798fe5faa31d4","reviewed":true}
     }
   },
   "auth.registration.rateLimited": {
@@ -1091,7 +1163,8 @@
       "tr": {"text":"Çok fazla istek. Lütfen daha sonra tekrar deneyin.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true},
       "de": {"text":"Zu viele Anfragen. Bitte versuche es später erneut.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true},
       "es": {"text":"Demasiadas solicitudes. Inténtalo de nuevo más tarde.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true},
-      "pt": {"text":"Muitas requisições. Tente novamente mais tarde.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true}
+      "pt": {"text":"Muitas requisições. Tente novamente mais tarde.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true},
+      "ar": {"text":"طلبات كثيرة جداً. يرجى المحاولة لاحقاً.","sourceRevision":"edf45680895db3e771349816de47ad8893bec03aa6dc218074de6fb5b96e119f","reviewed":true}
     }
   },
   "auth.required": {
@@ -1106,7 +1179,8 @@
       "tr": {"text":"Devam etmek için lütfen giriş yapın.","sourceRevision":"3622a75999203bcddf7c08d03e95b6e6b9db03bacaf6ba8171a0b5032ebe2694","reviewed":true},
       "de": {"text":"Bitte melde dich an, um fortzufahren.","sourceRevision":"3622a75999203bcddf7c08d03e95b6e6b9db03bacaf6ba8171a0b5032ebe2694","reviewed":true},
       "es": {"text":"Inicia sesión para continuar.","sourceRevision":"3622a75999203bcddf7c08d03e95b6e6b9db03bacaf6ba8171a0b5032ebe2694","reviewed":true},
-      "pt": {"text":"Entre na sua conta para continuar.","sourceRevision":"3622a75999203bcddf7c08d03e95b6e6b9db03bacaf6ba8171a0b5032ebe2694","reviewed":true}
+      "pt": {"text":"Entre na sua conta para continuar.","sourceRevision":"3622a75999203bcddf7c08d03e95b6e6b9db03bacaf6ba8171a0b5032ebe2694","reviewed":true},
+      "ar": {"text":"يرجى تسجيل الدخول للمتابعة.","sourceRevision":"3622a75999203bcddf7c08d03e95b6e6b9db03bacaf6ba8171a0b5032ebe2694","reviewed":true}
     }
   },
   "auth.signupDisabled": {
@@ -1121,7 +1195,8 @@
       "tr": {"text":"Kayıt şu anda kapalı.","sourceRevision":"749b382d74bcee1b64887aa4b52c2416d4fa6705e53f65aed443ed2b47e07490","reviewed":true},
       "de": {"text":"Die Registrierung ist auf dieser Website derzeit deaktiviert.","sourceRevision":"749b382d74bcee1b64887aa4b52c2416d4fa6705e53f65aed443ed2b47e07490","reviewed":true},
       "es": {"text":"El registro está desactivado en este momento.","sourceRevision":"749b382d74bcee1b64887aa4b52c2416d4fa6705e53f65aed443ed2b47e07490","reviewed":true},
-      "pt": {"text":"O cadastro está desativado no momento.","sourceRevision":"749b382d74bcee1b64887aa4b52c2416d4fa6705e53f65aed443ed2b47e07490","reviewed":true}
+      "pt": {"text":"O cadastro está desativado no momento.","sourceRevision":"749b382d74bcee1b64887aa4b52c2416d4fa6705e53f65aed443ed2b47e07490","reviewed":true},
+      "ar": {"text":"التسجيل معطّل حالياً.","sourceRevision":"749b382d74bcee1b64887aa4b52c2416d4fa6705e53f65aed443ed2b47e07490","reviewed":true}
     }
   },
   "auth.username.exists": {
@@ -1136,7 +1211,8 @@
       "tr": {"text":"Bu kullanıcı adı zaten alınmış.","sourceRevision":"2ab1726818dd6c0b9e1e5e5f4fcba29a19f978fca8b4dce1fe2f0bdbb8bcc5ab","reviewed":true},
       "de": {"text":"Dieser Benutzername ist bereits vergeben.","sourceRevision":"2ab1726818dd6c0b9e1e5e5f4fcba29a19f978fca8b4dce1fe2f0bdbb8bcc5ab","reviewed":true},
       "es": {"text":"Este nombre de usuario ya está en uso.","sourceRevision":"2ab1726818dd6c0b9e1e5e5f4fcba29a19f978fca8b4dce1fe2f0bdbb8bcc5ab","reviewed":true},
-      "pt": {"text":"Este nome de usuário já está em uso.","sourceRevision":"2ab1726818dd6c0b9e1e5e5f4fcba29a19f978fca8b4dce1fe2f0bdbb8bcc5ab","reviewed":true}
+      "pt": {"text":"Este nome de usuário já está em uso.","sourceRevision":"2ab1726818dd6c0b9e1e5e5f4fcba29a19f978fca8b4dce1fe2f0bdbb8bcc5ab","reviewed":true},
+      "ar": {"text":"اسم المستخدم هذا مأخوذ بالفعل.","sourceRevision":"2ab1726818dd6c0b9e1e5e5f4fcba29a19f978fca8b4dce1fe2f0bdbb8bcc5ab","reviewed":true}
     }
   },
   "auth.username.invalid": {
@@ -1151,7 +1227,8 @@
       "tr": {"text":"Kullanıcı adı biçimi geçersiz.","sourceRevision":"4114c3bff9df9422533025fb0d33b89afd0d699f57210970f7f0abb40a15f96f","reviewed":true},
       "de": {"text":"Das Format des Benutzernamens ist ungültig.","sourceRevision":"4114c3bff9df9422533025fb0d33b89afd0d699f57210970f7f0abb40a15f96f","reviewed":true},
       "es": {"text":"El formato del nombre de usuario no es válido.","sourceRevision":"4114c3bff9df9422533025fb0d33b89afd0d699f57210970f7f0abb40a15f96f","reviewed":true},
-      "pt": {"text":"O formato do nome de usuário é inválido.","sourceRevision":"4114c3bff9df9422533025fb0d33b89afd0d699f57210970f7f0abb40a15f96f","reviewed":true}
+      "pt": {"text":"O formato do nome de usuário é inválido.","sourceRevision":"4114c3bff9df9422533025fb0d33b89afd0d699f57210970f7f0abb40a15f96f","reviewed":true},
+      "ar": {"text":"تنسيق اسم المستخدم غير صالح.","sourceRevision":"4114c3bff9df9422533025fb0d33b89afd0d699f57210970f7f0abb40a15f96f","reviewed":true}
     }
   },
   "chat.markRead.failed": {
@@ -1166,7 +1243,8 @@
       "tr": {"text":"Mesajlar okundu olarak işaretlenemedi.","sourceRevision":"1589ab64199f660cc522c504724f2db480c830946eabd74b651c01b110de6fc9","reviewed":true},
       "de": {"text":"Nachrichten konnten nicht als gelesen markiert werden.","sourceRevision":"1589ab64199f660cc522c504724f2db480c830946eabd74b651c01b110de6fc9","reviewed":true},
       "es": {"text":"Error al marcar los mensajes como leídos.","sourceRevision":"1589ab64199f660cc522c504724f2db480c830946eabd74b651c01b110de6fc9","reviewed":true},
-      "pt": {"text":"Falha ao marcar as mensagens como lidas.","sourceRevision":"1589ab64199f660cc522c504724f2db480c830946eabd74b651c01b110de6fc9","reviewed":true}
+      "pt": {"text":"Falha ao marcar as mensagens como lidas.","sourceRevision":"1589ab64199f660cc522c504724f2db480c830946eabd74b651c01b110de6fc9","reviewed":true},
+      "ar": {"text":"فشل تعليم الرسائل كمقروءة.","sourceRevision":"1589ab64199f660cc522c504724f2db480c830946eabd74b651c01b110de6fc9","reviewed":true}
     }
   },
   "chat.messages.failed": {
@@ -1181,7 +1259,8 @@
       "tr": {"text":"Mesajlar yüklenemedi.","sourceRevision":"09a8b78be12d2d7b4d04e746c9767bc7b0de058a88a7de69883206d59e8a71ab","reviewed":true},
       "de": {"text":"Nachrichten konnten nicht geladen werden.","sourceRevision":"09a8b78be12d2d7b4d04e746c9767bc7b0de058a88a7de69883206d59e8a71ab","reviewed":true},
       "es": {"text":"Error al cargar los mensajes.","sourceRevision":"09a8b78be12d2d7b4d04e746c9767bc7b0de058a88a7de69883206d59e8a71ab","reviewed":true},
-      "pt": {"text":"Falha ao carregar as mensagens.","sourceRevision":"09a8b78be12d2d7b4d04e746c9767bc7b0de058a88a7de69883206d59e8a71ab","reviewed":true}
+      "pt": {"text":"Falha ao carregar as mensagens.","sourceRevision":"09a8b78be12d2d7b4d04e746c9767bc7b0de058a88a7de69883206d59e8a71ab","reviewed":true},
+      "ar": {"text":"فشل تحميل الرسائل.","sourceRevision":"09a8b78be12d2d7b4d04e746c9767bc7b0de058a88a7de69883206d59e8a71ab","reviewed":true}
     }
   },
   "chat.send.failed": {
@@ -1196,7 +1275,8 @@
       "tr": {"text":"Mesaj gönderilemedi.","sourceRevision":"fca26df8f540e9a7c08dd8512bdd2b3f58f8efc9cb695a396eca7dc6d2829ab0","reviewed":true},
       "de": {"text":"Die Nachricht konnte nicht gesendet werden.","sourceRevision":"fca26df8f540e9a7c08dd8512bdd2b3f58f8efc9cb695a396eca7dc6d2829ab0","reviewed":true},
       "es": {"text":"Error al enviar el mensaje.","sourceRevision":"fca26df8f540e9a7c08dd8512bdd2b3f58f8efc9cb695a396eca7dc6d2829ab0","reviewed":true},
-      "pt": {"text":"Falha ao enviar a mensagem.","sourceRevision":"fca26df8f540e9a7c08dd8512bdd2b3f58f8efc9cb695a396eca7dc6d2829ab0","reviewed":true}
+      "pt": {"text":"Falha ao enviar a mensagem.","sourceRevision":"fca26df8f540e9a7c08dd8512bdd2b3f58f8efc9cb695a396eca7dc6d2829ab0","reviewed":true},
+      "ar": {"text":"فشل إرسال الرسالة.","sourceRevision":"fca26df8f540e9a7c08dd8512bdd2b3f58f8efc9cb695a396eca7dc6d2829ab0","reviewed":true}
     }
   },
   "comment.content.tooLong": {
@@ -1211,7 +1291,8 @@
       "tr": {"text":"Yanıt {maxLength} karakteri aşamaz.","sourceRevision":"ccacf1104df9d6d5c81327b89cc2ec2bc1422882166b3b14d74c82ef12fadfc4","reviewed":true},
       "de": {"text":"Die Antwort darf nicht mehr als {maxLength} Zeichen haben.","sourceRevision":"ccacf1104df9d6d5c81327b89cc2ec2bc1422882166b3b14d74c82ef12fadfc4","reviewed":true},
       "es": {"text":"La respuesta no debe superar los {maxLength} caracteres.","sourceRevision":"ccacf1104df9d6d5c81327b89cc2ec2bc1422882166b3b14d74c82ef12fadfc4","reviewed":true},
-      "pt": {"text":"A resposta não pode exceder {maxLength} caracteres.","sourceRevision":"ccacf1104df9d6d5c81327b89cc2ec2bc1422882166b3b14d74c82ef12fadfc4","reviewed":true}
+      "pt": {"text":"A resposta não pode exceder {maxLength} caracteres.","sourceRevision":"ccacf1104df9d6d5c81327b89cc2ec2bc1422882166b3b14d74c82ef12fadfc4","reviewed":true},
+      "ar": {"text":"يجب ألا يتجاوز الرد {maxLength} حرفاً.","sourceRevision":"ccacf1104df9d6d5c81327b89cc2ec2bc1422882166b3b14d74c82ef12fadfc4","reviewed":true}
     }
   },
   "comment.content.tooShort": {
@@ -1226,7 +1307,8 @@
       "tr": {"text":"Yanıt en az {minLength} karakter olmalıdır.","sourceRevision":"c8218af398a74acd6b6077218bee45981df219bab7beef04a15cad51e0073d03","reviewed":true},
       "de": {"text":"Die Antwort muss mindestens {minLength} Zeichen haben.","sourceRevision":"c8218af398a74acd6b6077218bee45981df219bab7beef04a15cad51e0073d03","reviewed":true},
       "es": {"text":"La respuesta debe tener al menos {minLength} caracteres.","sourceRevision":"c8218af398a74acd6b6077218bee45981df219bab7beef04a15cad51e0073d03","reviewed":true},
-      "pt": {"text":"A resposta deve ter pelo menos {minLength} caracteres.","sourceRevision":"c8218af398a74acd6b6077218bee45981df219bab7beef04a15cad51e0073d03","reviewed":true}
+      "pt": {"text":"A resposta deve ter pelo menos {minLength} caracteres.","sourceRevision":"c8218af398a74acd6b6077218bee45981df219bab7beef04a15cad51e0073d03","reviewed":true},
+      "ar": {"text":"يجب ألا يقل الرد عن {minLength} حرفاً.","sourceRevision":"c8218af398a74acd6b6077218bee45981df219bab7beef04a15cad51e0073d03","reviewed":true}
     }
   },
   "comment.createFailed": {
@@ -1241,7 +1323,8 @@
       "tr": {"text":"Yanıt yayımlanamadı.","sourceRevision":"ce4bf71947ec725ab5474910d1f48891f170d6d7d5bd6d7f77a340684b954c10","reviewed":true},
       "de": {"text":"Die Antwort konnte nicht veröffentlicht werden.","sourceRevision":"ce4bf71947ec725ab5474910d1f48891f170d6d7d5bd6d7f77a340684b954c10","reviewed":true},
       "es": {"text":"Error al publicar la respuesta.","sourceRevision":"ce4bf71947ec725ab5474910d1f48891f170d6d7d5bd6d7f77a340684b954c10","reviewed":true},
-      "pt": {"text":"Falha ao publicar a resposta.","sourceRevision":"ce4bf71947ec725ab5474910d1f48891f170d6d7d5bd6d7f77a340684b954c10","reviewed":true}
+      "pt": {"text":"Falha ao publicar a resposta.","sourceRevision":"ce4bf71947ec725ab5474910d1f48891f170d6d7d5bd6d7f77a340684b954c10","reviewed":true},
+      "ar": {"text":"فشل نشر الرد.","sourceRevision":"ce4bf71947ec725ab5474910d1f48891f170d6d7d5bd6d7f77a340684b954c10","reviewed":true}
     }
   },
   "comment.parentPostMissing": {
@@ -1256,7 +1339,8 @@
       "tr": {"text":"Yanıt verilmeye çalışılan gönderi mevcut değil.","sourceRevision":"b939e0df71d0f74e813e22c633c94f178b121a779e0e612760f50a17bdb7f8e6","reviewed":true},
       "de": {"text":"Der Beitrag, auf den geantwortet wird, existiert nicht.","sourceRevision":"b939e0df71d0f74e813e22c633c94f178b121a779e0e612760f50a17bdb7f8e6","reviewed":true},
       "es": {"text":"La publicación a la que se responde no existe.","sourceRevision":"b939e0df71d0f74e813e22c633c94f178b121a779e0e612760f50a17bdb7f8e6","reviewed":true},
-      "pt": {"text":"A publicação à qual você está respondendo não existe.","sourceRevision":"b939e0df71d0f74e813e22c633c94f178b121a779e0e612760f50a17bdb7f8e6","reviewed":true}
+      "pt": {"text":"A publicação à qual você está respondendo não existe.","sourceRevision":"b939e0df71d0f74e813e22c633c94f178b121a779e0e612760f50a17bdb7f8e6","reviewed":true},
+      "ar": {"text":"المنشور الذي تحاول الرد عليه غير موجود.","sourceRevision":"b939e0df71d0f74e813e22c633c94f178b121a779e0e612760f50a17bdb7f8e6","reviewed":true}
     }
   },
   "comment.post.cooldown": {
@@ -1271,7 +1355,8 @@
       "tr": {"text":"Yeni kullanıcılar henüz yanıt veremez. {minutes} dakika sonra tekrar deneyin.","sourceRevision":"e4d42627499e7d8bdd9586eae0e772e4d05b513329ef43037e8b3908467895e2","reviewed":true},
       "de": {"text":"Neue Benutzer können noch nicht antworten. Versuche es in {minutes} Minuten erneut.","sourceRevision":"e4d42627499e7d8bdd9586eae0e772e4d05b513329ef43037e8b3908467895e2","reviewed":true},
       "es": {"text":"Los usuarios nuevos todavía no pueden responder. Inténtalo de nuevo en {minutes} minutos.","sourceRevision":"e4d42627499e7d8bdd9586eae0e772e4d05b513329ef43037e8b3908467895e2","reviewed":true},
-      "pt": {"text":"Novos usuários ainda não podem responder. Tente novamente em {minutes} minutos.","sourceRevision":"e4d42627499e7d8bdd9586eae0e772e4d05b513329ef43037e8b3908467895e2","reviewed":true}
+      "pt": {"text":"Novos usuários ainda não podem responder. Tente novamente em {minutes} minutos.","sourceRevision":"e4d42627499e7d8bdd9586eae0e772e4d05b513329ef43037e8b3908467895e2","reviewed":true},
+      "ar": {"text":"لا يمكن للمستخدمين الجدد الرد بعد. أعد المحاولة بعد {minutes} دقيقة.","sourceRevision":"e4d42627499e7d8bdd9586eae0e772e4d05b513329ef43037e8b3908467895e2","reviewed":true}
     }
   },
   "common.operation.failed": {
@@ -1286,7 +1371,8 @@
       "tr": {"text":"İşlem başarısız. Lütfen daha sonra tekrar deneyin.","sourceRevision":"5ecb19f7ecd54d19c7524c37b8149383cae4719980996b5b5815db5fcbba1a5b","reviewed":true},
       "de": {"text":"Vorgang fehlgeschlagen. Bitte versuche es später erneut.","sourceRevision":"5ecb19f7ecd54d19c7524c37b8149383cae4719980996b5b5815db5fcbba1a5b","reviewed":true},
       "es": {"text":"La operación ha fallado. Inténtalo de nuevo más tarde.","sourceRevision":"5ecb19f7ecd54d19c7524c37b8149383cae4719980996b5b5815db5fcbba1a5b","reviewed":true},
-      "pt": {"text":"A operação falhou. Tente novamente mais tarde.","sourceRevision":"5ecb19f7ecd54d19c7524c37b8149383cae4719980996b5b5815db5fcbba1a5b","reviewed":true}
+      "pt": {"text":"A operação falhou. Tente novamente mais tarde.","sourceRevision":"5ecb19f7ecd54d19c7524c37b8149383cae4719980996b5b5815db5fcbba1a5b","reviewed":true},
+      "ar": {"text":"فشلت العملية. حاول مرة أخرى لاحقاً.","sourceRevision":"5ecb19f7ecd54d19c7524c37b8149383cae4719980996b5b5815db5fcbba1a5b","reviewed":true}
     }
   },
   "common.operation.success": {
@@ -1301,7 +1387,8 @@
       "tr": {"text":"İşlem başarıyla tamamlandı.","sourceRevision":"e868f826e171d8234788d467eb4df53fcd7b97a2d636805926d9089404d2b940","reviewed":true},
       "de": {"text":"Vorgang erfolgreich abgeschlossen.","sourceRevision":"e868f826e171d8234788d467eb4df53fcd7b97a2d636805926d9089404d2b940","reviewed":true},
       "es": {"text":"Operación completada correctamente.","sourceRevision":"e868f826e171d8234788d467eb4df53fcd7b97a2d636805926d9089404d2b940","reviewed":true},
-      "pt": {"text":"Operação concluída com sucesso.","sourceRevision":"e868f826e171d8234788d467eb4df53fcd7b97a2d636805926d9089404d2b940","reviewed":true}
+      "pt": {"text":"Operação concluída com sucesso.","sourceRevision":"e868f826e171d8234788d467eb4df53fcd7b97a2d636805926d9089404d2b940","reviewed":true},
+      "ar": {"text":"اكتملت العملية بنجاح.","sourceRevision":"e868f826e171d8234788d467eb4df53fcd7b97a2d636805926d9089404d2b940","reviewed":true}
     }
   },
   "common.request.invalidFormat": {
@@ -1316,7 +1403,8 @@
       "tr": {"text":"İstek biçimi geçersiz.","sourceRevision":"70368da9cc11efd30a1c71251c643898e1957060c7a2278d1207ed5ceb8bfe24","reviewed":true},
       "de": {"text":"Das Anfrageformat ist ungültig.","sourceRevision":"70368da9cc11efd30a1c71251c643898e1957060c7a2278d1207ed5ceb8bfe24","reviewed":true},
       "es": {"text":"El formato de la solicitud no es válido.","sourceRevision":"70368da9cc11efd30a1c71251c643898e1957060c7a2278d1207ed5ceb8bfe24","reviewed":true},
-      "pt": {"text":"O formato da requisição é inválido.","sourceRevision":"70368da9cc11efd30a1c71251c643898e1957060c7a2278d1207ed5ceb8bfe24","reviewed":true}
+      "pt": {"text":"O formato da requisição é inválido.","sourceRevision":"70368da9cc11efd30a1c71251c643898e1957060c7a2278d1207ed5ceb8bfe24","reviewed":true},
+      "ar": {"text":"تنسيق الطلب غير صالح.","sourceRevision":"70368da9cc11efd30a1c71251c643898e1957060c7a2278d1207ed5ceb8bfe24","reviewed":true}
     }
   },
   "common.request.invalidParams": {
@@ -1331,7 +1419,8 @@
       "tr": {"text":"İstek parametreleri geçersiz.","sourceRevision":"7395240b9adc70c082356c75442219934e18bacac01d8982fe53f70280251d96","reviewed":true},
       "de": {"text":"Die Anfrageparameter sind ungültig.","sourceRevision":"7395240b9adc70c082356c75442219934e18bacac01d8982fe53f70280251d96","reviewed":true},
       "es": {"text":"Los parámetros de la solicitud no son válidos.","sourceRevision":"7395240b9adc70c082356c75442219934e18bacac01d8982fe53f70280251d96","reviewed":true},
-      "pt": {"text":"Os parâmetros da requisição são inválidos.","sourceRevision":"7395240b9adc70c082356c75442219934e18bacac01d8982fe53f70280251d96","reviewed":true}
+      "pt": {"text":"Os parâmetros da requisição são inválidos.","sourceRevision":"7395240b9adc70c082356c75442219934e18bacac01d8982fe53f70280251d96","reviewed":true},
+      "ar": {"text":"معاملات الطلب غير صالحة.","sourceRevision":"7395240b9adc70c082356c75442219934e18bacac01d8982fe53f70280251d96","reviewed":true}
     }
   },
   "common.request.parseFailed": {
@@ -1346,7 +1435,8 @@
       "tr": {"text":"İstek parametreleri ayrıştırılamadı.","sourceRevision":"b6dc903845d5361503d800d2421a490d618f650196441f07737b6d2d08595004","reviewed":true},
       "de": {"text":"Die Anfrageparameter konnten nicht verarbeitet werden.","sourceRevision":"b6dc903845d5361503d800d2421a490d618f650196441f07737b6d2d08595004","reviewed":true},
       "es": {"text":"Error al interpretar los parámetros de la solicitud.","sourceRevision":"b6dc903845d5361503d800d2421a490d618f650196441f07737b6d2d08595004","reviewed":true},
-      "pt": {"text":"Falha ao interpretar os parâmetros da requisição.","sourceRevision":"b6dc903845d5361503d800d2421a490d618f650196441f07737b6d2d08595004","reviewed":true}
+      "pt": {"text":"Falha ao interpretar os parâmetros da requisição.","sourceRevision":"b6dc903845d5361503d800d2421a490d618f650196441f07737b6d2d08595004","reviewed":true},
+      "ar": {"text":"فشل تحليل معاملات الطلب.","sourceRevision":"b6dc903845d5361503d800d2421a490d618f650196441f07737b6d2d08595004","reviewed":true}
     }
   },
   "markdown.mention.invalid": {
@@ -1361,7 +1451,8 @@
       "tr": {"text":"Bahsetme söz dizimi geçersiz veya 20 alıcıyı aşıyor. Metni kontrol edin.","sourceRevision":"ed0217708a422eed807c0abd065e1506d36f8e48ae83f36f4126a892b3840320","reviewed":true},
       "de": {"text":"Die Erwähnungssyntax ist ungültig oder überschreitet 20 Empfänger. Prüfe den Text.","sourceRevision":"ed0217708a422eed807c0abd065e1506d36f8e48ae83f36f4126a892b3840320","reviewed":true},
       "es": {"text":"La sintaxis de la mención no es válida o supera los 20 destinatarios. Revisa el contenido.","sourceRevision":"ed0217708a422eed807c0abd065e1506d36f8e48ae83f36f4126a892b3840320","reviewed":true},
-      "pt": {"text":"A sintaxe de menção é inválida ou excede 20 destinatários. Verifique o texto.","sourceRevision":"ed0217708a422eed807c0abd065e1506d36f8e48ae83f36f4126a892b3840320","reviewed":true}
+      "pt": {"text":"A sintaxe de menção é inválida ou excede 20 destinatários. Verifique o texto.","sourceRevision":"ed0217708a422eed807c0abd065e1506d36f8e48ae83f36f4126a892b3840320","reviewed":true},
+      "ar": {"text":"صيغة الإشارة غير صالحة أو تتجاوز 20 مستلماً. راجع النص.","sourceRevision":"ed0217708a422eed807c0abd065e1506d36f8e48ae83f36f4126a892b3840320","reviewed":true}
     }
   },
   "mfa.invalid": {
@@ -1376,7 +1467,8 @@
       "tr": {"text":"Doğrulama başarısız oldu veya süresi doldu. Parolanızı ve kodunuzu kontrol edin.","sourceRevision":"607d98351574d9b711a9afac6480d7b0fc2602edc41b27c7b46490e196610479","reviewed":true},
       "de": {"text":"Verifizierung fehlgeschlagen oder abgelaufen. Prüfe Passwort und Code.","sourceRevision":"607d98351574d9b711a9afac6480d7b0fc2602edc41b27c7b46490e196610479","reviewed":true},
       "es": {"text":"La verificación ha fallado o ha caducado. Revisa tu contraseña y tu código.","sourceRevision":"607d98351574d9b711a9afac6480d7b0fc2602edc41b27c7b46490e196610479","reviewed":true},
-      "pt": {"text":"A verificação falhou ou expirou. Confira sua senha e o código.","sourceRevision":"607d98351574d9b711a9afac6480d7b0fc2602edc41b27c7b46490e196610479","reviewed":true}
+      "pt": {"text":"A verificação falhou ou expirou. Confira sua senha e o código.","sourceRevision":"607d98351574d9b711a9afac6480d7b0fc2602edc41b27c7b46490e196610479","reviewed":true},
+      "ar": {"text":"فشل التحقق أو انتهت صلاحيته. تحقق من كلمة المرور والرمز.","sourceRevision":"607d98351574d9b711a9afac6480d7b0fc2602edc41b27c7b46490e196610479","reviewed":true}
     }
   },
   "mfa.unavailable": {
@@ -1391,7 +1483,8 @@
       "tr": {"text":"İki adımlı doğrulama kullanılamıyor. Yönetici ile iletişime geçin.","sourceRevision":"7deeb87dbd3e5207b747df25c970ee479e4edcc84abed890942b33ca9f7b85ac","reviewed":true},
       "de": {"text":"Die Zwei-Faktor-Authentifizierung ist derzeit nicht verfügbar. Wende dich an den Administrator.","sourceRevision":"7deeb87dbd3e5207b747df25c970ee479e4edcc84abed890942b33ca9f7b85ac","reviewed":true},
       "es": {"text":"La autenticación en dos pasos no está disponible. Contacta con el administrador.","sourceRevision":"7deeb87dbd3e5207b747df25c970ee479e4edcc84abed890942b33ca9f7b85ac","reviewed":true},
-      "pt": {"text":"A autenticação em duas etapas está indisponível. Entre em contato com o administrador.","sourceRevision":"7deeb87dbd3e5207b747df25c970ee479e4edcc84abed890942b33ca9f7b85ac","reviewed":true}
+      "pt": {"text":"A autenticação em duas etapas está indisponível. Entre em contato com o administrador.","sourceRevision":"7deeb87dbd3e5207b747df25c970ee479e4edcc84abed890942b33ca9f7b85ac","reviewed":true},
+      "ar": {"text":"المصادقة الثنائية غير متاحة. تواصل مع المدير.","sourceRevision":"7deeb87dbd3e5207b747df25c970ee479e4edcc84abed890942b33ca9f7b85ac","reviewed":true}
     }
   },
   "notification.markAllRead.failed": {
@@ -1406,7 +1499,8 @@
       "tr": {"text":"Tüm bildirimler okundu olarak işaretlenemedi.","sourceRevision":"486e384920c4bbfbff7e804ebfe516080900b31a97d0edd43e3290aa2dd3533c","reviewed":true},
       "de": {"text":"Alle Benachrichtigungen konnten nicht als gelesen markiert werden.","sourceRevision":"486e384920c4bbfbff7e804ebfe516080900b31a97d0edd43e3290aa2dd3533c","reviewed":true},
       "es": {"text":"Error al marcar todas las notificaciones como leídas.","sourceRevision":"486e384920c4bbfbff7e804ebfe516080900b31a97d0edd43e3290aa2dd3533c","reviewed":true},
-      "pt": {"text":"Falha ao marcar todas as notificações como lidas.","sourceRevision":"486e384920c4bbfbff7e804ebfe516080900b31a97d0edd43e3290aa2dd3533c","reviewed":true}
+      "pt": {"text":"Falha ao marcar todas as notificações como lidas.","sourceRevision":"486e384920c4bbfbff7e804ebfe516080900b31a97d0edd43e3290aa2dd3533c","reviewed":true},
+      "ar": {"text":"فشل تعليم كل الإشعارات كمقروءة.","sourceRevision":"486e384920c4bbfbff7e804ebfe516080900b31a97d0edd43e3290aa2dd3533c","reviewed":true}
     }
   },
   "notification.markAllRead.success": {
@@ -1421,7 +1515,8 @@
       "tr": {"text":"Tüm bildirimler okundu olarak işaretlendi.","sourceRevision":"dec8bd7f7285b8e3f6022b80b6290e003863f84b1f8bd876e8ecb032378180f8","reviewed":true},
       "de": {"text":"Alle Benachrichtigungen wurden als gelesen markiert.","sourceRevision":"dec8bd7f7285b8e3f6022b80b6290e003863f84b1f8bd876e8ecb032378180f8","reviewed":true},
       "es": {"text":"Todas las notificaciones se han marcado como leídas.","sourceRevision":"dec8bd7f7285b8e3f6022b80b6290e003863f84b1f8bd876e8ecb032378180f8","reviewed":true},
-      "pt": {"text":"Todas as notificações foram marcadas como lidas.","sourceRevision":"dec8bd7f7285b8e3f6022b80b6290e003863f84b1f8bd876e8ecb032378180f8","reviewed":true}
+      "pt": {"text":"Todas as notificações foram marcadas como lidas.","sourceRevision":"dec8bd7f7285b8e3f6022b80b6290e003863f84b1f8bd876e8ecb032378180f8","reviewed":true},
+      "ar": {"text":"تم تعليم كل الإشعارات كمقروءة.","sourceRevision":"dec8bd7f7285b8e3f6022b80b6290e003863f84b1f8bd876e8ecb032378180f8","reviewed":true}
     }
   },
   "notification.markRead.failed": {
@@ -1436,7 +1531,8 @@
       "tr": {"text":"Bildirim okundu olarak işaretlenemedi.","sourceRevision":"12c25916174dd1854fea23c43a6a92a6e1b4178e87f4d07151b27cff57906a1b","reviewed":true},
       "de": {"text":"Die Benachrichtigung konnte nicht als gelesen markiert werden.","sourceRevision":"12c25916174dd1854fea23c43a6a92a6e1b4178e87f4d07151b27cff57906a1b","reviewed":true},
       "es": {"text":"Error al marcar la notificación como leída.","sourceRevision":"12c25916174dd1854fea23c43a6a92a6e1b4178e87f4d07151b27cff57906a1b","reviewed":true},
-      "pt": {"text":"Falha ao marcar a notificação como lida.","sourceRevision":"12c25916174dd1854fea23c43a6a92a6e1b4178e87f4d07151b27cff57906a1b","reviewed":true}
+      "pt": {"text":"Falha ao marcar a notificação como lida.","sourceRevision":"12c25916174dd1854fea23c43a6a92a6e1b4178e87f4d07151b27cff57906a1b","reviewed":true},
+      "ar": {"text":"فشل تعليم الإشعار كمقروء.","sourceRevision":"12c25916174dd1854fea23c43a6a92a6e1b4178e87f4d07151b27cff57906a1b","reviewed":true}
     }
   },
   "notification.markRead.success": {
@@ -1451,7 +1547,8 @@
       "tr": {"text":"Bildirim okundu olarak işaretlendi.","sourceRevision":"97c85f55150ef7dfdd1a82bf4093b3cfacd103eea63565629c383b00cb1c7457","reviewed":true},
       "de": {"text":"Benachrichtigung als gelesen markiert.","sourceRevision":"97c85f55150ef7dfdd1a82bf4093b3cfacd103eea63565629c383b00cb1c7457","reviewed":true},
       "es": {"text":"Notificación marcada como leída.","sourceRevision":"97c85f55150ef7dfdd1a82bf4093b3cfacd103eea63565629c383b00cb1c7457","reviewed":true},
-      "pt": {"text":"Notificação marcada como lida.","sourceRevision":"97c85f55150ef7dfdd1a82bf4093b3cfacd103eea63565629c383b00cb1c7457","reviewed":true}
+      "pt": {"text":"Notificação marcada como lida.","sourceRevision":"97c85f55150ef7dfdd1a82bf4093b3cfacd103eea63565629c383b00cb1c7457","reviewed":true},
+      "ar": {"text":"تم تعليم الإشعار كمقروء.","sourceRevision":"97c85f55150ef7dfdd1a82bf4093b3cfacd103eea63565629c383b00cb1c7457","reviewed":true}
     }
   },
   "oauth.account.frozen": {
@@ -1466,7 +1563,8 @@
       "tr": {"text":"Bu harici girişle bağlı hesap askıya alınmıştır.","sourceRevision":"5cd1bf40adcd4d929cf4ae14acf2f836b85960bd3ad2524231752379e6482f37","reviewed":true},
       "de": {"text":"Das mit dieser Drittanbieter-Anmeldung verknüpfte Konto ist gesperrt.","sourceRevision":"5cd1bf40adcd4d929cf4ae14acf2f836b85960bd3ad2524231752379e6482f37","reviewed":true},
       "es": {"text":"La cuenta vinculada a este inicio de sesión externo está suspendida.","sourceRevision":"5cd1bf40adcd4d929cf4ae14acf2f836b85960bd3ad2524231752379e6482f37","reviewed":true},
-      "pt": {"text":"A conta vinculada a este login externo está suspensa.","sourceRevision":"5cd1bf40adcd4d929cf4ae14acf2f836b85960bd3ad2524231752379e6482f37","reviewed":true}
+      "pt": {"text":"A conta vinculada a este login externo está suspensa.","sourceRevision":"5cd1bf40adcd4d929cf4ae14acf2f836b85960bd3ad2524231752379e6482f37","reviewed":true},
+      "ar": {"text":"الحساب المرتبط بتسجيل الدخول الخارجي هذا موقوف.","sourceRevision":"5cd1bf40adcd4d929cf4ae14acf2f836b85960bd3ad2524231752379e6482f37","reviewed":true}
     }
   },
   "oauth.activation.updateFailed": {
@@ -1481,7 +1579,8 @@
       "tr": {"text":"Harici hesabın doğrulama durumu güncellenemedi.","sourceRevision":"d080fe1e16519c8a375528fd8cf67b799bc9879f1c6edd29e5e35e25cb197557","reviewed":true},
       "de": {"text":"Der Verifizierungsstatus des Drittanbieter-Kontos konnte nicht aktualisiert werden.","sourceRevision":"d080fe1e16519c8a375528fd8cf67b799bc9879f1c6edd29e5e35e25cb197557","reviewed":true},
       "es": {"text":"Error al actualizar el estado de verificación de la cuenta externa.","sourceRevision":"d080fe1e16519c8a375528fd8cf67b799bc9879f1c6edd29e5e35e25cb197557","reviewed":true},
-      "pt": {"text":"Falha ao atualizar o status de verificação da conta externa.","sourceRevision":"d080fe1e16519c8a375528fd8cf67b799bc9879f1c6edd29e5e35e25cb197557","reviewed":true}
+      "pt": {"text":"Falha ao atualizar o status de verificação da conta externa.","sourceRevision":"d080fe1e16519c8a375528fd8cf67b799bc9879f1c6edd29e5e35e25cb197557","reviewed":true},
+      "ar": {"text":"فشل تحديث حالة توثيق الحساب الخارجي.","sourceRevision":"d080fe1e16519c8a375528fd8cf67b799bc9879f1c6edd29e5e35e25cb197557","reviewed":true}
     }
   },
   "oauth.callback.failed": {
@@ -1496,7 +1595,8 @@
       "tr": {"text":"Harici giriş geri çağırması başarısız oldu.","sourceRevision":"51cc5c3e74a21056f3bc7bf6e047a1065ff26a9593f7f41bd25b48b81e756736","reviewed":true},
       "de": {"text":"Der Rückruf der Drittanbieter-Anmeldung ist fehlgeschlagen.","sourceRevision":"51cc5c3e74a21056f3bc7bf6e047a1065ff26a9593f7f41bd25b48b81e756736","reviewed":true},
       "es": {"text":"Ha fallado la devolución de llamada del inicio de sesión externo.","sourceRevision":"51cc5c3e74a21056f3bc7bf6e047a1065ff26a9593f7f41bd25b48b81e756736","reviewed":true},
-      "pt": {"text":"Falha no callback do login externo.","sourceRevision":"51cc5c3e74a21056f3bc7bf6e047a1065ff26a9593f7f41bd25b48b81e756736","reviewed":true}
+      "pt": {"text":"Falha no callback do login externo.","sourceRevision":"51cc5c3e74a21056f3bc7bf6e047a1065ff26a9593f7f41bd25b48b81e756736","reviewed":true},
+      "ar": {"text":"فشل استدعاء تسجيل الدخول الخارجي.","sourceRevision":"51cc5c3e74a21056f3bc7bf6e047a1065ff26a9593f7f41bd25b48b81e756736","reviewed":true}
     }
   },
   "oauth.process.failed": {
@@ -1511,7 +1611,8 @@
       "tr": {"text":"Harici giriş işlenemedi.","sourceRevision":"1771cea00d485a850b03ca8968885fca9237c9553262f1963883b5b8104f1f20","reviewed":true},
       "de": {"text":"Die Drittanbieter-Anmeldung konnte nicht verarbeitet werden.","sourceRevision":"1771cea00d485a850b03ca8968885fca9237c9553262f1963883b5b8104f1f20","reviewed":true},
       "es": {"text":"Error al procesar el inicio de sesión externo.","sourceRevision":"1771cea00d485a850b03ca8968885fca9237c9553262f1963883b5b8104f1f20","reviewed":true},
-      "pt": {"text":"Falha ao processar o login externo.","sourceRevision":"1771cea00d485a850b03ca8968885fca9237c9553262f1963883b5b8104f1f20","reviewed":true}
+      "pt": {"text":"Falha ao processar o login externo.","sourceRevision":"1771cea00d485a850b03ca8968885fca9237c9553262f1963883b5b8104f1f20","reviewed":true},
+      "ar": {"text":"فشلت معالجة تسجيل الدخول الخارجي.","sourceRevision":"1771cea00d485a850b03ca8968885fca9237c9553262f1963883b5b8104f1f20","reviewed":true}
     }
   },
   "oauth.token.failed": {
@@ -1526,7 +1627,8 @@
       "tr": {"text":"Harici giriş belirteci oluşturulamadı.","sourceRevision":"861bb57a33e66b32256fcb7f3e11f85b3430c70b33dfe506b09bb57955eb1f58","reviewed":true},
       "de": {"text":"Das Token für die Drittanbieter-Anmeldung konnte nicht erstellt werden.","sourceRevision":"861bb57a33e66b32256fcb7f3e11f85b3430c70b33dfe506b09bb57955eb1f58","reviewed":true},
       "es": {"text":"Error al crear el token de inicio de sesión externo.","sourceRevision":"861bb57a33e66b32256fcb7f3e11f85b3430c70b33dfe506b09bb57955eb1f58","reviewed":true},
-      "pt": {"text":"Falha ao criar o token do login externo.","sourceRevision":"861bb57a33e66b32256fcb7f3e11f85b3430c70b33dfe506b09bb57955eb1f58","reviewed":true}
+      "pt": {"text":"Falha ao criar o token do login externo.","sourceRevision":"861bb57a33e66b32256fcb7f3e11f85b3430c70b33dfe506b09bb57955eb1f58","reviewed":true},
+      "ar": {"text":"فشل إنشاء رمز تسجيل الدخول الخارجي.","sourceRevision":"861bb57a33e66b32256fcb7f3e11f85b3430c70b33dfe506b09bb57955eb1f58","reviewed":true}
     }
   },
   "oauth.unbind.failed": {
@@ -1541,7 +1643,8 @@
       "tr": {"text":"Harici hesabın bağlantısı kaldırılamadı.","sourceRevision":"9df7a31f3d27915c0000f49298ad9d100db27427460ce123e6b7f72069c8f02c","reviewed":true},
       "de": {"text":"Das Drittanbieter-Konto konnte nicht getrennt werden.","sourceRevision":"9df7a31f3d27915c0000f49298ad9d100db27427460ce123e6b7f72069c8f02c","reviewed":true},
       "es": {"text":"Error al desvincular la cuenta externa.","sourceRevision":"9df7a31f3d27915c0000f49298ad9d100db27427460ce123e6b7f72069c8f02c","reviewed":true},
-      "pt": {"text":"Falha ao desvincular a conta externa.","sourceRevision":"9df7a31f3d27915c0000f49298ad9d100db27427460ce123e6b7f72069c8f02c","reviewed":true}
+      "pt": {"text":"Falha ao desvincular a conta externa.","sourceRevision":"9df7a31f3d27915c0000f49298ad9d100db27427460ce123e6b7f72069c8f02c","reviewed":true},
+      "ar": {"text":"فشل فصل الحساب الخارجي.","sourceRevision":"9df7a31f3d27915c0000f49298ad9d100db27427460ce123e6b7f72069c8f02c","reviewed":true}
     }
   },
   "oauth.unbind.success": {
@@ -1556,7 +1659,8 @@
       "tr": {"text":"Harici hesabın bağlantısı kaldırıldı.","sourceRevision":"56593041007fd2d7e04e64c97a01edae4caed8b99f081648bb3cd91ffad7d492","reviewed":true},
       "de": {"text":"Drittanbieter-Konto getrennt.","sourceRevision":"56593041007fd2d7e04e64c97a01edae4caed8b99f081648bb3cd91ffad7d492","reviewed":true},
       "es": {"text":"Cuenta externa desvinculada.","sourceRevision":"56593041007fd2d7e04e64c97a01edae4caed8b99f081648bb3cd91ffad7d492","reviewed":true},
-      "pt": {"text":"Conta externa desvinculada.","sourceRevision":"56593041007fd2d7e04e64c97a01edae4caed8b99f081648bb3cd91ffad7d492","reviewed":true}
+      "pt": {"text":"Conta externa desvinculada.","sourceRevision":"56593041007fd2d7e04e64c97a01edae4caed8b99f081648bb3cd91ffad7d492","reviewed":true},
+      "ar": {"text":"تم فصل الحساب الخارجي.","sourceRevision":"56593041007fd2d7e04e64c97a01edae4caed8b99f081648bb3cd91ffad7d492","reviewed":true}
     }
   },
   "page.notFound": {
@@ -1571,7 +1675,8 @@
       "tr": {"text":"Sayfa mevcut değil veya silinmiş.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
       "de": {"text":"Die Seite existiert nicht oder wurde gelöscht.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
       "es": {"text":"La página no existe o ha sido eliminada.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
-      "pt": {"text":"A página não existe ou foi excluída.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true}
+      "pt": {"text":"A página não existe ou foi excluída.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true},
+      "ar": {"text":"الصفحة غير موجودة أو تم حذفها.","sourceRevision":"c0840e4535758437270063ad45cf7b13d5533b5d4f318337e12b05225e716e3d","reviewed":true}
     }
   },
   "permission.denied": {
@@ -1586,7 +1691,8 @@
       "tr": {"text":"Bu işlemi yapmak için yetkiniz yok.","sourceRevision":"b9abf8e1b3c8dbe6e20f5a92303a936498f4d0731189b9924fc14881f3451259","reviewed":true},
       "de": {"text":"Du hast keine Berechtigung für diesen Vorgang.","sourceRevision":"b9abf8e1b3c8dbe6e20f5a92303a936498f4d0731189b9924fc14881f3451259","reviewed":true},
       "es": {"text":"No tienes permiso para realizar esta acción.","sourceRevision":"b9abf8e1b3c8dbe6e20f5a92303a936498f4d0731189b9924fc14881f3451259","reviewed":true},
-      "pt": {"text":"Você não tem permissão para realizar esta ação.","sourceRevision":"b9abf8e1b3c8dbe6e20f5a92303a936498f4d0731189b9924fc14881f3451259","reviewed":true}
+      "pt": {"text":"Você não tem permissão para realizar esta ação.","sourceRevision":"b9abf8e1b3c8dbe6e20f5a92303a936498f4d0731189b9924fc14881f3451259","reviewed":true},
+      "ar": {"text":"ليست لديك صلاحية لتنفيذ هذا الإجراء.","sourceRevision":"b9abf8e1b3c8dbe6e20f5a92303a936498f4d0731189b9924fc14881f3451259","reviewed":true}
     }
   },
   "permission.emailRequired": {
@@ -1601,7 +1707,8 @@
       "tr": {"text":"{action} için önce e-posta adresinizi doğrulayın.","sourceRevision":"a15bd71ec34b6fe1e99408121aaa11c69fce12fc4936502b6a0c0e7373447a5c","reviewed":true},
       "de": {"text":"Bestätige deine E-Mail-Adresse, bevor du {action} kannst.","sourceRevision":"a15bd71ec34b6fe1e99408121aaa11c69fce12fc4936502b6a0c0e7373447a5c","reviewed":true},
       "es": {"text":"Verifica tu dirección de correo antes de poder {action}.","sourceRevision":"a15bd71ec34b6fe1e99408121aaa11c69fce12fc4936502b6a0c0e7373447a5c","reviewed":true},
-      "pt": {"text":"Verifique seu endereço de e-mail antes de {action}.","sourceRevision":"a15bd71ec34b6fe1e99408121aaa11c69fce12fc4936502b6a0c0e7373447a5c","reviewed":true}
+      "pt": {"text":"Verifique seu endereço de e-mail antes de {action}.","sourceRevision":"a15bd71ec34b6fe1e99408121aaa11c69fce12fc4936502b6a0c0e7373447a5c","reviewed":true},
+      "ar": {"text":"تحقق من عنوان بريدك الإلكتروني قبل أن تتمكن من {action}.","sourceRevision":"a15bd71ec34b6fe1e99408121aaa11c69fce12fc4936502b6a0c0e7373447a5c","reviewed":true}
     }
   },
   "permission.resolveFailed": {
@@ -1616,7 +1723,8 @@
       "tr": {"text":"Yetki bilgileri yüklenemedi.","sourceRevision":"0fcc0a173e508e9b95b3f31348cc371a7a758f31b37c5ecb8ec7ba7a62ee4434","reviewed":true},
       "de": {"text":"Die Berechtigungsinformationen konnten nicht geladen werden.","sourceRevision":"0fcc0a173e508e9b95b3f31348cc371a7a758f31b37c5ecb8ec7ba7a62ee4434","reviewed":true},
       "es": {"text":"Error al cargar la información de permisos.","sourceRevision":"0fcc0a173e508e9b95b3f31348cc371a7a758f31b37c5ecb8ec7ba7a62ee4434","reviewed":true},
-      "pt": {"text":"Falha ao carregar as informações de permissão.","sourceRevision":"0fcc0a173e508e9b95b3f31348cc371a7a758f31b37c5ecb8ec7ba7a62ee4434","reviewed":true}
+      "pt": {"text":"Falha ao carregar as informações de permissão.","sourceRevision":"0fcc0a173e508e9b95b3f31348cc371a7a758f31b37c5ecb8ec7ba7a62ee4434","reviewed":true},
+      "ar": {"text":"فشل تحميل معلومات الصلاحيات.","sourceRevision":"0fcc0a173e508e9b95b3f31348cc371a7a758f31b37c5ecb8ec7ba7a62ee4434","reviewed":true}
     }
   },
   "permission.userFrozen": {
@@ -1631,7 +1739,8 @@
       "tr": {"text":"Hesabınız askıya alınmış ve {action} yapamaz.","sourceRevision":"55c3348cbceb3a7ca67821e1302ad2a64304308ccc8b299077d6aff993e291ec","reviewed":true},
       "de": {"text":"Dein Konto ist gesperrt und du kannst nicht {action}.","sourceRevision":"55c3348cbceb3a7ca67821e1302ad2a64304308ccc8b299077d6aff993e291ec","reviewed":true},
       "es": {"text":"Tu cuenta está suspendida y no puedes {action}.","sourceRevision":"55c3348cbceb3a7ca67821e1302ad2a64304308ccc8b299077d6aff993e291ec","reviewed":true},
-      "pt": {"text":"Sua conta está suspensa e não pode {action}.","sourceRevision":"55c3348cbceb3a7ca67821e1302ad2a64304308ccc8b299077d6aff993e291ec","reviewed":true}
+      "pt": {"text":"Sua conta está suspensa e não pode {action}.","sourceRevision":"55c3348cbceb3a7ca67821e1302ad2a64304308ccc8b299077d6aff993e291ec","reviewed":true},
+      "ar": {"text":"حسابك موقوف ولا يمكنك {action}.","sourceRevision":"55c3348cbceb3a7ca67821e1302ad2a64304308ccc8b299077d6aff993e291ec","reviewed":true}
     }
   },
   "post.notFound": {
@@ -1646,7 +1755,8 @@
       "tr": {"text":"İçerik bulunamadı.","sourceRevision":"04884a568c43325a7b209bb8cb4ade24da07599fd017ff2a189c960e06ca3b1f","reviewed":true},
       "de": {"text":"Inhalt nicht gefunden.","sourceRevision":"04884a568c43325a7b209bb8cb4ade24da07599fd017ff2a189c960e06ca3b1f","reviewed":true},
       "es": {"text":"Contenido no encontrado.","sourceRevision":"04884a568c43325a7b209bb8cb4ade24da07599fd017ff2a189c960e06ca3b1f","reviewed":true},
-      "pt": {"text":"Conteúdo não encontrado.","sourceRevision":"04884a568c43325a7b209bb8cb4ade24da07599fd017ff2a189c960e06ca3b1f","reviewed":true}
+      "pt": {"text":"Conteúdo não encontrado.","sourceRevision":"04884a568c43325a7b209bb8cb4ade24da07599fd017ff2a189c960e06ca3b1f","reviewed":true},
+      "ar": {"text":"المحتوى غير موجود.","sourceRevision":"04884a568c43325a7b209bb8cb4ade24da07599fd017ff2a189c960e06ca3b1f","reviewed":true}
     }
   },
   "post.updateFailed": {
@@ -1661,7 +1771,8 @@
       "tr": {"text":"İçerik güncellenemedi.","sourceRevision":"54323e730df7c3449cecb2878b55b4c8f7b748a7960c6f21712e8f3a4bfcd885","reviewed":true},
       "de": {"text":"Der Inhalt konnte nicht aktualisiert werden.","sourceRevision":"54323e730df7c3449cecb2878b55b4c8f7b748a7960c6f21712e8f3a4bfcd885","reviewed":true},
       "es": {"text":"Error al actualizar el contenido.","sourceRevision":"54323e730df7c3449cecb2878b55b4c8f7b748a7960c6f21712e8f3a4bfcd885","reviewed":true},
-      "pt": {"text":"Falha ao atualizar o conteúdo.","sourceRevision":"54323e730df7c3449cecb2878b55b4c8f7b748a7960c6f21712e8f3a4bfcd885","reviewed":true}
+      "pt": {"text":"Falha ao atualizar o conteúdo.","sourceRevision":"54323e730df7c3449cecb2878b55b4c8f7b748a7960c6f21712e8f3a4bfcd885","reviewed":true},
+      "ar": {"text":"فشل تحديث المحتوى.","sourceRevision":"54323e730df7c3449cecb2878b55b4c8f7b748a7960c6f21712e8f3a4bfcd885","reviewed":true}
     }
   },
   "report.createFailed": {
@@ -1676,7 +1787,8 @@
       "tr": {"text":"Bildirim gönderilemedi. Lütfen daha sonra tekrar deneyin.","sourceRevision":"4200cf89d68c0566690285c1f69695379cb84bf997d0149de871299f77b6c989","reviewed":true},
       "de": {"text":"Die Meldung konnte nicht gesendet werden. Bitte versuche es später erneut.","sourceRevision":"4200cf89d68c0566690285c1f69695379cb84bf997d0149de871299f77b6c989","reviewed":true},
       "es": {"text":"Error al enviar el informe. Inténtalo de nuevo más tarde.","sourceRevision":"4200cf89d68c0566690285c1f69695379cb84bf997d0149de871299f77b6c989","reviewed":true},
-      "pt": {"text":"Falha ao enviar a denúncia. Tente novamente mais tarde.","sourceRevision":"4200cf89d68c0566690285c1f69695379cb84bf997d0149de871299f77b6c989","reviewed":true}
+      "pt": {"text":"Falha ao enviar a denúncia. Tente novamente mais tarde.","sourceRevision":"4200cf89d68c0566690285c1f69695379cb84bf997d0149de871299f77b6c989","reviewed":true},
+      "ar": {"text":"فشل إرسال البلاغ. حاول مرة أخرى لاحقاً.","sourceRevision":"4200cf89d68c0566690285c1f69695379cb84bf997d0149de871299f77b6c989","reviewed":true}
     }
   },
   "report.duplicate": {
@@ -1691,7 +1803,8 @@
       "tr": {"text":"Zaten bildirildi ve inceleme bekliyor.","sourceRevision":"25daf5d8e66a9e3b09ea18d2029bab2d3e20a3c29a70ba47029077f1bbe05f7b","reviewed":true},
       "de": {"text":"Bereits gemeldet und wartet auf Prüfung.","sourceRevision":"25daf5d8e66a9e3b09ea18d2029bab2d3e20a3c29a70ba47029077f1bbe05f7b","reviewed":true},
       "es": {"text":"Ya se ha denunciado y está pendiente de revisión.","sourceRevision":"25daf5d8e66a9e3b09ea18d2029bab2d3e20a3c29a70ba47029077f1bbe05f7b","reviewed":true},
-      "pt": {"text":"Já denunciado e aguardando revisão.","sourceRevision":"25daf5d8e66a9e3b09ea18d2029bab2d3e20a3c29a70ba47029077f1bbe05f7b","reviewed":true}
+      "pt": {"text":"Já denunciado e aguardando revisão.","sourceRevision":"25daf5d8e66a9e3b09ea18d2029bab2d3e20a3c29a70ba47029077f1bbe05f7b","reviewed":true},
+      "ar": {"text":"تم الإبلاغ عنه بالفعل وهو بانتظار المراجعة.","sourceRevision":"25daf5d8e66a9e3b09ea18d2029bab2d3e20a3c29a70ba47029077f1bbe05f7b","reviewed":true}
     }
   },
   "report.notFound": {
@@ -1706,7 +1819,8 @@
       "tr": {"text":"Bildirim bulunamadı.","sourceRevision":"5a80e44b199350f506299e015c55992910c5966cb782b5c7970cd00561de82ba","reviewed":true},
       "de": {"text":"Meldung nicht gefunden.","sourceRevision":"5a80e44b199350f506299e015c55992910c5966cb782b5c7970cd00561de82ba","reviewed":true},
       "es": {"text":"Informe no encontrado.","sourceRevision":"5a80e44b199350f506299e015c55992910c5966cb782b5c7970cd00561de82ba","reviewed":true},
-      "pt": {"text":"Denúncia não encontrada.","sourceRevision":"5a80e44b199350f506299e015c55992910c5966cb782b5c7970cd00561de82ba","reviewed":true}
+      "pt": {"text":"Denúncia não encontrada.","sourceRevision":"5a80e44b199350f506299e015c55992910c5966cb782b5c7970cd00561de82ba","reviewed":true},
+      "ar": {"text":"البلاغ غير موجود.","sourceRevision":"5a80e44b199350f506299e015c55992910c5966cb782b5c7970cd00561de82ba","reviewed":true}
     }
   },
   "report.ownContent": {
@@ -1721,7 +1835,8 @@
       "tr": {"text":"Kendi içeriğinizi bildiremezsiniz.","sourceRevision":"9010f14eae185552a4747e53e2404e5bbcca88619c918c66c4fc06e0ce3bd89e","reviewed":true},
       "de": {"text":"Du kannst deine eigenen Inhalte nicht melden.","sourceRevision":"9010f14eae185552a4747e53e2404e5bbcca88619c918c66c4fc06e0ce3bd89e","reviewed":true},
       "es": {"text":"No puedes denunciar tu propio contenido.","sourceRevision":"9010f14eae185552a4747e53e2404e5bbcca88619c918c66c4fc06e0ce3bd89e","reviewed":true},
-      "pt": {"text":"Você não pode denunciar o próprio conteúdo.","sourceRevision":"9010f14eae185552a4747e53e2404e5bbcca88619c918c66c4fc06e0ce3bd89e","reviewed":true}
+      "pt": {"text":"Você não pode denunciar o próprio conteúdo.","sourceRevision":"9010f14eae185552a4747e53e2404e5bbcca88619c918c66c4fc06e0ce3bd89e","reviewed":true},
+      "ar": {"text":"لا يمكنك الإبلاغ عن محتواك الخاص.","sourceRevision":"9010f14eae185552a4747e53e2404e5bbcca88619c918c66c4fc06e0ce3bd89e","reviewed":true}
     }
   },
   "report.targetInvalid": {
@@ -1736,7 +1851,8 @@
       "tr": {"text":"Bildirilen içerik mevcut değil veya bildirilemez.","sourceRevision":"0def3e84d2791efb57d3af53c7d072537d9f4c404ee3db65425dd4c79e660257","reviewed":true},
       "de": {"text":"Der gemeldete Inhalt existiert nicht oder kann nicht gemeldet werden.","sourceRevision":"0def3e84d2791efb57d3af53c7d072537d9f4c404ee3db65425dd4c79e660257","reviewed":true},
       "es": {"text":"El contenido denunciado no existe o no se puede denunciar.","sourceRevision":"0def3e84d2791efb57d3af53c7d072537d9f4c404ee3db65425dd4c79e660257","reviewed":true},
-      "pt": {"text":"O conteúdo denunciado não existe ou não pode ser denunciado.","sourceRevision":"0def3e84d2791efb57d3af53c7d072537d9f4c404ee3db65425dd4c79e660257","reviewed":true}
+      "pt": {"text":"O conteúdo denunciado não existe ou não pode ser denunciado.","sourceRevision":"0def3e84d2791efb57d3af53c7d072537d9f4c404ee3db65425dd4c79e660257","reviewed":true},
+      "ar": {"text":"المحتوى المُبلَّغ عنه غير موجود أو لا يمكن الإبلاغ عنه.","sourceRevision":"0def3e84d2791efb57d3af53c7d072537d9f4c404ee3db65425dd4c79e660257","reviewed":true}
     }
   },
   "route.notFound": {
@@ -1751,7 +1867,8 @@
       "tr": {"text":"Sayfa bulunamadı. URL'yi ve istek yöntemini kontrol edin.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
       "de": {"text":"Route nicht definiert. Prüfe URL und Anfragemethode.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
       "es": {"text":"Ruta no encontrada. Revisa la URL y el método de la solicitud.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
-      "pt": {"text":"Rota não encontrada. Verifique a URL e o método da requisição.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true}
+      "pt": {"text":"Rota não encontrada. Verifique a URL e o método da requisição.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true},
+      "ar": {"text":"المسار غير موجود. تحقق من الرابط وطريقة الطلب.","sourceRevision":"ad6c3d01b892fe45b39fb5b2e73a7728f0cd19eb86021117beae18a18ab74c69","reviewed":true}
     }
   },
   "topic.category.restrictedSingle": {
@@ -1766,7 +1883,8 @@
       "tr": {"text":"Kısıtlı bir kategori konunun tek kategorisi olmalıdır.","sourceRevision":"369555c4d5264a59827083e441167306a843e324d880bcc8d7dddf21391a09c5","reviewed":true},
       "de": {"text":"Eine eingeschränkte Kategorie muss die einzige Kategorie des Themas sein.","sourceRevision":"369555c4d5264a59827083e441167306a843e324d880bcc8d7dddf21391a09c5","reviewed":true},
       "es": {"text":"Una categoría restringida debe ser la única categoría del tema.","sourceRevision":"369555c4d5264a59827083e441167306a843e324d880bcc8d7dddf21391a09c5","reviewed":true},
-      "pt": {"text":"Uma categoria restrita deve ser a única categoria do tópico.","sourceRevision":"369555c4d5264a59827083e441167306a843e324d880bcc8d7dddf21391a09c5","reviewed":true}
+      "pt": {"text":"Uma categoria restrita deve ser a única categoria do tópico.","sourceRevision":"369555c4d5264a59827083e441167306a843e324d880bcc8d7dddf21391a09c5","reviewed":true},
+      "ar": {"text":"يجب أن تكون الفئة المقيّدة الفئة الوحيدة للموضوع.","sourceRevision":"369555c4d5264a59827083e441167306a843e324d880bcc8d7dddf21391a09c5","reviewed":true}
     }
   },
   "topic.content.tooLong": {
@@ -1781,7 +1899,8 @@
       "tr": {"text":"İçerik {maxLength} karakteri aşamaz.","sourceRevision":"5fbc42c56b7fa43afa272b97481e6bcfc49d3999cf463f7280807bf124e2094b","reviewed":true},
       "de": {"text":"Der Inhalt darf nicht mehr als {maxLength} Zeichen haben.","sourceRevision":"5fbc42c56b7fa43afa272b97481e6bcfc49d3999cf463f7280807bf124e2094b","reviewed":true},
       "es": {"text":"El contenido no debe superar los {maxLength} caracteres.","sourceRevision":"5fbc42c56b7fa43afa272b97481e6bcfc49d3999cf463f7280807bf124e2094b","reviewed":true},
-      "pt": {"text":"O conteúdo não pode exceder {maxLength} caracteres.","sourceRevision":"5fbc42c56b7fa43afa272b97481e6bcfc49d3999cf463f7280807bf124e2094b","reviewed":true}
+      "pt": {"text":"O conteúdo não pode exceder {maxLength} caracteres.","sourceRevision":"5fbc42c56b7fa43afa272b97481e6bcfc49d3999cf463f7280807bf124e2094b","reviewed":true},
+      "ar": {"text":"يجب ألا يتجاوز المحتوى {maxLength} حرفاً.","sourceRevision":"5fbc42c56b7fa43afa272b97481e6bcfc49d3999cf463f7280807bf124e2094b","reviewed":true}
     }
   },
   "topic.content.tooShort": {
@@ -1796,7 +1915,8 @@
       "tr": {"text":"İçerik en az {minLength} karakter olmalıdır.","sourceRevision":"6adbb1c4f410ee4937b5199cd78dbb3c21e5b7ccacd0e1fcf5175bfe391d20a9","reviewed":true},
       "de": {"text":"Der Inhalt muss mindestens {minLength} Zeichen haben.","sourceRevision":"6adbb1c4f410ee4937b5199cd78dbb3c21e5b7ccacd0e1fcf5175bfe391d20a9","reviewed":true},
       "es": {"text":"El contenido debe tener al menos {minLength} caracteres.","sourceRevision":"6adbb1c4f410ee4937b5199cd78dbb3c21e5b7ccacd0e1fcf5175bfe391d20a9","reviewed":true},
-      "pt": {"text":"O conteúdo deve ter pelo menos {minLength} caracteres.","sourceRevision":"6adbb1c4f410ee4937b5199cd78dbb3c21e5b7ccacd0e1fcf5175bfe391d20a9","reviewed":true}
+      "pt": {"text":"O conteúdo deve ter pelo menos {minLength} caracteres.","sourceRevision":"6adbb1c4f410ee4937b5199cd78dbb3c21e5b7ccacd0e1fcf5175bfe391d20a9","reviewed":true},
+      "ar": {"text":"يجب ألا يقل المحتوى عن {minLength} حرفاً.","sourceRevision":"6adbb1c4f410ee4937b5199cd78dbb3c21e5b7ccacd0e1fcf5175bfe391d20a9","reviewed":true}
     }
   },
   "topic.dailyLimit": {
@@ -1811,7 +1931,8 @@
       "tr": {"text":"Bugün çok fazla konu yayımladınız. Yarın tekrar deneyin.","sourceRevision":"8d36113ced7914cee3b71a26bdc64f50b7a8359e48823d52d9f3b7192beff537","reviewed":true},
       "de": {"text":"Du hast heute zu viele Themen veröffentlicht. Versuche es morgen erneut.","sourceRevision":"8d36113ced7914cee3b71a26bdc64f50b7a8359e48823d52d9f3b7192beff537","reviewed":true},
       "es": {"text":"Has publicado demasiados temas hoy. Inténtalo mañana.","sourceRevision":"8d36113ced7914cee3b71a26bdc64f50b7a8359e48823d52d9f3b7192beff537","reviewed":true},
-      "pt": {"text":"Você publicou tópicos demais hoje. Tente novamente amanhã.","sourceRevision":"8d36113ced7914cee3b71a26bdc64f50b7a8359e48823d52d9f3b7192beff537","reviewed":true}
+      "pt": {"text":"Você publicou tópicos demais hoje. Tente novamente amanhã.","sourceRevision":"8d36113ced7914cee3b71a26bdc64f50b7a8359e48823d52d9f3b7192beff537","reviewed":true},
+      "ar": {"text":"نشرت مواضيع كثيرة اليوم. حاول غداً.","sourceRevision":"8d36113ced7914cee3b71a26bdc64f50b7a8359e48823d52d9f3b7192beff537","reviewed":true}
     }
   },
   "topic.discussion.closed": {
@@ -1826,7 +1947,8 @@
       "tr": {"text":"Tartışma kapatıldı. Yanıtınız yayımlanmadı.","sourceRevision":"dd7288b841504172e4d5df9811d6ae81bb3c22916c345d99fcf57092f85eabd8","reviewed":true},
       "de": {"text":"Diskussion geschlossen. Deine Antwort wurde nicht veröffentlicht.","sourceRevision":"dd7288b841504172e4d5df9811d6ae81bb3c22916c345d99fcf57092f85eabd8","reviewed":true},
       "es": {"text":"Debate cerrado. Tu respuesta no se ha publicado.","sourceRevision":"dd7288b841504172e4d5df9811d6ae81bb3c22916c345d99fcf57092f85eabd8","reviewed":true},
-      "pt": {"text":"Discussão encerrada. Sua resposta não foi publicada.","sourceRevision":"dd7288b841504172e4d5df9811d6ae81bb3c22916c345d99fcf57092f85eabd8","reviewed":true}
+      "pt": {"text":"Discussão encerrada. Sua resposta não foi publicada.","sourceRevision":"dd7288b841504172e4d5df9811d6ae81bb3c22916c345d99fcf57092f85eabd8","reviewed":true},
+      "ar": {"text":"النقاش مغلق. لم يُنشر ردك.","sourceRevision":"dd7288b841504172e4d5df9811d6ae81bb3c22916c345d99fcf57092f85eabd8","reviewed":true}
     }
   },
   "topic.notFound": {
@@ -1841,7 +1963,8 @@
       "tr": {"text":"Konu bulunamadı.","sourceRevision":"fb92ac5e638483aff77b5de54d5a1d04799a8f8471df0decf3936e070dedbdd1","reviewed":true},
       "de": {"text":"Thema nicht gefunden.","sourceRevision":"fb92ac5e638483aff77b5de54d5a1d04799a8f8471df0decf3936e070dedbdd1","reviewed":true},
       "es": {"text":"Tema no encontrado.","sourceRevision":"fb92ac5e638483aff77b5de54d5a1d04799a8f8471df0decf3936e070dedbdd1","reviewed":true},
-      "pt": {"text":"Tópico não encontrado.","sourceRevision":"fb92ac5e638483aff77b5de54d5a1d04799a8f8471df0decf3936e070dedbdd1","reviewed":true}
+      "pt": {"text":"Tópico não encontrado.","sourceRevision":"fb92ac5e638483aff77b5de54d5a1d04799a8f8471df0decf3936e070dedbdd1","reviewed":true},
+      "ar": {"text":"الموضوع غير موجود.","sourceRevision":"fb92ac5e638483aff77b5de54d5a1d04799a8f8471df0decf3936e070dedbdd1","reviewed":true}
     }
   },
   "topic.operationDenied": {
@@ -1856,7 +1979,8 @@
       "tr": {"text":"Bu konu değiştirilemez.","sourceRevision":"f6b62f45dbf22080d4410f8f8184b3e3ec735dc50822999c5fe3eb384b771bd0","reviewed":true},
       "de": {"text":"Dieses Thema kann nicht bearbeitet werden.","sourceRevision":"f6b62f45dbf22080d4410f8f8184b3e3ec735dc50822999c5fe3eb384b771bd0","reviewed":true},
       "es": {"text":"Este tema no se puede modificar.","sourceRevision":"f6b62f45dbf22080d4410f8f8184b3e3ec735dc50822999c5fe3eb384b771bd0","reviewed":true},
-      "pt": {"text":"Este tópico não pode ser alterado.","sourceRevision":"f6b62f45dbf22080d4410f8f8184b3e3ec735dc50822999c5fe3eb384b771bd0","reviewed":true}
+      "pt": {"text":"Este tópico não pode ser alterado.","sourceRevision":"f6b62f45dbf22080d4410f8f8184b3e3ec735dc50822999c5fe3eb384b771bd0","reviewed":true},
+      "ar": {"text":"لا يمكن تعديل هذا الموضوع.","sourceRevision":"f6b62f45dbf22080d4410f8f8184b3e3ec735dc50822999c5fe3eb384b771bd0","reviewed":true}
     }
   },
   "topic.ownerMismatch": {
@@ -1871,7 +1995,8 @@
       "tr": {"text":"Başka bir kullanıcının konusunu düzenleyemez veya silemezsiniz.","sourceRevision":"96608d30a6f834a0ec81b85f4d042455252c4a74c8c9aca2ac3128d58c01b144","reviewed":true},
       "de": {"text":"Du kannst keine Themen anderer Benutzer bearbeiten oder löschen.","sourceRevision":"96608d30a6f834a0ec81b85f4d042455252c4a74c8c9aca2ac3128d58c01b144","reviewed":true},
       "es": {"text":"No puedes editar ni eliminar temas de otro usuario.","sourceRevision":"96608d30a6f834a0ec81b85f4d042455252c4a74c8c9aca2ac3128d58c01b144","reviewed":true},
-      "pt": {"text":"Você não pode editar nem excluir o tópico de outro usuário.","sourceRevision":"96608d30a6f834a0ec81b85f4d042455252c4a74c8c9aca2ac3128d58c01b144","reviewed":true}
+      "pt": {"text":"Você não pode editar nem excluir o tópico de outro usuário.","sourceRevision":"96608d30a6f834a0ec81b85f4d042455252c4a74c8c9aca2ac3128d58c01b144","reviewed":true},
+      "ar": {"text":"لا يمكنك تعديل أو حذف موضوع مستخدم آخر.","sourceRevision":"96608d30a6f834a0ec81b85f4d042455252c4a74c8c9aca2ac3128d58c01b144","reviewed":true}
     }
   },
   "topic.post.cooldown": {
@@ -1886,7 +2011,8 @@
       "tr": {"text":"Yeni kullanıcılar henüz konu yayımlayamaz. {minutes} dakika sonra tekrar deneyin.","sourceRevision":"def48e67009246778b22f17df422fad2fa548deedbc54b87e56f7df5cb0849ab","reviewed":true},
       "de": {"text":"Neue Benutzer können noch keine Beiträge verfassen. Versuche es in {minutes} Minuten erneut.","sourceRevision":"def48e67009246778b22f17df422fad2fa548deedbc54b87e56f7df5cb0849ab","reviewed":true},
       "es": {"text":"Los usuarios nuevos todavía no pueden publicar. Inténtalo de nuevo en {minutes} minutos.","sourceRevision":"def48e67009246778b22f17df422fad2fa548deedbc54b87e56f7df5cb0849ab","reviewed":true},
-      "pt": {"text":"Novos usuários ainda não podem publicar. Tente novamente em {minutes} minutos.","sourceRevision":"def48e67009246778b22f17df422fad2fa548deedbc54b87e56f7df5cb0849ab","reviewed":true}
+      "pt": {"text":"Novos usuários ainda não podem publicar. Tente novamente em {minutes} minutos.","sourceRevision":"def48e67009246778b22f17df422fad2fa548deedbc54b87e56f7df5cb0849ab","reviewed":true},
+      "ar": {"text":"لا يمكن للمستخدمين الجدد النشر بعد. أعد المحاولة بعد {minutes} دقيقة.","sourceRevision":"def48e67009246778b22f17df422fad2fa548deedbc54b87e56f7df5cb0849ab","reviewed":true}
     }
   },
   "topic.saveFailed": {
@@ -1901,7 +2027,8 @@
       "tr": {"text":"Konu kaydedilemedi.","sourceRevision":"768f2d8894ce9319a54df4cc21607f245600e2c99e2ae25122aa4f95090703c1","reviewed":true},
       "de": {"text":"Das Thema konnte nicht gespeichert werden.","sourceRevision":"768f2d8894ce9319a54df4cc21607f245600e2c99e2ae25122aa4f95090703c1","reviewed":true},
       "es": {"text":"Error al guardar el tema.","sourceRevision":"768f2d8894ce9319a54df4cc21607f245600e2c99e2ae25122aa4f95090703c1","reviewed":true},
-      "pt": {"text":"Falha ao salvar o tópico.","sourceRevision":"768f2d8894ce9319a54df4cc21607f245600e2c99e2ae25122aa4f95090703c1","reviewed":true}
+      "pt": {"text":"Falha ao salvar o tópico.","sourceRevision":"768f2d8894ce9319a54df4cc21607f245600e2c99e2ae25122aa4f95090703c1","reviewed":true},
+      "ar": {"text":"فشل حفظ الموضوع.","sourceRevision":"768f2d8894ce9319a54df4cc21607f245600e2c99e2ae25122aa4f95090703c1","reviewed":true}
     }
   },
   "topic.title.tooLong": {
@@ -1916,7 +2043,8 @@
       "tr": {"text":"Başlık {maxLength} karakteri aşamaz.","sourceRevision":"b40b1e6259cb5620f71b22de9f809c4582b08ec45d12ace5dc2c57baa3ec72be","reviewed":true},
       "de": {"text":"Der Titel darf nicht mehr als {maxLength} Zeichen haben.","sourceRevision":"b40b1e6259cb5620f71b22de9f809c4582b08ec45d12ace5dc2c57baa3ec72be","reviewed":true},
       "es": {"text":"El título no debe superar los {maxLength} caracteres.","sourceRevision":"b40b1e6259cb5620f71b22de9f809c4582b08ec45d12ace5dc2c57baa3ec72be","reviewed":true},
-      "pt": {"text":"O título não pode exceder {maxLength} caracteres.","sourceRevision":"b40b1e6259cb5620f71b22de9f809c4582b08ec45d12ace5dc2c57baa3ec72be","reviewed":true}
+      "pt": {"text":"O título não pode exceder {maxLength} caracteres.","sourceRevision":"b40b1e6259cb5620f71b22de9f809c4582b08ec45d12ace5dc2c57baa3ec72be","reviewed":true},
+      "ar": {"text":"يجب ألا يتجاوز العنوان {maxLength} حرفاً.","sourceRevision":"b40b1e6259cb5620f71b22de9f809c4582b08ec45d12ace5dc2c57baa3ec72be","reviewed":true}
     }
   },
   "topic.title.tooShort": {
@@ -1931,7 +2059,8 @@
       "tr": {"text":"Başlık en az {minLength} karakter olmalıdır.","sourceRevision":"5a78793289c89f50661415e5290cc1a16ce0b82fac0c8a0061f1b73467c7df39","reviewed":true},
       "de": {"text":"Der Titel muss mindestens {minLength} Zeichen haben.","sourceRevision":"5a78793289c89f50661415e5290cc1a16ce0b82fac0c8a0061f1b73467c7df39","reviewed":true},
       "es": {"text":"El título debe tener al menos {minLength} caracteres.","sourceRevision":"5a78793289c89f50661415e5290cc1a16ce0b82fac0c8a0061f1b73467c7df39","reviewed":true},
-      "pt": {"text":"O título deve ter pelo menos {minLength} caracteres.","sourceRevision":"5a78793289c89f50661415e5290cc1a16ce0b82fac0c8a0061f1b73467c7df39","reviewed":true}
+      "pt": {"text":"O título deve ter pelo menos {minLength} caracteres.","sourceRevision":"5a78793289c89f50661415e5290cc1a16ce0b82fac0c8a0061f1b73467c7df39","reviewed":true},
+      "ar": {"text":"يجب ألا يقل العنوان عن {minLength} حرفاً.","sourceRevision":"5a78793289c89f50661415e5290cc1a16ce0b82fac0c8a0061f1b73467c7df39","reviewed":true}
     }
   },
   "trust.adjustmentFailed": {
@@ -1946,7 +2075,8 @@
       "tr": {"text":"Düzey ayarlaması başarısız: {error}","sourceRevision":"50f9be53374b0700be598fc7c17f11d3f1915f3dc34aee3494fc3df582a10a34","reviewed":true},
       "de": {"text":"Anpassung der Stufe fehlgeschlagen: {error}","sourceRevision":"50f9be53374b0700be598fc7c17f11d3f1915f3dc34aee3494fc3df582a10a34","reviewed":true},
       "es": {"text":"Error al ajustar el nivel: {error}","sourceRevision":"50f9be53374b0700be598fc7c17f11d3f1915f3dc34aee3494fc3df582a10a34","reviewed":true},
-      "pt": {"text":"Falha no ajuste de nível: {error}","sourceRevision":"50f9be53374b0700be598fc7c17f11d3f1915f3dc34aee3494fc3df582a10a34","reviewed":true}
+      "pt": {"text":"Falha no ajuste de nível: {error}","sourceRevision":"50f9be53374b0700be598fc7c17f11d3f1915f3dc34aee3494fc3df582a10a34","reviewed":true},
+      "ar": {"text":"فشل تعديل المستوى: {error}","sourceRevision":"50f9be53374b0700be598fc7c17f11d3f1915f3dc34aee3494fc3df582a10a34","reviewed":true}
     }
   },
   "trust.contentLimit": {
@@ -1961,7 +2091,8 @@
       "tr": {"text":"Gönderi başına {kind} sınırı {limit}.","sourceRevision":"b380ffa03cbb6eecf6b64d55f69fc1ecdd7bd8f0551b7a20b5278fd241d8f3a1","reviewed":true},
       "de": {"text":"Das Limit für {kind} pro Beitrag beträgt {limit}.","sourceRevision":"b380ffa03cbb6eecf6b64d55f69fc1ecdd7bd8f0551b7a20b5278fd241d8f3a1","reviewed":true},
       "es": {"text":"El límite de {kind} por publicación es {limit}.","sourceRevision":"b380ffa03cbb6eecf6b64d55f69fc1ecdd7bd8f0551b7a20b5278fd241d8f3a1","reviewed":true},
-      "pt": {"text":"O limite de {kind} por publicação é {limit}.","sourceRevision":"b380ffa03cbb6eecf6b64d55f69fc1ecdd7bd8f0551b7a20b5278fd241d8f3a1","reviewed":true}
+      "pt": {"text":"O limite de {kind} por publicação é {limit}.","sourceRevision":"b380ffa03cbb6eecf6b64d55f69fc1ecdd7bd8f0551b7a20b5278fd241d8f3a1","reviewed":true},
+      "ar": {"text":"الحد الأقصى لـ{kind} في المنشور الواحد هو {limit}.","sourceRevision":"b380ffa03cbb6eecf6b64d55f69fc1ecdd7bd8f0551b7a20b5278fd241d8f3a1","reviewed":true}
     }
   },
   "trust.dailyReplies": {
@@ -1976,7 +2107,8 @@
       "tr": {"text":"Düzeyiniz gün başına en fazla {limit} yeni yanıta izin veriyor.","sourceRevision":"6d178448acfacf4c8df2eef7d42a125e1fcfe3055b4ff76eca337e0da56dfb3c","reviewed":true},
       "de": {"text":"Deine Stufe erlaubt höchstens {limit} neue Antworten pro Tag.","sourceRevision":"6d178448acfacf4c8df2eef7d42a125e1fcfe3055b4ff76eca337e0da56dfb3c","reviewed":true},
       "es": {"text":"Tu nivel permite hasta {limit} respuestas nuevas al día.","sourceRevision":"6d178448acfacf4c8df2eef7d42a125e1fcfe3055b4ff76eca337e0da56dfb3c","reviewed":true},
-      "pt": {"text":"Seu nível permite até {limit} novas respostas por dia.","sourceRevision":"6d178448acfacf4c8df2eef7d42a125e1fcfe3055b4ff76eca337e0da56dfb3c","reviewed":true}
+      "pt": {"text":"Seu nível permite até {limit} novas respostas por dia.","sourceRevision":"6d178448acfacf4c8df2eef7d42a125e1fcfe3055b4ff76eca337e0da56dfb3c","reviewed":true},
+      "ar": {"text":"يسمح مستواك بما يصل إلى {limit} رداً جديداً في اليوم.","sourceRevision":"6d178448acfacf4c8df2eef7d42a125e1fcfe3055b4ff76eca337e0da56dfb3c","reviewed":true}
     }
   },
   "trust.dailyTopics": {
@@ -1991,7 +2123,8 @@
       "tr": {"text":"Düzeyiniz taslaklar dahil gün başına en fazla {limit} yeni konuya izin veriyor.","sourceRevision":"dda8e959bc27b779fac1e24bb80ceae4fbb5ae05fca8a1d132d0fef769b807f6","reviewed":true},
       "de": {"text":"Deine Stufe erlaubt höchstens {limit} neue Themen pro Tag, inklusive Entwürfe.","sourceRevision":"dda8e959bc27b779fac1e24bb80ceae4fbb5ae05fca8a1d132d0fef769b807f6","reviewed":true},
       "es": {"text":"Tu nivel permite hasta {limit} temas nuevos al día, incluidos los borradores.","sourceRevision":"dda8e959bc27b779fac1e24bb80ceae4fbb5ae05fca8a1d132d0fef769b807f6","reviewed":true},
-      "pt": {"text":"Seu nível permite até {limit} novos tópicos por dia, incluindo rascunhos.","sourceRevision":"dda8e959bc27b779fac1e24bb80ceae4fbb5ae05fca8a1d132d0fef769b807f6","reviewed":true}
+      "pt": {"text":"Seu nível permite até {limit} novos tópicos por dia, incluindo rascunhos.","sourceRevision":"dda8e959bc27b779fac1e24bb80ceae4fbb5ae05fca8a1d132d0fef769b807f6","reviewed":true},
+      "ar": {"text":"يسمح مستواك بما يصل إلى {limit} موضوعاً جديداً في اليوم، بما في ذلك المسودات.","sourceRevision":"dda8e959bc27b779fac1e24bb80ceae4fbb5ae05fca8a1d132d0fef769b807f6","reviewed":true}
     }
   },
   "upload.attachment.disabled": {
@@ -2006,7 +2139,8 @@
       "tr": {"text":"Ek yüklemeleri devre dışı.","sourceRevision":"624fa071a02e59e768e4906a0c3dd7114556e051b325384fddb6604cbda74494","reviewed":true},
       "de": {"text":"Anhang-Uploads sind auf dieser Website deaktiviert.","sourceRevision":"624fa071a02e59e768e4906a0c3dd7114556e051b325384fddb6604cbda74494","reviewed":true},
       "es": {"text":"Las subidas de archivos adjuntos están desactivadas.","sourceRevision":"624fa071a02e59e768e4906a0c3dd7114556e051b325384fddb6604cbda74494","reviewed":true},
-      "pt": {"text":"O envio de anexos está desativado.","sourceRevision":"624fa071a02e59e768e4906a0c3dd7114556e051b325384fddb6604cbda74494","reviewed":true}
+      "pt": {"text":"O envio de anexos está desativado.","sourceRevision":"624fa071a02e59e768e4906a0c3dd7114556e051b325384fddb6604cbda74494","reviewed":true},
+      "ar": {"text":"رفع المرفقات معطّل.","sourceRevision":"624fa071a02e59e768e4906a0c3dd7114556e051b325384fddb6604cbda74494","reviewed":true}
     }
   },
   "upload.contentReadFailed": {
@@ -2021,7 +2155,8 @@
       "tr": {"text":"Dosya içeriği okunamadı.","sourceRevision":"34920f15237051aa5f0431fe9dbe7c20e6fd8000c7f8783d12ed4d566d11064a","reviewed":true},
       "de": {"text":"Der Dateiinhalt konnte nicht gelesen werden.","sourceRevision":"34920f15237051aa5f0431fe9dbe7c20e6fd8000c7f8783d12ed4d566d11064a","reviewed":true},
       "es": {"text":"Error al leer el contenido del archivo.","sourceRevision":"34920f15237051aa5f0431fe9dbe7c20e6fd8000c7f8783d12ed4d566d11064a","reviewed":true},
-      "pt": {"text":"Falha ao ler o conteúdo do arquivo.","sourceRevision":"34920f15237051aa5f0431fe9dbe7c20e6fd8000c7f8783d12ed4d566d11064a","reviewed":true}
+      "pt": {"text":"Falha ao ler o conteúdo do arquivo.","sourceRevision":"34920f15237051aa5f0431fe9dbe7c20e6fd8000c7f8783d12ed4d566d11064a","reviewed":true},
+      "ar": {"text":"فشلت قراءة محتوى الملف.","sourceRevision":"34920f15237051aa5f0431fe9dbe7c20e6fd8000c7f8783d12ed4d566d11064a","reviewed":true}
     }
   },
   "upload.cooldown": {
@@ -2036,7 +2171,8 @@
       "tr": {"text":"Yeni kullanıcılar henüz yükleme yapamaz. {minutes} dakika sonra tekrar deneyin.","sourceRevision":"4950dae2983f70ef52aa3539a06196eee7eaff29e76ca7466dd857124e6eb9dd","reviewed":true},
       "de": {"text":"Neue Benutzer können noch nicht hochladen. Versuche es in {minutes} Minuten erneut.","sourceRevision":"4950dae2983f70ef52aa3539a06196eee7eaff29e76ca7466dd857124e6eb9dd","reviewed":true},
       "es": {"text":"Los usuarios nuevos todavía no pueden subir archivos. Inténtalo de nuevo en {minutes} minutos.","sourceRevision":"4950dae2983f70ef52aa3539a06196eee7eaff29e76ca7466dd857124e6eb9dd","reviewed":true},
-      "pt": {"text":"Novos usuários ainda não podem enviar arquivos. Tente novamente em {minutes} minutos.","sourceRevision":"4950dae2983f70ef52aa3539a06196eee7eaff29e76ca7466dd857124e6eb9dd","reviewed":true}
+      "pt": {"text":"Novos usuários ainda não podem enviar arquivos. Tente novamente em {minutes} minutos.","sourceRevision":"4950dae2983f70ef52aa3539a06196eee7eaff29e76ca7466dd857124e6eb9dd","reviewed":true},
+      "ar": {"text":"لا يمكن للمستخدمين الجدد الرفع بعد. أعد المحاولة بعد {minutes} دقيقة.","sourceRevision":"4950dae2983f70ef52aa3539a06196eee7eaff29e76ca7466dd857124e6eb9dd","reviewed":true}
     }
   },
   "upload.dailyLimit": {
@@ -2051,7 +2187,8 @@
       "tr": {"text":"Bugün {count} dosya yüklediniz ve günlük sınıra ulaştınız.","sourceRevision":"71459b6515cb1178f5a3a26692cfb7e7d085405af2bcc08061e8743428903ac5","reviewed":true},
       "de": {"text":"Du hast heute bereits {count} Dateien hochgeladen und das tägliche Limit erreicht.","sourceRevision":"71459b6515cb1178f5a3a26692cfb7e7d085405af2bcc08061e8743428903ac5","reviewed":true},
       "es": {"text":"Has subido {count} archivos hoy y has alcanzado el límite diario.","sourceRevision":"71459b6515cb1178f5a3a26692cfb7e7d085405af2bcc08061e8743428903ac5","reviewed":true},
-      "pt": {"text":"Você enviou {count} arquivos hoje e atingiu o limite diário.","sourceRevision":"71459b6515cb1178f5a3a26692cfb7e7d085405af2bcc08061e8743428903ac5","reviewed":true}
+      "pt": {"text":"Você enviou {count} arquivos hoje e atingiu o limite diário.","sourceRevision":"71459b6515cb1178f5a3a26692cfb7e7d085405af2bcc08061e8743428903ac5","reviewed":true},
+      "ar": {"text":"رفعت {count} ملفات اليوم ووصلت إلى الحد اليومي.","sourceRevision":"71459b6515cb1178f5a3a26692cfb7e7d085405af2bcc08061e8743428903ac5","reviewed":true}
     }
   },
   "upload.dailyLimit.avatar": {
@@ -2066,7 +2203,8 @@
       "tr": {"text":"Bugün {count} dosya yüklediniz. Bir avatar {fileCount} yükleme hakkı gerektirir ve sınırı aşar.","sourceRevision":"d4bfda78416d2220d393f60f791370dd166efa408e256d3cd767d8d93ec76374","reviewed":true},
       "de": {"text":"Du hast heute bereits {count} Dateien hochgeladen. Ein Avatar benötigt {fileCount} Upload-Plätze und würde das Limit überschreiten.","sourceRevision":"d4bfda78416d2220d393f60f791370dd166efa408e256d3cd767d8d93ec76374","reviewed":true},
       "es": {"text":"Has subido {count} archivos hoy. Un avatar necesita {fileCount} espacios de subida y superaría el límite.","sourceRevision":"d4bfda78416d2220d393f60f791370dd166efa408e256d3cd767d8d93ec76374","reviewed":true},
-      "pt": {"text":"Você enviou {count} arquivos hoje. Um avatar precisa de {fileCount} envios e ultrapassaria o limite.","sourceRevision":"d4bfda78416d2220d393f60f791370dd166efa408e256d3cd767d8d93ec76374","reviewed":true}
+      "pt": {"text":"Você enviou {count} arquivos hoje. Um avatar precisa de {fileCount} envios e ultrapassaria o limite.","sourceRevision":"d4bfda78416d2220d393f60f791370dd166efa408e256d3cd767d8d93ec76374","reviewed":true},
+      "ar": {"text":"رفعت {count} ملفات اليوم. الصورة الرمزية تحتاج إلى {fileCount} خانات رفع وستتجاوز الحد.","sourceRevision":"d4bfda78416d2220d393f60f791370dd166efa408e256d3cd767d8d93ec76374","reviewed":true}
     }
   },
   "upload.extension.unsupported": {
@@ -2081,7 +2219,8 @@
       "tr": {"text":"Bu dosya uzantısı desteklenmiyor. İzin verilen türler: {extensions}.","sourceRevision":"9d53d395e5d0718bc67f27b15a54f0facfcc4d39783cfbdb410074864acc8a20","reviewed":true},
       "de": {"text":"Diese Dateiendung wird nicht unterstützt. Erlaubte Typen: {extensions}.","sourceRevision":"9d53d395e5d0718bc67f27b15a54f0facfcc4d39783cfbdb410074864acc8a20","reviewed":true},
       "es": {"text":"Esta extensión de archivo no es compatible. Tipos permitidos: {extensions}.","sourceRevision":"9d53d395e5d0718bc67f27b15a54f0facfcc4d39783cfbdb410074864acc8a20","reviewed":true},
-      "pt": {"text":"Esta extensão de arquivo não é suportada. Tipos permitidos: {extensions}.","sourceRevision":"9d53d395e5d0718bc67f27b15a54f0facfcc4d39783cfbdb410074864acc8a20","reviewed":true}
+      "pt": {"text":"Esta extensão de arquivo não é suportada. Tipos permitidos: {extensions}.","sourceRevision":"9d53d395e5d0718bc67f27b15a54f0facfcc4d39783cfbdb410074864acc8a20","reviewed":true},
+      "ar": {"text":"امتداد الملف هذا غير مدعوم. الأنواع المسموح بها: {extensions}.","sourceRevision":"9d53d395e5d0718bc67f27b15a54f0facfcc4d39783cfbdb410074864acc8a20","reviewed":true}
     }
   },
   "upload.file.missing": {
@@ -2096,7 +2235,8 @@
       "tr": {"text":"Yüklemek için bir dosya seçin.","sourceRevision":"50855420327fad2babfc2aa53e0c73df923c8b1031d4876e2b4c2609f9579926","reviewed":true},
       "de": {"text":"Wähle eine Datei zum Hochladen aus.","sourceRevision":"50855420327fad2babfc2aa53e0c73df923c8b1031d4876e2b4c2609f9579926","reviewed":true},
       "es": {"text":"Selecciona un archivo para subir.","sourceRevision":"50855420327fad2babfc2aa53e0c73df923c8b1031d4876e2b4c2609f9579926","reviewed":true},
-      "pt": {"text":"Selecione um arquivo para enviar.","sourceRevision":"50855420327fad2babfc2aa53e0c73df923c8b1031d4876e2b4c2609f9579926","reviewed":true}
+      "pt": {"text":"Selecione um arquivo para enviar.","sourceRevision":"50855420327fad2babfc2aa53e0c73df923c8b1031d4876e2b4c2609f9579926","reviewed":true},
+      "ar": {"text":"اختر ملفاً للرفع.","sourceRevision":"50855420327fad2babfc2aa53e0c73df923c8b1031d4876e2b4c2609f9579926","reviewed":true}
     }
   },
   "upload.file.tooLarge": {
@@ -2111,7 +2251,8 @@
       "tr": {"text":"Dosya {maxSizeKb} KB'ı aşmamalıdır.","sourceRevision":"c1713d699131be40ee5fd4f1bb50346d1a56e26f165b757a39b3f9e004c75da8","reviewed":true},
       "de": {"text":"Die Datei darf nicht größer als {maxSizeKb} KB sein.","sourceRevision":"c1713d699131be40ee5fd4f1bb50346d1a56e26f165b757a39b3f9e004c75da8","reviewed":true},
       "es": {"text":"El archivo no debe superar los {maxSizeKb} KB.","sourceRevision":"c1713d699131be40ee5fd4f1bb50346d1a56e26f165b757a39b3f9e004c75da8","reviewed":true},
-      "pt": {"text":"O arquivo não pode exceder {maxSizeKb} KB.","sourceRevision":"c1713d699131be40ee5fd4f1bb50346d1a56e26f165b757a39b3f9e004c75da8","reviewed":true}
+      "pt": {"text":"O arquivo não pode exceder {maxSizeKb} KB.","sourceRevision":"c1713d699131be40ee5fd4f1bb50346d1a56e26f165b757a39b3f9e004c75da8","reviewed":true},
+      "ar": {"text":"يجب ألا يتجاوز الملف {maxSizeKb} KB.","sourceRevision":"c1713d699131be40ee5fd4f1bb50346d1a56e26f165b757a39b3f9e004c75da8","reviewed":true}
     }
   },
   "upload.filename.required": {
@@ -2126,7 +2267,8 @@
       "tr": {"text":"Dosya adı boş olamaz.","sourceRevision":"413644de84e75b3f253cfcc1e435555e0741dfe678aca0ac444064b6bb5aa150","reviewed":true},
       "de": {"text":"Der Dateiname darf nicht leer sein.","sourceRevision":"413644de84e75b3f253cfcc1e435555e0741dfe678aca0ac444064b6bb5aa150","reviewed":true},
       "es": {"text":"El nombre del archivo no puede estar vacío.","sourceRevision":"413644de84e75b3f253cfcc1e435555e0741dfe678aca0ac444064b6bb5aa150","reviewed":true},
-      "pt": {"text":"O nome do arquivo não pode estar vazio.","sourceRevision":"413644de84e75b3f253cfcc1e435555e0741dfe678aca0ac444064b6bb5aa150","reviewed":true}
+      "pt": {"text":"O nome do arquivo não pode estar vazio.","sourceRevision":"413644de84e75b3f253cfcc1e435555e0741dfe678aca0ac444064b6bb5aa150","reviewed":true},
+      "ar": {"text":"لا يمكن أن يكون اسم الملف فارغاً.","sourceRevision":"413644de84e75b3f253cfcc1e435555e0741dfe678aca0ac444064b6bb5aa150","reviewed":true}
     }
   },
   "upload.image.invalidContent": {
@@ -2141,7 +2283,8 @@
       "tr": {"text":"Dosya geçerli bir görsel değil.","sourceRevision":"d0820ceb09a66bbafb4616b0902bf9630e59c5e0ad43249427425a450eda9c71","reviewed":true},
       "de": {"text":"Die Datei ist kein gültiges Bild.","sourceRevision":"d0820ceb09a66bbafb4616b0902bf9630e59c5e0ad43249427425a450eda9c71","reviewed":true},
       "es": {"text":"El archivo no es una imagen válida.","sourceRevision":"d0820ceb09a66bbafb4616b0902bf9630e59c5e0ad43249427425a450eda9c71","reviewed":true},
-      "pt": {"text":"O arquivo não é uma imagem válida.","sourceRevision":"d0820ceb09a66bbafb4616b0902bf9630e59c5e0ad43249427425a450eda9c71","reviewed":true}
+      "pt": {"text":"O arquivo não é uma imagem válida.","sourceRevision":"d0820ceb09a66bbafb4616b0902bf9630e59c5e0ad43249427425a450eda9c71","reviewed":true},
+      "ar": {"text":"الملف ليس صورة صالحة.","sourceRevision":"d0820ceb09a66bbafb4616b0902bf9630e59c5e0ad43249427425a450eda9c71","reviewed":true}
     }
   },
   "upload.image.unsupported": {
@@ -2156,7 +2299,8 @@
       "tr": {"text":"Bu görsel biçimi desteklenmiyor.","sourceRevision":"ae79ea1f22dc98904aac27a021aad1907eaf03f9fc13c1148400b7d298137a79","reviewed":true},
       "de": {"text":"Dieses Bildformat wird nicht unterstützt.","sourceRevision":"ae79ea1f22dc98904aac27a021aad1907eaf03f9fc13c1148400b7d298137a79","reviewed":true},
       "es": {"text":"Este formato de imagen no es compatible.","sourceRevision":"ae79ea1f22dc98904aac27a021aad1907eaf03f9fc13c1148400b7d298137a79","reviewed":true},
-      "pt": {"text":"Este formato de imagem não é suportado.","sourceRevision":"ae79ea1f22dc98904aac27a021aad1907eaf03f9fc13c1148400b7d298137a79","reviewed":true}
+      "pt": {"text":"Este formato de imagem não é suportado.","sourceRevision":"ae79ea1f22dc98904aac27a021aad1907eaf03f9fc13c1148400b7d298137a79","reviewed":true},
+      "ar": {"text":"تنسيق الصورة هذا غير مدعوم.","sourceRevision":"ae79ea1f22dc98904aac27a021aad1907eaf03f9fc13c1148400b7d298137a79","reviewed":true}
     }
   },
   "upload.openFailed": {
@@ -2171,7 +2315,8 @@
       "tr": {"text":"Yüklenen dosya açılamadı.","sourceRevision":"d8e04474d8e4a27fcfb84e5e4ce97d3adef2fee2cf148f4ff4d20f77b1602387","reviewed":true},
       "de": {"text":"Die hochgeladene Datei konnte nicht geöffnet werden.","sourceRevision":"d8e04474d8e4a27fcfb84e5e4ce97d3adef2fee2cf148f4ff4d20f77b1602387","reviewed":true},
       "es": {"text":"Error al abrir el archivo subido.","sourceRevision":"d8e04474d8e4a27fcfb84e5e4ce97d3adef2fee2cf148f4ff4d20f77b1602387","reviewed":true},
-      "pt": {"text":"Falha ao abrir o arquivo enviado.","sourceRevision":"d8e04474d8e4a27fcfb84e5e4ce97d3adef2fee2cf148f4ff4d20f77b1602387","reviewed":true}
+      "pt": {"text":"Falha ao abrir o arquivo enviado.","sourceRevision":"d8e04474d8e4a27fcfb84e5e4ce97d3adef2fee2cf148f4ff4d20f77b1602387","reviewed":true},
+      "ar": {"text":"فشل فتح الملف المرفوع.","sourceRevision":"d8e04474d8e4a27fcfb84e5e4ce97d3adef2fee2cf148f4ff4d20f77b1602387","reviewed":true}
     }
   },
   "upload.readFailed": {
@@ -2186,7 +2331,8 @@
       "tr": {"text":"Yüklenen dosya okunamadı.","sourceRevision":"b19ec815a265b78c2998426913c4d4d3d85140ae777e334a1afacdb4b8f92c35","reviewed":true},
       "de": {"text":"Die hochgeladene Datei konnte nicht gelesen werden.","sourceRevision":"b19ec815a265b78c2998426913c4d4d3d85140ae777e334a1afacdb4b8f92c35","reviewed":true},
       "es": {"text":"Error al leer el archivo subido.","sourceRevision":"b19ec815a265b78c2998426913c4d4d3d85140ae777e334a1afacdb4b8f92c35","reviewed":true},
-      "pt": {"text":"Falha ao ler o arquivo enviado.","sourceRevision":"b19ec815a265b78c2998426913c4d4d3d85140ae777e334a1afacdb4b8f92c35","reviewed":true}
+      "pt": {"text":"Falha ao ler o arquivo enviado.","sourceRevision":"b19ec815a265b78c2998426913c4d4d3d85140ae777e334a1afacdb4b8f92c35","reviewed":true},
+      "ar": {"text":"فشلت قراءة الملف المرفوع.","sourceRevision":"b19ec815a265b78c2998426913c4d4d3d85140ae777e334a1afacdb4b8f92c35","reviewed":true}
     }
   },
   "upload.saveFailed": {
@@ -2201,7 +2347,8 @@
       "tr": {"text":"Dosya kaydedilemedi.","sourceRevision":"4fe05b2131ee6c4dce0dec059d4056678bea4ebb72ad9fc9c7fb72060e0de4a6","reviewed":true},
       "de": {"text":"Die Datei konnte nicht gespeichert werden.","sourceRevision":"4fe05b2131ee6c4dce0dec059d4056678bea4ebb72ad9fc9c7fb72060e0de4a6","reviewed":true},
       "es": {"text":"Error al guardar el archivo.","sourceRevision":"4fe05b2131ee6c4dce0dec059d4056678bea4ebb72ad9fc9c7fb72060e0de4a6","reviewed":true},
-      "pt": {"text":"Falha ao salvar o arquivo.","sourceRevision":"4fe05b2131ee6c4dce0dec059d4056678bea4ebb72ad9fc9c7fb72060e0de4a6","reviewed":true}
+      "pt": {"text":"Falha ao salvar o arquivo.","sourceRevision":"4fe05b2131ee6c4dce0dec059d4056678bea4ebb72ad9fc9c7fb72060e0de4a6","reviewed":true},
+      "ar": {"text":"فشل حفظ الملف.","sourceRevision":"4fe05b2131ee6c4dce0dec059d4056678bea4ebb72ad9fc9c7fb72060e0de4a6","reviewed":true}
     }
   },
   "upload.success": {
@@ -2216,7 +2363,8 @@
       "tr": {"text":"Yükleme tamamlandı.","sourceRevision":"036dd608654aad85840d061566293956c9df3726b8d222019d9c55f5a542ac72","reviewed":true},
       "de": {"text":"Upload abgeschlossen.","sourceRevision":"036dd608654aad85840d061566293956c9df3726b8d222019d9c55f5a542ac72","reviewed":true},
       "es": {"text":"Subida completada.","sourceRevision":"036dd608654aad85840d061566293956c9df3726b8d222019d9c55f5a542ac72","reviewed":true},
-      "pt": {"text":"Envio concluído.","sourceRevision":"036dd608654aad85840d061566293956c9df3726b8d222019d9c55f5a542ac72","reviewed":true}
+      "pt": {"text":"Envio concluído.","sourceRevision":"036dd608654aad85840d061566293956c9df3726b8d222019d9c55f5a542ac72","reviewed":true},
+      "ar": {"text":"اكتمل الرفع.","sourceRevision":"036dd608654aad85840d061566293956c9df3726b8d222019d9c55f5a542ac72","reviewed":true}
     }
   },
   "user.fetchFailed": {
@@ -2231,7 +2379,8 @@
       "tr": {"text":"Kullanıcı bilgileri yüklenemedi.","sourceRevision":"89e79b365c2fd5f7d7392e34cee77c870c346949502aa28a6ae05bc8423eda7b","reviewed":true},
       "de": {"text":"Benutzerinformationen konnten nicht geladen werden.","sourceRevision":"89e79b365c2fd5f7d7392e34cee77c870c346949502aa28a6ae05bc8423eda7b","reviewed":true},
       "es": {"text":"Error al cargar la información del usuario.","sourceRevision":"89e79b365c2fd5f7d7392e34cee77c870c346949502aa28a6ae05bc8423eda7b","reviewed":true},
-      "pt": {"text":"Falha ao carregar as informações do usuário.","sourceRevision":"89e79b365c2fd5f7d7392e34cee77c870c346949502aa28a6ae05bc8423eda7b","reviewed":true}
+      "pt": {"text":"Falha ao carregar as informações do usuário.","sourceRevision":"89e79b365c2fd5f7d7392e34cee77c870c346949502aa28a6ae05bc8423eda7b","reviewed":true},
+      "ar": {"text":"فشل تحميل معلومات المستخدم.","sourceRevision":"89e79b365c2fd5f7d7392e34cee77c870c346949502aa28a6ae05bc8423eda7b","reviewed":true}
     }
   },
   "user.notFound": {
@@ -2246,7 +2395,8 @@
       "tr": {"text":"Kullanıcı bulunamadı.","sourceRevision":"96ee3de5cefecb338af358515a3eaad1f340170df74366c3fa9ae1511086de27","reviewed":true},
       "de": {"text":"Benutzer nicht gefunden.","sourceRevision":"96ee3de5cefecb338af358515a3eaad1f340170df74366c3fa9ae1511086de27","reviewed":true},
       "es": {"text":"Usuario no encontrado.","sourceRevision":"96ee3de5cefecb338af358515a3eaad1f340170df74366c3fa9ae1511086de27","reviewed":true},
-      "pt": {"text":"Usuário não encontrado.","sourceRevision":"96ee3de5cefecb338af358515a3eaad1f340170df74366c3fa9ae1511086de27","reviewed":true}
+      "pt": {"text":"Usuário não encontrado.","sourceRevision":"96ee3de5cefecb338af358515a3eaad1f340170df74366c3fa9ae1511086de27","reviewed":true},
+      "ar": {"text":"المستخدم غير موجود.","sourceRevision":"96ee3de5cefecb338af358515a3eaad1f340170df74366c3fa9ae1511086de27","reviewed":true}
     }
   },
   "user.updateFailed": {
@@ -2261,7 +2411,8 @@
       "tr": {"text":"Kullanıcı bilgileri kaydedilemedi.","sourceRevision":"d585e15484c8e357ddd1cebd373badb3cb4accc26ac573c2c66b4ba1524ebebd","reviewed":true},
       "de": {"text":"Benutzerinformationen konnten nicht gespeichert werden.","sourceRevision":"d585e15484c8e357ddd1cebd373badb3cb4accc26ac573c2c66b4ba1524ebebd","reviewed":true},
       "es": {"text":"Error al guardar la información del usuario.","sourceRevision":"d585e15484c8e357ddd1cebd373badb3cb4accc26ac573c2c66b4ba1524ebebd","reviewed":true},
-      "pt": {"text":"Falha ao salvar as informações do usuário.","sourceRevision":"d585e15484c8e357ddd1cebd373badb3cb4accc26ac573c2c66b4ba1524ebebd","reviewed":true}
+      "pt": {"text":"Falha ao salvar as informações do usuário.","sourceRevision":"d585e15484c8e357ddd1cebd373badb3cb4accc26ac573c2c66b4ba1524ebebd","reviewed":true},
+      "ar": {"text":"فشل حفظ معلومات المستخدم.","sourceRevision":"d585e15484c8e357ddd1cebd373badb3cb4accc26ac573c2c66b4ba1524ebebd","reviewed":true}
     }
   },
   "user.updateSuccess": {
@@ -2276,7 +2427,8 @@
       "tr": {"text":"Kullanıcı bilgileri kaydedildi.","sourceRevision":"d83b9e50d19bb3117365d717837fc7e75d3b6e93a9db2ead4501f6a27838cc8b","reviewed":true},
       "de": {"text":"Benutzerinformationen gespeichert.","sourceRevision":"d83b9e50d19bb3117365d717837fc7e75d3b6e93a9db2ead4501f6a27838cc8b","reviewed":true},
       "es": {"text":"Información del usuario guardada.","sourceRevision":"d83b9e50d19bb3117365d717837fc7e75d3b6e93a9db2ead4501f6a27838cc8b","reviewed":true},
-      "pt": {"text":"Informações do usuário salvas.","sourceRevision":"d83b9e50d19bb3117365d717837fc7e75d3b6e93a9db2ead4501f6a27838cc8b","reviewed":true}
+      "pt": {"text":"Informações do usuário salvas.","sourceRevision":"d83b9e50d19bb3117365d717837fc7e75d3b6e93a9db2ead4501f6a27838cc8b","reviewed":true},
+      "ar": {"text":"تم حفظ معلومات المستخدم.","sourceRevision":"d83b9e50d19bb3117365d717837fc7e75d3b6e93a9db2ead4501f6a27838cc8b","reviewed":true}
     }
   }
 }

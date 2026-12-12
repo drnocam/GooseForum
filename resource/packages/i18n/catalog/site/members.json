@@ -11,7 +11,8 @@
       "tr": {"text":"Toplulukta henüz gösterilecek üye yok.","sourceRevision":"0713efe110aedda7b21e65a7db744e7a19c4ad79c240e87507e515fda5c203c5","reviewed":true},
       "de": {"text":"Es gibt noch keine Mitglieder zum Anzeigen.","sourceRevision":"0713efe110aedda7b21e65a7db744e7a19c4ad79c240e87507e515fda5c203c5","reviewed":true},
       "es": {"text":"Todavía no hay miembros que mostrar.","sourceRevision":"0713efe110aedda7b21e65a7db744e7a19c4ad79c240e87507e515fda5c203c5","reviewed":true},
-      "pt": {"text":"Ainda não há membros para exibir.","sourceRevision":"0713efe110aedda7b21e65a7db744e7a19c4ad79c240e87507e515fda5c203c5","reviewed":true}
+      "pt": {"text":"Ainda não há membros para exibir.","sourceRevision":"0713efe110aedda7b21e65a7db744e7a19c4ad79c240e87507e515fda5c203c5","reviewed":true},
+      "ar": {"text":"لا يوجد أعضاء لعرضهم بعد.","sourceRevision":"0713efe110aedda7b21e65a7db744e7a19c4ad79c240e87507e515fda5c203c5","reviewed":true}
     }
   },
   "emptyTitle": {
@@ -26,7 +27,8 @@
       "tr": {"text":"Henüz üye yok","sourceRevision":"958e46fdb16f64dc8bc2f62b0ae2dd58e9b630f5b8d770888072269e260e18e0","reviewed":true},
       "de": {"text":"Noch keine Mitglieder","sourceRevision":"958e46fdb16f64dc8bc2f62b0ae2dd58e9b630f5b8d770888072269e260e18e0","reviewed":true},
       "es": {"text":"Aún no hay miembros","sourceRevision":"958e46fdb16f64dc8bc2f62b0ae2dd58e9b630f5b8d770888072269e260e18e0","reviewed":true},
-      "pt": {"text":"Nenhum membro ainda","sourceRevision":"958e46fdb16f64dc8bc2f62b0ae2dd58e9b630f5b8d770888072269e260e18e0","reviewed":true}
+      "pt": {"text":"Nenhum membro ainda","sourceRevision":"958e46fdb16f64dc8bc2f62b0ae2dd58e9b630f5b8d770888072269e260e18e0","reviewed":true},
+      "ar": {"text":"لا يوجد أعضاء بعد","sourceRevision":"958e46fdb16f64dc8bc2f62b0ae2dd58e9b630f5b8d770888072269e260e18e0","reviewed":true}
     }
   },
   "joinedAt": {
@@ -41,7 +43,8 @@
       "tr": {"text":"{date} tarihinde katıldı","sourceRevision":"2233a024fde61dad6c7b349c45a186ba568bab23247f480f7b77956d59db62d2","reviewed":true},
       "de": {"text":"Beigetreten am {date}","sourceRevision":"2233a024fde61dad6c7b349c45a186ba568bab23247f480f7b77956d59db62d2","reviewed":true},
       "es": {"text":"Se unió el {date}","sourceRevision":"2233a024fde61dad6c7b349c45a186ba568bab23247f480f7b77956d59db62d2","reviewed":true},
-      "pt": {"text":"Entrou em {date}","sourceRevision":"2233a024fde61dad6c7b349c45a186ba568bab23247f480f7b77956d59db62d2","reviewed":true}
+      "pt": {"text":"Entrou em {date}","sourceRevision":"2233a024fde61dad6c7b349c45a186ba568bab23247f480f7b77956d59db62d2","reviewed":true},
+      "ar": {"text":"انضم في {date}","sourceRevision":"2233a024fde61dad6c7b349c45a186ba568bab23247f480f7b77956d59db62d2","reviewed":true}
     }
   },
   "next": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Sonraki","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "de": {"text":"Weiter","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "es": {"text":"Siguiente","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
-      "pt": {"text":"Próxima","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true}
+      "pt": {"text":"Próxima","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
+      "ar": {"text":"التالي","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true}
     }
   },
   "noBio": {
@@ -71,7 +75,8 @@
       "tr": {"text":"Bu üye henüz kendisi hakkında bir bilgi eklememiş.","sourceRevision":"c211a2f8e8be373853bbc87eabe12393556bad3b84cb63a147d1eac156f0f3b2","reviewed":true},
       "de": {"text":"Dieses Mitglied hat noch keine Biografie hinzugefügt.","sourceRevision":"c211a2f8e8be373853bbc87eabe12393556bad3b84cb63a147d1eac156f0f3b2","reviewed":true},
       "es": {"text":"Este miembro aún no ha añadido una biografía.","sourceRevision":"c211a2f8e8be373853bbc87eabe12393556bad3b84cb63a147d1eac156f0f3b2","reviewed":true},
-      "pt": {"text":"Este membro ainda não preencheu a biografia.","sourceRevision":"c211a2f8e8be373853bbc87eabe12393556bad3b84cb63a147d1eac156f0f3b2","reviewed":true}
+      "pt": {"text":"Este membro ainda não preencheu a biografia.","sourceRevision":"c211a2f8e8be373853bbc87eabe12393556bad3b84cb63a147d1eac156f0f3b2","reviewed":true},
+      "ar": {"text":"لم يضف هذا العضو نبذة تعريفية بعد.","sourceRevision":"c211a2f8e8be373853bbc87eabe12393556bad3b84cb63a147d1eac156f0f3b2","reviewed":true}
     }
   },
   "noMatches": {
@@ -87,7 +92,8 @@
       "tr": {"text":"Eşleşen üye bulunamadı","sourceRevision":"49eb2d40fe56fc9e5ae7bf6fab5e55c68d45cc2e42084f87c70eb7f22fe656bb","reviewed":true},
       "de": {"text":"Keine passenden Mitglieder","sourceRevision":"49eb2d40fe56fc9e5ae7bf6fab5e55c68d45cc2e42084f87c70eb7f22fe656bb","reviewed":true},
       "es": {"text":"No hay miembros que coincidan","sourceRevision":"49eb2d40fe56fc9e5ae7bf6fab5e55c68d45cc2e42084f87c70eb7f22fe656bb","reviewed":true},
-      "pt": {"text":"Nenhum membro corresponde à busca","sourceRevision":"49eb2d40fe56fc9e5ae7bf6fab5e55c68d45cc2e42084f87c70eb7f22fe656bb","reviewed":true}
+      "pt": {"text":"Nenhum membro corresponde à busca","sourceRevision":"49eb2d40fe56fc9e5ae7bf6fab5e55c68d45cc2e42084f87c70eb7f22fe656bb","reviewed":true},
+      "ar": {"text":"لا يوجد أعضاء مطابقون","sourceRevision":"49eb2d40fe56fc9e5ae7bf6fab5e55c68d45cc2e42084f87c70eb7f22fe656bb","reviewed":true}
     }
   },
   "pagination": {
@@ -102,7 +108,8 @@
       "tr": {"text":"Üye sayfaları","sourceRevision":"bd8eacbfb8bad00dc7390db211c2bcc449027b82b9a06d6b1ca2642eaff9fb64","reviewed":true},
       "de": {"text":"Mitgliederseiten","sourceRevision":"bd8eacbfb8bad00dc7390db211c2bcc449027b82b9a06d6b1ca2642eaff9fb64","reviewed":true},
       "es": {"text":"Páginas de miembros","sourceRevision":"bd8eacbfb8bad00dc7390db211c2bcc449027b82b9a06d6b1ca2642eaff9fb64","reviewed":true},
-      "pt": {"text":"Paginação de membros","sourceRevision":"bd8eacbfb8bad00dc7390db211c2bcc449027b82b9a06d6b1ca2642eaff9fb64","reviewed":true}
+      "pt": {"text":"Paginação de membros","sourceRevision":"bd8eacbfb8bad00dc7390db211c2bcc449027b82b9a06d6b1ca2642eaff9fb64","reviewed":true},
+      "ar": {"text":"صفحات الأعضاء","sourceRevision":"bd8eacbfb8bad00dc7390db211c2bcc449027b82b9a06d6b1ca2642eaff9fb64","reviewed":true}
     }
   },
   "prestige": {
@@ -117,7 +124,8 @@
       "tr": {"text":"İtibar","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true},
       "de": {"text":"Ansehen","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true},
       "es": {"text":"Prestigio","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true},
-      "pt": {"text":"Prestígio","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true}
+      "pt": {"text":"Prestígio","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true},
+      "ar": {"text":"المكانة","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true}
     }
   },
   "previous": {
@@ -132,7 +140,8 @@
       "tr": {"text":"Önceki","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "de": {"text":"Zurück","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "es": {"text":"Anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
-      "pt": {"text":"Anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true}
+      "pt": {"text":"Anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
+      "ar": {"text":"السابق","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true}
     }
   },
   "replies": {
@@ -147,7 +156,8 @@
       "tr": {"text":"Yanıt","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "de": {"text":"Antworten","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "es": {"text":"Respuestas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
-      "pt": {"text":"Respostas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
+      "pt": {"text":"Respostas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
+      "ar": {"text":"الردود","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
     }
   },
   "searchNames": {
@@ -163,7 +173,8 @@
       "tr": {"text":"Kullanıcı adı veya takma adla ara","sourceRevision":"a85ec3a78e482761171c513353bf9f311b35acf60c13b4371de5f173a71e54c3","reviewed":true},
       "de": {"text":"Nach Benutzername oder Spitzname suchen","sourceRevision":"a85ec3a78e482761171c513353bf9f311b35acf60c13b4371de5f173a71e54c3","reviewed":true},
       "es": {"text":"Buscar por nombre de usuario o apodo","sourceRevision":"a85ec3a78e482761171c513353bf9f311b35acf60c13b4371de5f173a71e54c3","reviewed":true},
-      "pt": {"text":"Buscar por nome de usuário ou apelido","sourceRevision":"a85ec3a78e482761171c513353bf9f311b35acf60c13b4371de5f173a71e54c3","reviewed":true}
+      "pt": {"text":"Buscar por nome de usuário ou apelido","sourceRevision":"a85ec3a78e482761171c513353bf9f311b35acf60c13b4371de5f173a71e54c3","reviewed":true},
+      "ar": {"text":"ابحث بالاسم أو الاسم المستعار","sourceRevision":"a85ec3a78e482761171c513353bf9f311b35acf60c13b4371de5f173a71e54c3","reviewed":true}
     }
   },
   "subtitle": {
@@ -178,7 +189,8 @@
       "tr": {"text":"Bu topluluğu birlikte oluşturan insanlarla tanışın.","sourceRevision":"7a025ca7752e7d44641b8bce0ea94605a2aa2ea54596808502073aec32d687fc","reviewed":true},
       "de": {"text":"Lerne die Menschen kennen, die diese Community gemeinsam aufbauen.","sourceRevision":"7a025ca7752e7d44641b8bce0ea94605a2aa2ea54596808502073aec32d687fc","reviewed":true},
       "es": {"text":"Conoce a las personas que construyen juntas esta comunidad.","sourceRevision":"7a025ca7752e7d44641b8bce0ea94605a2aa2ea54596808502073aec32d687fc","reviewed":true},
-      "pt": {"text":"Conheça as pessoas que constroem esta comunidade juntas.","sourceRevision":"7a025ca7752e7d44641b8bce0ea94605a2aa2ea54596808502073aec32d687fc","reviewed":true}
+      "pt": {"text":"Conheça as pessoas que constroem esta comunidade juntas.","sourceRevision":"7a025ca7752e7d44641b8bce0ea94605a2aa2ea54596808502073aec32d687fc","reviewed":true},
+      "ar": {"text":"تعرّف على الأشخاص الذين يبنون هذا المجتمع معًا.","sourceRevision":"7a025ca7752e7d44641b8bce0ea94605a2aa2ea54596808502073aec32d687fc","reviewed":true}
     }
   },
   "title": {
@@ -193,7 +205,8 @@
       "tr": {"text":"Tüm üyeler","sourceRevision":"26c8371cbbc7e767f0d7f0c6c6997a4abb84cd6a7fbc1f6b88da8e57014b8605","reviewed":true},
       "de": {"text":"Alle Mitglieder","sourceRevision":"26c8371cbbc7e767f0d7f0c6c6997a4abb84cd6a7fbc1f6b88da8e57014b8605","reviewed":true},
       "es": {"text":"Todos los miembros","sourceRevision":"26c8371cbbc7e767f0d7f0c6c6997a4abb84cd6a7fbc1f6b88da8e57014b8605","reviewed":true},
-      "pt": {"text":"Todos os membros","sourceRevision":"26c8371cbbc7e767f0d7f0c6c6997a4abb84cd6a7fbc1f6b88da8e57014b8605","reviewed":true}
+      "pt": {"text":"Todos os membros","sourceRevision":"26c8371cbbc7e767f0d7f0c6c6997a4abb84cd6a7fbc1f6b88da8e57014b8605","reviewed":true},
+      "ar": {"text":"جميع الأعضاء","sourceRevision":"26c8371cbbc7e767f0d7f0c6c6997a4abb84cd6a7fbc1f6b88da8e57014b8605","reviewed":true}
     }
   },
   "topics": {
@@ -208,7 +221,8 @@
       "tr": {"text":"Konu","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "de": {"text":"Themen","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "es": {"text":"Temas","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
-      "pt": {"text":"Tópicos","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true}
+      "pt": {"text":"Tópicos","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
+      "ar": {"text":"المواضيع","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true}
     }
   }
 }

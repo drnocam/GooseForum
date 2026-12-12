@@ -11,7 +11,8 @@
       "tr": {"text":"Gönderi ile başvur","sourceRevision":"9abe44c03c4c8202ef7741105d8000d05b7e938becb85f3b80f0e66a0ad509b8","reviewed":true},
       "de": {"text":"Bewerbung einreichen","sourceRevision":"9abe44c03c4c8202ef7741105d8000d05b7e938becb85f3b80f0e66a0ad509b8","reviewed":true},
       "es": {"text":"Enviar solicitud","sourceRevision":"9abe44c03c4c8202ef7741105d8000d05b7e938becb85f3b80f0e66a0ad509b8","reviewed":true},
-      "pt": {"text":"Enviar solicitação","sourceRevision":"9abe44c03c4c8202ef7741105d8000d05b7e938becb85f3b80f0e66a0ad509b8","reviewed":true}
+      "pt": {"text":"Enviar solicitação","sourceRevision":"9abe44c03c4c8202ef7741105d8000d05b7e938becb85f3b80f0e66a0ad509b8","reviewed":true},
+      "ar": {"text":"تقديم طلب نشر","sourceRevision":"9abe44c03c4c8202ef7741105d8000d05b7e938becb85f3b80f0e66a0ad509b8","reviewed":true}
     }
   },
   "applyDescription": {
@@ -26,7 +27,8 @@
       "tr": {"text":"Site adını, açıklamasını, adresini ve logosunu bir gönderi olarak paylaşın. Yönetici incelemesinden sonra burada görünür.","sourceRevision":"2b931e89a9820805454f525fd4bb229177f85fb2f75d849253d5ab08b3ddc1c5","reviewed":true},
       "de": {"text":"Reiche deinen Seitennamen, deine Beschreibung, URL und dein Logo ein. Nach Prüfung durch den Administrator erscheint er hier.","sourceRevision":"2b931e89a9820805454f525fd4bb229177f85fb2f75d849253d5ab08b3ddc1c5","reviewed":true},
       "es": {"text":"Envía el nombre de tu sitio, su descripción, la URL y el logotipo. Aparecerá aquí tras la revisión del administrador.","sourceRevision":"2b931e89a9820805454f525fd4bb229177f85fb2f75d849253d5ab08b3ddc1c5","reviewed":true},
-      "pt": {"text":"Publique o nome, a descrição, o endereço e o logo do seu site. Ele aparecerá aqui após a análise do administrador.","sourceRevision":"2b931e89a9820805454f525fd4bb229177f85fb2f75d849253d5ab08b3ddc1c5","reviewed":true}
+      "pt": {"text":"Publique o nome, a descrição, o endereço e o logo do seu site. Ele aparecerá aqui após a análise do administrador.","sourceRevision":"2b931e89a9820805454f525fd4bb229177f85fb2f75d849253d5ab08b3ddc1c5","reviewed":true},
+      "ar": {"text":"أرسل اسم موقعك ووصفه وعنوانه وشعاره. سيظهر هنا بعد مراجعة المدير.","sourceRevision":"2b931e89a9820805454f525fd4bb229177f85fb2f75d849253d5ab08b3ddc1c5","reviewed":true}
     }
   },
   "applyTitle": {
@@ -41,7 +43,8 @@
       "tr": {"text":"Bağlantı başvurusu yap","sourceRevision":"f721918058122074b56237af0e30ba03894715f32680a61a2ca504c973d10d27","reviewed":true},
       "de": {"text":"Link beantragen","sourceRevision":"f721918058122074b56237af0e30ba03894715f32680a61a2ca504c973d10d27","reviewed":true},
       "es": {"text":"Solicitar un enlace","sourceRevision":"f721918058122074b56237af0e30ba03894715f32680a61a2ca504c973d10d27","reviewed":true},
-      "pt": {"text":"Solicitar link","sourceRevision":"f721918058122074b56237af0e30ba03894715f32680a61a2ca504c973d10d27","reviewed":true}
+      "pt": {"text":"Solicitar link","sourceRevision":"f721918058122074b56237af0e30ba03894715f32680a61a2ca504c973d10d27","reviewed":true},
+      "ar": {"text":"طلب إضافة رابط","sourceRevision":"f721918058122074b56237af0e30ba03894715f32680a61a2ca504c973d10d27","reviewed":true}
     }
   },
   "emptyDescription": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Site henüz hiçbir bağlantı yapılandırmadı.","sourceRevision":"e05fca6c228478f924b8ebba8125b5afd7ba3f139166b35c7b9999ad27f6d30c","reviewed":true},
       "de": {"text":"Es sind noch keine Partnerlinks konfiguriert.","sourceRevision":"e05fca6c228478f924b8ebba8125b5afd7ba3f139166b35c7b9999ad27f6d30c","reviewed":true},
       "es": {"text":"Aún no se ha configurado ningún enlace de amistad.","sourceRevision":"e05fca6c228478f924b8ebba8125b5afd7ba3f139166b35c7b9999ad27f6d30c","reviewed":true},
-      "pt": {"text":"Nenhum link amigo foi configurado ainda.","sourceRevision":"e05fca6c228478f924b8ebba8125b5afd7ba3f139166b35c7b9999ad27f6d30c","reviewed":true}
+      "pt": {"text":"Nenhum link amigo foi configurado ainda.","sourceRevision":"e05fca6c228478f924b8ebba8125b5afd7ba3f139166b35c7b9999ad27f6d30c","reviewed":true},
+      "ar": {"text":"لم تُضف أي روابط صديقة بعد.","sourceRevision":"e05fca6c228478f924b8ebba8125b5afd7ba3f139166b35c7b9999ad27f6d30c","reviewed":true}
     }
   },
   "emptyTitle": {
@@ -71,7 +75,8 @@
       "tr": {"text":"Henüz bağlantı yok","sourceRevision":"46314c3c40d6164efb1700c53531f59c4393afff97d04bd99dc2dbc0d0bd8432","reviewed":true},
       "de": {"text":"Keine Links","sourceRevision":"46314c3c40d6164efb1700c53531f59c4393afff97d04bd99dc2dbc0d0bd8432","reviewed":true},
       "es": {"text":"Sin enlaces","sourceRevision":"46314c3c40d6164efb1700c53531f59c4393afff97d04bd99dc2dbc0d0bd8432","reviewed":true},
-      "pt": {"text":"Nenhum link","sourceRevision":"46314c3c40d6164efb1700c53531f59c4393afff97d04bd99dc2dbc0d0bd8432","reviewed":true}
+      "pt": {"text":"Nenhum link","sourceRevision":"46314c3c40d6164efb1700c53531f59c4393afff97d04bd99dc2dbc0d0bd8432","reviewed":true},
+      "ar": {"text":"لا توجد روابط","sourceRevision":"46314c3c40d6164efb1700c53531f59c4393afff97d04bd99dc2dbc0d0bd8432","reviewed":true}
     }
   },
   "principles.healthy": {
@@ -86,7 +91,8 @@
       "tr": {"text":"İçeriği sağlıklı ve uzun süre erişilebilir olmalı.","sourceRevision":"9c9fdb147c8a5acdd196ea43e3cc676fdaf673b276c66c8467fc5398c0c6137b","reviewed":true},
       "de": {"text":"Gesunde Inhalte und langfristige Erreichbarkeit.","sourceRevision":"9c9fdb147c8a5acdd196ea43e3cc676fdaf673b276c66c8467fc5398c0c6137b","reviewed":true},
       "es": {"text":"Contenido sano y disponibilidad a largo plazo.","sourceRevision":"9c9fdb147c8a5acdd196ea43e3cc676fdaf673b276c66c8467fc5398c0c6137b","reviewed":true},
-      "pt": {"text":"Conteúdo saudável e disponível a longo prazo.","sourceRevision":"9c9fdb147c8a5acdd196ea43e3cc676fdaf673b276c66c8467fc5398c0c6137b","reviewed":true}
+      "pt": {"text":"Conteúdo saudável e disponível a longo prazo.","sourceRevision":"9c9fdb147c8a5acdd196ea43e3cc676fdaf673b276c66c8467fc5398c0c6137b","reviewed":true},
+      "ar": {"text":"محتوى سليم وإتاحة طويلة الأمد.","sourceRevision":"9c9fdb147c8a5acdd196ea43e3cc676fdaf673b276c66c8467fc5398c0c6137b","reviewed":true}
     }
   },
   "principles.relevant": {
@@ -101,7 +107,8 @@
       "tr": {"text":"Teknoloji, açık kaynak ve topluluk siteleri tercih edilir.","sourceRevision":"ce7590e410dfe657f6b5f680f974245912d46331e2ab92c3d295a25faabb0e24","reviewed":true},
       "de": {"text":"Tech-, Open-Source- und Community-Seiten werden bevorzugt.","sourceRevision":"ce7590e410dfe657f6b5f680f974245912d46331e2ab92c3d295a25faabb0e24","reviewed":true},
       "es": {"text":"Se prefieren sitios de tecnología, código abierto y comunidad.","sourceRevision":"ce7590e410dfe657f6b5f680f974245912d46331e2ab92c3d295a25faabb0e24","reviewed":true},
-      "pt": {"text":"Priorizamos sites de tecnologia, código aberto e comunidades.","sourceRevision":"ce7590e410dfe657f6b5f680f974245912d46331e2ab92c3d295a25faabb0e24","reviewed":true}
+      "pt": {"text":"Priorizamos sites de tecnologia, código aberto e comunidades.","sourceRevision":"ce7590e410dfe657f6b5f680f974245912d46331e2ab92c3d295a25faabb0e24","reviewed":true},
+      "ar": {"text":"تُفضّل المواقع التقنية ومفتوحة المصدر ومواقع المجتمع.","sourceRevision":"ce7590e410dfe657f6b5f680f974245912d46331e2ab92c3d295a25faabb0e24","reviewed":true}
     }
   },
   "principles.stable": {
@@ -116,7 +123,8 @@
       "tr": {"text":"Site bilgileri açık olmalı ve logo adresi kararlı çalışmalıdır.","sourceRevision":"051bd09fdd72ca6949633c5ef64b4cb0429cf37386c91a38337c35c399f79f49","reviewed":true},
       "de": {"text":"Klare Seiteninformationen und eine stabile Logo-URL.","sourceRevision":"051bd09fdd72ca6949633c5ef64b4cb0429cf37386c91a38337c35c399f79f49","reviewed":true},
       "es": {"text":"Información clara del sitio y una URL de logotipo estable.","sourceRevision":"051bd09fdd72ca6949633c5ef64b4cb0429cf37386c91a38337c35c399f79f49","reviewed":true},
-      "pt": {"text":"Informações claras do site e URL do logo estável.","sourceRevision":"051bd09fdd72ca6949633c5ef64b4cb0429cf37386c91a38337c35c399f79f49","reviewed":true}
+      "pt": {"text":"Informações claras do site e URL do logo estável.","sourceRevision":"051bd09fdd72ca6949633c5ef64b4cb0429cf37386c91a38337c35c399f79f49","reviewed":true},
+      "ar": {"text":"معلومات واضحة عن الموقع وعنوان شعار ثابت.","sourceRevision":"051bd09fdd72ca6949633c5ef64b4cb0429cf37386c91a38337c35c399f79f49","reviewed":true}
     }
   },
   "principlesTitle": {
@@ -131,7 +139,8 @@
       "tr": {"text":"Listeleme ilkeleri","sourceRevision":"28d9840c3d91515c7cab5a1ee4ff3b290f001d2ed0bef42b5fc83235eb484483","reviewed":true},
       "de": {"text":"Aufnahmekriterien","sourceRevision":"28d9840c3d91515c7cab5a1ee4ff3b290f001d2ed0bef42b5fc83235eb484483","reviewed":true},
       "es": {"text":"Criterios de inclusión","sourceRevision":"28d9840c3d91515c7cab5a1ee4ff3b290f001d2ed0bef42b5fc83235eb484483","reviewed":true},
-      "pt": {"text":"Critérios de inclusão","sourceRevision":"28d9840c3d91515c7cab5a1ee4ff3b290f001d2ed0bef42b5fc83235eb484483","reviewed":true}
+      "pt": {"text":"Critérios de inclusão","sourceRevision":"28d9840c3d91515c7cab5a1ee4ff3b290f001d2ed0bef42b5fc83235eb484483","reviewed":true},
+      "ar": {"text":"معايير الإدراج","sourceRevision":"28d9840c3d91515c7cab5a1ee4ff3b290f001d2ed0bef42b5fc83235eb484483","reviewed":true}
     }
   },
   "subtitle": {
@@ -146,7 +155,8 @@
       "tr": {"text":"Topluluk ortakları, açık kaynak projeleri ve ziyaret etmeye değer dost siteler.","sourceRevision":"119b83e6679d8c7970f8bc3cdd063eaa634158754f47a9880d9977f52ce09207","reviewed":true},
       "de": {"text":"Community-Partner, Open-Source-Projekte und empfehlenswerte Seiten.","sourceRevision":"119b83e6679d8c7970f8bc3cdd063eaa634158754f47a9880d9977f52ce09207","reviewed":true},
       "es": {"text":"Socios de la comunidad, proyectos de código abierto y sitios amigos que vale la pena visitar.","sourceRevision":"119b83e6679d8c7970f8bc3cdd063eaa634158754f47a9880d9977f52ce09207","reviewed":true},
-      "pt": {"text":"Parceiros da comunidade, projetos de código aberto e sites amigos que valem a visita.","sourceRevision":"119b83e6679d8c7970f8bc3cdd063eaa634158754f47a9880d9977f52ce09207","reviewed":true}
+      "pt": {"text":"Parceiros da comunidade, projetos de código aberto e sites amigos que valem a visita.","sourceRevision":"119b83e6679d8c7970f8bc3cdd063eaa634158754f47a9880d9977f52ce09207","reviewed":true},
+      "ar": {"text":"شركاء المجتمع ومشاريع المصادر المفتوحة والمواقع الصديقة التي تستحق الزيارة.","sourceRevision":"119b83e6679d8c7970f8bc3cdd063eaa634158754f47a9880d9977f52ce09207","reviewed":true}
     }
   },
   "title": {
@@ -161,7 +171,8 @@
       "tr": {"text":"Bağlantılar","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true},
       "de": {"text":"Links","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true},
       "es": {"text":"Enlaces","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true},
-      "pt": {"text":"Links amigos","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true}
+      "pt": {"text":"Links amigos","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true},
+      "ar": {"text":"الروابط","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true}
     }
   }
 }

@@ -11,7 +11,8 @@
       "tr": {"text":"Hesap","sourceRevision":"16dde2d87d701ecfa53143e6c70daff71445f5d29265fe160d503e0b9b03a0d5","reviewed":true},
       "de": {"text":"Kontoeinstellungen","sourceRevision":"16dde2d87d701ecfa53143e6c70daff71445f5d29265fe160d503e0b9b03a0d5","reviewed":true},
       "es": {"text":"Cuenta","sourceRevision":"16dde2d87d701ecfa53143e6c70daff71445f5d29265fe160d503e0b9b03a0d5","reviewed":true},
-      "pt": {"text":"Conta","sourceRevision":"16dde2d87d701ecfa53143e6c70daff71445f5d29265fe160d503e0b9b03a0d5","reviewed":true}
+      "pt": {"text":"Conta","sourceRevision":"16dde2d87d701ecfa53143e6c70daff71445f5d29265fe160d503e0b9b03a0d5","reviewed":true},
+      "ar": {"text":"الحساب","sourceRevision":"16dde2d87d701ecfa53143e6c70daff71445f5d29265fe160d503e0b9b03a0d5","reviewed":true}
     }
   },
   "actions": {
@@ -26,7 +27,8 @@
       "tr": {"text":"İşlemler","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "de": {"text":"Aktionen","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "es": {"text":"Acciones","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
-      "pt": {"text":"Ações","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
+      "pt": {"text":"Ações","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "ar": {"text":"الإجراءات","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
   },
   "allTrustLevels": {
@@ -41,7 +43,8 @@
       "tr": {"text":"Tüm düzeyler","sourceRevision":"fab0aa83e485c01b245696269ae9b58096f5c1e74cb4d19b4e55e9cfe1ef88fd","reviewed":true},
       "de": {"text":"Alle Stufen","sourceRevision":"fab0aa83e485c01b245696269ae9b58096f5c1e74cb4d19b4e55e9cfe1ef88fd","reviewed":true},
       "es": {"text":"Todos los niveles","sourceRevision":"fab0aa83e485c01b245696269ae9b58096f5c1e74cb4d19b4e55e9cfe1ef88fd","reviewed":true},
-      "pt": {"text":"Todos os níveis","sourceRevision":"fab0aa83e485c01b245696269ae9b58096f5c1e74cb4d19b4e55e9cfe1ef88fd","reviewed":true}
+      "pt": {"text":"Todos os níveis","sourceRevision":"fab0aa83e485c01b245696269ae9b58096f5c1e74cb4d19b4e55e9cfe1ef88fd","reviewed":true},
+      "ar": {"text":"كل المستويات","sourceRevision":"fab0aa83e485c01b245696269ae9b58096f5c1e74cb4d19b4e55e9cfe1ef88fd","reviewed":true}
     }
   },
   "automaticBadges": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Otomatik rozetler","sourceRevision":"40578ba8a38842a76ed9e9595a5c0baeb35b2e08dd9191110e5657b57ba2921b","reviewed":true},
       "de": {"text":"Automatische Abzeichen","sourceRevision":"40578ba8a38842a76ed9e9595a5c0baeb35b2e08dd9191110e5657b57ba2921b","reviewed":true},
       "es": {"text":"Insignias automáticas","sourceRevision":"40578ba8a38842a76ed9e9595a5c0baeb35b2e08dd9191110e5657b57ba2921b","reviewed":true},
-      "pt": {"text":"Distintivos automáticos","sourceRevision":"40578ba8a38842a76ed9e9595a5c0baeb35b2e08dd9191110e5657b57ba2921b","reviewed":true}
+      "pt": {"text":"Distintivos automáticos","sourceRevision":"40578ba8a38842a76ed9e9595a5c0baeb35b2e08dd9191110e5657b57ba2921b","reviewed":true},
+      "ar": {"text":"الشارات التلقائية","sourceRevision":"40578ba8a38842a76ed9e9595a5c0baeb35b2e08dd9191110e5657b57ba2921b","reviewed":true}
     }
   },
   "badgeLoadFailed": {
@@ -71,7 +75,8 @@
       "tr": {"text":"Rozetler yüklenemedi","sourceRevision":"1a7c8127749ee85cd1e817bada0a69c0bd8121186be613dc1206bfd9496779be","reviewed":true},
       "de": {"text":"Abzeichen konnten nicht geladen werden","sourceRevision":"1a7c8127749ee85cd1e817bada0a69c0bd8121186be613dc1206bfd9496779be","reviewed":true},
       "es": {"text":"Error al cargar las insignias","sourceRevision":"1a7c8127749ee85cd1e817bada0a69c0bd8121186be613dc1206bfd9496779be","reviewed":true},
-      "pt": {"text":"Falha ao carregar os distintivos","sourceRevision":"1a7c8127749ee85cd1e817bada0a69c0bd8121186be613dc1206bfd9496779be","reviewed":true}
+      "pt": {"text":"Falha ao carregar os distintivos","sourceRevision":"1a7c8127749ee85cd1e817bada0a69c0bd8121186be613dc1206bfd9496779be","reviewed":true},
+      "ar": {"text":"تعذر تحميل الشارات","sourceRevision":"1a7c8127749ee85cd1e817bada0a69c0bd8121186be613dc1206bfd9496779be","reviewed":true}
     }
   },
   "badgeLoading": {
@@ -86,7 +91,8 @@
       "tr": {"text":"Rozetler yükleniyor…","sourceRevision":"d93c06e46f24588e64eb076afb2e75846365f242b8143b0f737171b0f835f86a","reviewed":true},
       "de": {"text":"Abzeichen werden geladen…","sourceRevision":"d93c06e46f24588e64eb076afb2e75846365f242b8143b0f737171b0f835f86a","reviewed":true},
       "es": {"text":"Cargando insignias…","sourceRevision":"d93c06e46f24588e64eb076afb2e75846365f242b8143b0f737171b0f835f86a","reviewed":true},
-      "pt": {"text":"Carregando distintivos…","sourceRevision":"d93c06e46f24588e64eb076afb2e75846365f242b8143b0f737171b0f835f86a","reviewed":true}
+      "pt": {"text":"Carregando distintivos…","sourceRevision":"d93c06e46f24588e64eb076afb2e75846365f242b8143b0f737171b0f835f86a","reviewed":true},
+      "ar": {"text":"جارٍ تحميل الشارات…","sourceRevision":"d93c06e46f24588e64eb076afb2e75846365f242b8143b0f737171b0f835f86a","reviewed":true}
     }
   },
   "badges": {
@@ -101,7 +107,8 @@
       "tr": {"text":"Rozetler","sourceRevision":"13b97bd913e71e54d7e43d5eb99cb3d50a46fdbbcaa318a7f6a79f4574c6dffe","reviewed":true},
       "de": {"text":"Abzeichen","sourceRevision":"13b97bd913e71e54d7e43d5eb99cb3d50a46fdbbcaa318a7f6a79f4574c6dffe","reviewed":true},
       "es": {"text":"Insignias","sourceRevision":"13b97bd913e71e54d7e43d5eb99cb3d50a46fdbbcaa318a7f6a79f4574c6dffe","reviewed":true},
-      "pt": {"text":"Distintivos","sourceRevision":"13b97bd913e71e54d7e43d5eb99cb3d50a46fdbbcaa318a7f6a79f4574c6dffe","reviewed":true}
+      "pt": {"text":"Distintivos","sourceRevision":"13b97bd913e71e54d7e43d5eb99cb3d50a46fdbbcaa318a7f6a79f4574c6dffe","reviewed":true},
+      "ar": {"text":"الشارات","sourceRevision":"13b97bd913e71e54d7e43d5eb99cb3d50a46fdbbcaa318a7f6a79f4574c6dffe","reviewed":true}
     }
   },
   "banned": {
@@ -116,7 +123,8 @@
       "tr": {"text":"Yasaklı","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
       "de": {"text":"Gesperrt","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
       "es": {"text":"Bloqueado","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
-      "pt": {"text":"Banido","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true}
+      "pt": {"text":"Banido","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true},
+      "ar": {"text":"محظور","sourceRevision":"0270a06de279c9f03fd2333c61dcf752a3ae8b64a79350c9b7f8afd1d7210bd6","reviewed":true}
     }
   },
   "cancel": {
@@ -131,7 +139,8 @@
       "tr": {"text":"İptal","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "de": {"text":"Abbrechen","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "es": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
-      "pt": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true}
+      "pt": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
+      "ar": {"text":"إلغاء","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true}
     }
   },
   "clear": {
@@ -146,7 +155,8 @@
       "tr": {"text":"Temizle","sourceRevision":"17c865f3ad02dab25121b89bd19d1a1a4c100328fa2d36454d261b9df35d1f09","reviewed":true},
       "de": {"text":"Leeren","sourceRevision":"17c865f3ad02dab25121b89bd19d1a1a4c100328fa2d36454d261b9df35d1f09","reviewed":true},
       "es": {"text":"Borrar","sourceRevision":"17c865f3ad02dab25121b89bd19d1a1a4c100328fa2d36454d261b9df35d1f09","reviewed":true},
-      "pt": {"text":"Limpar","sourceRevision":"17c865f3ad02dab25121b89bd19d1a1a4c100328fa2d36454d261b9df35d1f09","reviewed":true}
+      "pt": {"text":"Limpar","sourceRevision":"17c865f3ad02dab25121b89bd19d1a1a4c100328fa2d36454d261b9df35d1f09","reviewed":true},
+      "ar": {"text":"مسح","sourceRevision":"17c865f3ad02dab25121b89bd19d1a1a4c100328fa2d36454d261b9df35d1f09","reviewed":true}
     }
   },
   "close": {
@@ -161,7 +171,8 @@
       "tr": {"text":"Kapat","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
       "de": {"text":"Schließen","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
       "es": {"text":"Cerrar","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
-      "pt": {"text":"Fechar","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true}
+      "pt": {"text":"Fechar","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true},
+      "ar": {"text":"إغلاق","sourceRevision":"cd359a6a768eb1e10e9d6c7a6594aa7bb1e997582cceaa75e81bb1493c20bbff","reviewed":true}
     }
   },
   "createdAt": {
@@ -176,7 +187,8 @@
       "tr": {"text":"Oluşturulma","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true},
       "de": {"text":"Erstellt","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true},
       "es": {"text":"Creado","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true},
-      "pt": {"text":"Criado em","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true}
+      "pt": {"text":"Criado em","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true},
+      "ar": {"text":"تاريخ الإنشاء","sourceRevision":"c0193d245fd17cb14c458e1a80fd990438c9a92140da88619d28a818bfebef7c","reviewed":true}
     }
   },
   "dateClear": {
@@ -191,7 +203,8 @@
       "tr": {"text":"Kalıcı yap","sourceRevision":"4e04db99c251f5ebf584bd7d414a7c9a262b0b3b295efb9d26d0e4352181a877","reviewed":true},
       "de": {"text":"Auf unbegrenzt setzen","sourceRevision":"4e04db99c251f5ebf584bd7d414a7c9a262b0b3b295efb9d26d0e4352181a877","reviewed":true},
       "es": {"text":"Hacer permanente","sourceRevision":"4e04db99c251f5ebf584bd7d414a7c9a262b0b3b295efb9d26d0e4352181a877","reviewed":true},
-      "pt": {"text":"Tornar permanente","sourceRevision":"4e04db99c251f5ebf584bd7d414a7c9a262b0b3b295efb9d26d0e4352181a877","reviewed":true}
+      "pt": {"text":"Tornar permanente","sourceRevision":"4e04db99c251f5ebf584bd7d414a7c9a262b0b3b295efb9d26d0e4352181a877","reviewed":true},
+      "ar": {"text":"جعله دائماً","sourceRevision":"4e04db99c251f5ebf584bd7d414a7c9a262b0b3b295efb9d26d0e4352181a877","reviewed":true}
     }
   },
   "dateTime": {
@@ -206,7 +219,8 @@
       "tr": {"text":"Zaman","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "de": {"text":"Zeit","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
       "es": {"text":"Hora","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
-      "pt": {"text":"Horário","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true}
+      "pt": {"text":"Horário","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true},
+      "ar": {"text":"الوقت","sourceRevision":"773542e174666539a24f786bf022d8cbb7af46ad7382d2a674bafd3e24fba1cd","reviewed":true}
     }
   },
   "description": {
@@ -221,7 +235,8 @@
       "tr": {"text":"Kullanıcıları arayın; hesap durumunu, rolleri ve rozetleri yönetin.","sourceRevision":"ccc878d76fe5021932b7a8fafd93558e41f9c739627f2c65c4e4bd3014327230","reviewed":true},
       "de": {"text":"Benutzer suchen und Kontostatus, Rollen und Abzeichen verwalten.","sourceRevision":"ccc878d76fe5021932b7a8fafd93558e41f9c739627f2c65c4e4bd3014327230","reviewed":true},
       "es": {"text":"Busca usuarios y gestiona el estado de las cuentas, los roles y las insignias.","sourceRevision":"ccc878d76fe5021932b7a8fafd93558e41f9c739627f2c65c4e4bd3014327230","reviewed":true},
-      "pt": {"text":"Pesquise usuários e gerencie o status da conta, as funções e os distintivos.","sourceRevision":"ccc878d76fe5021932b7a8fafd93558e41f9c739627f2c65c4e4bd3014327230","reviewed":true}
+      "pt": {"text":"Pesquise usuários e gerencie o status da conta, as funções e os distintivos.","sourceRevision":"ccc878d76fe5021932b7a8fafd93558e41f9c739627f2c65c4e4bd3014327230","reviewed":true},
+      "ar": {"text":"ابحث عن المستخدمين وأدِر حالة الحساب والأدوار والشارات.","sourceRevision":"ccc878d76fe5021932b7a8fafd93558e41f9c739627f2c65c4e4bd3014327230","reviewed":true}
     }
   },
   "details": {
@@ -236,7 +251,8 @@
       "tr": {"text":"Ayrıntılar","sourceRevision":"94bf6bd5906f5682e9c210b46726b77b08cce0750a5ae6043a00e89b5f482554","reviewed":true},
       "de": {"text":"Benutzerinformationen","sourceRevision":"94bf6bd5906f5682e9c210b46726b77b08cce0750a5ae6043a00e89b5f482554","reviewed":true},
       "es": {"text":"Detalles","sourceRevision":"94bf6bd5906f5682e9c210b46726b77b08cce0750a5ae6043a00e89b5f482554","reviewed":true},
-      "pt": {"text":"Detalhes","sourceRevision":"94bf6bd5906f5682e9c210b46726b77b08cce0750a5ae6043a00e89b5f482554","reviewed":true}
+      "pt": {"text":"Detalhes","sourceRevision":"94bf6bd5906f5682e9c210b46726b77b08cce0750a5ae6043a00e89b5f482554","reviewed":true},
+      "ar": {"text":"التفاصيل","sourceRevision":"94bf6bd5906f5682e9c210b46726b77b08cce0750a5ae6043a00e89b5f482554","reviewed":true}
     }
   },
   "disabled": {
@@ -251,7 +267,8 @@
       "tr": {"text":"Devre dışı","sourceRevision":"fc7cc1575f9cd360aaa4ea97b7b5121ce32c1dab53d62bbb52f07109dca05d38","reviewed":true},
       "de": {"text":"Deaktiviert","sourceRevision":"fc7cc1575f9cd360aaa4ea97b7b5121ce32c1dab53d62bbb52f07109dca05d38","reviewed":true},
       "es": {"text":"Desactivado","sourceRevision":"fc7cc1575f9cd360aaa4ea97b7b5121ce32c1dab53d62bbb52f07109dca05d38","reviewed":true},
-      "pt": {"text":"Desativado","sourceRevision":"fc7cc1575f9cd360aaa4ea97b7b5121ce32c1dab53d62bbb52f07109dca05d38","reviewed":true}
+      "pt": {"text":"Desativado","sourceRevision":"fc7cc1575f9cd360aaa4ea97b7b5121ce32c1dab53d62bbb52f07109dca05d38","reviewed":true},
+      "ar": {"text":"معطّل","sourceRevision":"fc7cc1575f9cd360aaa4ea97b7b5121ce32c1dab53d62bbb52f07109dca05d38","reviewed":true}
     }
   },
   "edit": {
@@ -266,7 +283,8 @@
       "tr": {"text":"Kullanıcıyı düzenle","sourceRevision":"89c13e86a03fe80643d9004bfc732e8883503af6b2b4171675755e8f5e22e9bc","reviewed":true},
       "de": {"text":"Benutzer bearbeiten","sourceRevision":"89c13e86a03fe80643d9004bfc732e8883503af6b2b4171675755e8f5e22e9bc","reviewed":true},
       "es": {"text":"Editar usuario","sourceRevision":"89c13e86a03fe80643d9004bfc732e8883503af6b2b4171675755e8f5e22e9bc","reviewed":true},
-      "pt": {"text":"Editar usuário","sourceRevision":"89c13e86a03fe80643d9004bfc732e8883503af6b2b4171675755e8f5e22e9bc","reviewed":true}
+      "pt": {"text":"Editar usuário","sourceRevision":"89c13e86a03fe80643d9004bfc732e8883503af6b2b4171675755e8f5e22e9bc","reviewed":true},
+      "ar": {"text":"تعديل المستخدم","sourceRevision":"89c13e86a03fe80643d9004bfc732e8883503af6b2b4171675755e8f5e22e9bc","reviewed":true}
     }
   },
   "emailVerification": {
@@ -281,7 +299,8 @@
       "tr": {"text":"E-posta doğrulaması","sourceRevision":"57eddd9884246c549a551d9d8b91d4f77f11f43ccabb0d00ccd55331cf3fdd5b","reviewed":true},
       "de": {"text":"E-Mail-Verifizierung","sourceRevision":"57eddd9884246c549a551d9d8b91d4f77f11f43ccabb0d00ccd55331cf3fdd5b","reviewed":true},
       "es": {"text":"Verificación de correo","sourceRevision":"57eddd9884246c549a551d9d8b91d4f77f11f43ccabb0d00ccd55331cf3fdd5b","reviewed":true},
-      "pt": {"text":"Verificação de e-mail","sourceRevision":"57eddd9884246c549a551d9d8b91d4f77f11f43ccabb0d00ccd55331cf3fdd5b","reviewed":true}
+      "pt": {"text":"Verificação de e-mail","sourceRevision":"57eddd9884246c549a551d9d8b91d4f77f11f43ccabb0d00ccd55331cf3fdd5b","reviewed":true},
+      "ar": {"text":"التحقق من البريد الإلكتروني","sourceRevision":"57eddd9884246c549a551d9d8b91d4f77f11f43ccabb0d00ccd55331cf3fdd5b","reviewed":true}
     }
   },
   "empty": {
@@ -296,7 +315,8 @@
       "tr": {"text":"Eşleşen kullanıcı yok","sourceRevision":"a8d11dbe1822b2a994b4175ae5945a1e9800b37b1366eaa9714973c50c7a4f50","reviewed":true},
       "de": {"text":"Keine passenden Benutzer","sourceRevision":"a8d11dbe1822b2a994b4175ae5945a1e9800b37b1366eaa9714973c50c7a4f50","reviewed":true},
       "es": {"text":"No hay usuarios coincidentes","sourceRevision":"a8d11dbe1822b2a994b4175ae5945a1e9800b37b1366eaa9714973c50c7a4f50","reviewed":true},
-      "pt": {"text":"Nenhum usuário correspondente","sourceRevision":"a8d11dbe1822b2a994b4175ae5945a1e9800b37b1366eaa9714973c50c7a4f50","reviewed":true}
+      "pt": {"text":"Nenhum usuário correspondente","sourceRevision":"a8d11dbe1822b2a994b4175ae5945a1e9800b37b1366eaa9714973c50c7a4f50","reviewed":true},
+      "ar": {"text":"لا يوجد مستخدمون مطابقون","sourceRevision":"a8d11dbe1822b2a994b4175ae5945a1e9800b37b1366eaa9714973c50c7a4f50","reviewed":true}
     }
   },
   "enabled": {
@@ -311,7 +331,8 @@
       "tr": {"text":"Aktif","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
       "de": {"text":"Aktiv","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
       "es": {"text":"Activo","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
-      "pt": {"text":"Ativo","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true}
+      "pt": {"text":"Ativo","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true},
+      "ar": {"text":"نشط","sourceRevision":"8db6c559d1efc730588706ed4bb014b15063d2e7a3f6a8a4eed8f79042e35d5c","reviewed":true}
     }
   },
   "historyTab": {
@@ -326,7 +347,8 @@
       "tr": {"text":"Geçmiş","sourceRevision":"5ac5b216b8718fbac7a8cbd68100f0c2ea73c8d0ffc0f29e5cef20afad7e3c56","reviewed":true},
       "de": {"text":"Einschränkungsverlauf","sourceRevision":"5ac5b216b8718fbac7a8cbd68100f0c2ea73c8d0ffc0f29e5cef20afad7e3c56","reviewed":true},
       "es": {"text":"Historial","sourceRevision":"5ac5b216b8718fbac7a8cbd68100f0c2ea73c8d0ffc0f29e5cef20afad7e3c56","reviewed":true},
-      "pt": {"text":"Histórico","sourceRevision":"5ac5b216b8718fbac7a8cbd68100f0c2ea73c8d0ffc0f29e5cef20afad7e3c56","reviewed":true}
+      "pt": {"text":"Histórico","sourceRevision":"5ac5b216b8718fbac7a8cbd68100f0c2ea73c8d0ffc0f29e5cef20afad7e3c56","reviewed":true},
+      "ar": {"text":"السجل","sourceRevision":"5ac5b216b8718fbac7a8cbd68100f0c2ea73c8d0ffc0f29e5cef20afad7e3c56","reviewed":true}
     }
   },
   "lastActive": {
@@ -341,7 +363,8 @@
       "tr": {"text":"Son etkinlik","sourceRevision":"4a7e2cb6e029a30043222d3113884a31674c04532579b48837104a20c1ab513b","reviewed":true},
       "de": {"text":"Zuletzt aktiv","sourceRevision":"4a7e2cb6e029a30043222d3113884a31674c04532579b48837104a20c1ab513b","reviewed":true},
       "es": {"text":"Última actividad","sourceRevision":"4a7e2cb6e029a30043222d3113884a31674c04532579b48837104a20c1ab513b","reviewed":true},
-      "pt": {"text":"Último acesso","sourceRevision":"4a7e2cb6e029a30043222d3113884a31674c04532579b48837104a20c1ab513b","reviewed":true}
+      "pt": {"text":"Último acesso","sourceRevision":"4a7e2cb6e029a30043222d3113884a31674c04532579b48837104a20c1ab513b","reviewed":true},
+      "ar": {"text":"آخر نشاط","sourceRevision":"4a7e2cb6e029a30043222d3113884a31674c04532579b48837104a20c1ab513b","reviewed":true}
     }
   },
   "loadFailed": {
@@ -356,7 +379,8 @@
       "tr": {"text":"Kullanıcılar yüklenemedi","sourceRevision":"166e5e0d41b31e0988be6026c236bfaf99207825c8dc56f5206f0448fe538605","reviewed":true},
       "de": {"text":"Benutzer konnten nicht geladen werden","sourceRevision":"166e5e0d41b31e0988be6026c236bfaf99207825c8dc56f5206f0448fe538605","reviewed":true},
       "es": {"text":"Error al cargar los usuarios","sourceRevision":"166e5e0d41b31e0988be6026c236bfaf99207825c8dc56f5206f0448fe538605","reviewed":true},
-      "pt": {"text":"Falha ao carregar os usuários","sourceRevision":"166e5e0d41b31e0988be6026c236bfaf99207825c8dc56f5206f0448fe538605","reviewed":true}
+      "pt": {"text":"Falha ao carregar os usuários","sourceRevision":"166e5e0d41b31e0988be6026c236bfaf99207825c8dc56f5206f0448fe538605","reviewed":true},
+      "ar": {"text":"تعذر تحميل المستخدمين","sourceRevision":"166e5e0d41b31e0988be6026c236bfaf99207825c8dc56f5206f0448fe538605","reviewed":true}
     }
   },
   "loading": {
@@ -371,7 +395,8 @@
       "tr": {"text":"Yükleniyor…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "de": {"text":"Wird geladen…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "es": {"text":"Cargando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
-      "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
+      "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
+      "ar": {"text":"جارٍ التحميل…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
     }
   },
   "manualBadges": {
@@ -386,7 +411,8 @@
       "tr": {"text":"Manuel rozetler","sourceRevision":"7712ba8d91af77f25881cc2d19de2ebd22076bbd4fe0b7d6e5ba2603f0dc1b9c","reviewed":true},
       "de": {"text":"Manuelle Abzeichen","sourceRevision":"7712ba8d91af77f25881cc2d19de2ebd22076bbd4fe0b7d6e5ba2603f0dc1b9c","reviewed":true},
       "es": {"text":"Insignias manuales","sourceRevision":"7712ba8d91af77f25881cc2d19de2ebd22076bbd4fe0b7d6e5ba2603f0dc1b9c","reviewed":true},
-      "pt": {"text":"Distintivos manuais","sourceRevision":"7712ba8d91af77f25881cc2d19de2ebd22076bbd4fe0b7d6e5ba2603f0dc1b9c","reviewed":true}
+      "pt": {"text":"Distintivos manuais","sourceRevision":"7712ba8d91af77f25881cc2d19de2ebd22076bbd4fe0b7d6e5ba2603f0dc1b9c","reviewed":true},
+      "ar": {"text":"الشارات اليدوية","sourceRevision":"7712ba8d91af77f25881cc2d19de2ebd22076bbd4fe0b7d6e5ba2603f0dc1b9c","reviewed":true}
     }
   },
   "mfaNotEnabled": {
@@ -401,7 +427,8 @@
       "tr": {"text":"Etkin değil","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true},
       "de": {"text":"Nicht aktiviert","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true},
       "es": {"text":"No activada","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true},
-      "pt": {"text":"Não ativado","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true}
+      "pt": {"text":"Não ativado","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true},
+      "ar": {"text":"غير مفعّلة","sourceRevision":"d0236c608c46fe138eb13e45926f496d3489f2d759ba4210d9915ba836f4d0d1","reviewed":true}
     }
   },
   "mfaReset": {
@@ -416,7 +443,8 @@
       "tr": {"text":"İki adımlı doğrulamayı sıfırla","sourceRevision":"2b2b681531f9121fb08cbfc42fb9697079ce3242b12e0ca429f42a09a25d9739","reviewed":true},
       "de": {"text":"Zwei-Faktor-Authentifizierung zurücksetzen","sourceRevision":"2b2b681531f9121fb08cbfc42fb9697079ce3242b12e0ca429f42a09a25d9739","reviewed":true},
       "es": {"text":"Restablecer autenticación en dos pasos","sourceRevision":"2b2b681531f9121fb08cbfc42fb9697079ce3242b12e0ca429f42a09a25d9739","reviewed":true},
-      "pt": {"text":"Redefinir autenticação em duas etapas","sourceRevision":"2b2b681531f9121fb08cbfc42fb9697079ce3242b12e0ca429f42a09a25d9739","reviewed":true}
+      "pt": {"text":"Redefinir autenticação em duas etapas","sourceRevision":"2b2b681531f9121fb08cbfc42fb9697079ce3242b12e0ca429f42a09a25d9739","reviewed":true},
+      "ar": {"text":"إعادة ضبط المصادقة الثنائية","sourceRevision":"2b2b681531f9121fb08cbfc42fb9697079ce3242b12e0ca429f42a09a25d9739","reviewed":true}
     }
   },
   "mfaResetHint": {
@@ -431,7 +459,8 @@
       "tr": {"text":"Önce kullanıcının kimliğini doğrulayın. Bu işlem kimlik doğrulayıcıyı ve tüm kurtarma kodlarını kaldırır ve tüm oturumları kapatır. Parola değişmez. Kullanıcı kimlik doğrulayıcıyı yeniden kurmalıdır.","sourceRevision":"37fa4515e8c57f48eb5dcc1ef62fd2bf8ce73c4c69345a8d23dcc65f047d6b5d","reviewed":true},
       "de": {"text":"Prüfe zuerst die Identität des Benutzers. Diese Aktion entfernt die Authenticator-App und alle Wiederherstellungscodes und meldet alle Sitzungen des Benutzers ab. Das Passwort bleibt unverändert; der Benutzer muss die Authenticator-App erneut einrichten.","sourceRevision":"37fa4515e8c57f48eb5dcc1ef62fd2bf8ce73c4c69345a8d23dcc65f047d6b5d","reviewed":true},
       "es": {"text":"Verifica primero la identidad del usuario. Esto elimina el autenticador y todos los códigos de recuperación, y cierra todas las sesiones. La contraseña no cambia. El usuario deberá configurar de nuevo un autenticador.","sourceRevision":"37fa4515e8c57f48eb5dcc1ef62fd2bf8ce73c4c69345a8d23dcc65f047d6b5d","reviewed":true},
-      "pt": {"text":"Verifique primeiro a identidade do usuário. Isso remove o autenticador e todos os códigos de recuperação e encerra todas as sessões. A senha não muda. O usuário precisará configurar um autenticador novamente.","sourceRevision":"37fa4515e8c57f48eb5dcc1ef62fd2bf8ce73c4c69345a8d23dcc65f047d6b5d","reviewed":true}
+      "pt": {"text":"Verifique primeiro a identidade do usuário. Isso remove o autenticador e todos os códigos de recuperação e encerra todas as sessões. A senha não muda. O usuário precisará configurar um autenticador novamente.","sourceRevision":"37fa4515e8c57f48eb5dcc1ef62fd2bf8ce73c4c69345a8d23dcc65f047d6b5d","reviewed":true},
+      "ar": {"text":"تحقق من هوية المستخدم أولاً. سيؤدي هذا إلى إزالة تطبيق المصادقة وجميع رموز الاسترداد، وتسجيل خروج جميع الجلسات. تبقى كلمة المرور دون تغيير. يجب على المستخدم إعداد تطبيق المصادقة من جديد.","sourceRevision":"37fa4515e8c57f48eb5dcc1ef62fd2bf8ce73c4c69345a8d23dcc65f047d6b5d","reviewed":true}
     }
   },
   "mfaResetReason": {
@@ -446,7 +475,8 @@
       "tr": {"text":"Kimlik doğrulama ve sıfırlama nedeni","sourceRevision":"46c23a80a66afcc4d03c4230915fbbc460307d2191bce9344df663e48e171ef5","reviewed":true},
       "de": {"text":"Grund für Identitätsprüfung und Zurücksetzen","sourceRevision":"46c23a80a66afcc4d03c4230915fbbc460307d2191bce9344df663e48e171ef5","reviewed":true},
       "es": {"text":"Motivo de la verificación de identidad y del restablecimiento","sourceRevision":"46c23a80a66afcc4d03c4230915fbbc460307d2191bce9344df663e48e171ef5","reviewed":true},
-      "pt": {"text":"Motivo da verificação de identidade e da redefinição","sourceRevision":"46c23a80a66afcc4d03c4230915fbbc460307d2191bce9344df663e48e171ef5","reviewed":true}
+      "pt": {"text":"Motivo da verificação de identidade e da redefinição","sourceRevision":"46c23a80a66afcc4d03c4230915fbbc460307d2191bce9344df663e48e171ef5","reviewed":true},
+      "ar": {"text":"سبب التحقق من الهوية وإعادة الضبط","sourceRevision":"46c23a80a66afcc4d03c4230915fbbc460307d2191bce9344df663e48e171ef5","reviewed":true}
     }
   },
   "mfaResetSaved": {
@@ -461,7 +491,8 @@
       "tr": {"text":"İki adımlı doğrulama sıfırlandı. Tüm kullanıcı oturumları iptal edildi.","sourceRevision":"f684ad3009b9303066a94c5fe9a70ecf7e8bfec8c23d747f22771bf730aa292f","reviewed":true},
       "de": {"text":"Zwei-Faktor-Authentifizierung zurückgesetzt. Alle Sitzungen des Benutzers wurden widerrufen.","sourceRevision":"f684ad3009b9303066a94c5fe9a70ecf7e8bfec8c23d747f22771bf730aa292f","reviewed":true},
       "es": {"text":"Autenticación en dos pasos restablecida. Se han revocado todas las sesiones del usuario.","sourceRevision":"f684ad3009b9303066a94c5fe9a70ecf7e8bfec8c23d747f22771bf730aa292f","reviewed":true},
-      "pt": {"text":"Autenticação em duas etapas redefinida. Todas as sessões do usuário foram revogadas.","sourceRevision":"f684ad3009b9303066a94c5fe9a70ecf7e8bfec8c23d747f22771bf730aa292f","reviewed":true}
+      "pt": {"text":"Autenticação em duas etapas redefinida. Todas as sessões do usuário foram revogadas.","sourceRevision":"f684ad3009b9303066a94c5fe9a70ecf7e8bfec8c23d747f22771bf730aa292f","reviewed":true},
+      "ar": {"text":"تمت إعادة ضبط المصادقة الثنائية. تم سحب جميع جلسات المستخدم.","sourceRevision":"f684ad3009b9303066a94c5fe9a70ecf7e8bfec8c23d747f22771bf730aa292f","reviewed":true}
     }
   },
   "mfaTitle": {
@@ -476,7 +507,8 @@
       "tr": {"text":"İki adımlı doğrulama","sourceRevision":"5ef8ac31c030fbf23e517d389f7b7c40df9472850f12011715640ac204bca592","reviewed":true},
       "de": {"text":"Zwei-Faktor-Authentifizierung","sourceRevision":"5ef8ac31c030fbf23e517d389f7b7c40df9472850f12011715640ac204bca592","reviewed":true},
       "es": {"text":"Autenticación en dos pasos","sourceRevision":"5ef8ac31c030fbf23e517d389f7b7c40df9472850f12011715640ac204bca592","reviewed":true},
-      "pt": {"text":"Autenticação em duas etapas","sourceRevision":"5ef8ac31c030fbf23e517d389f7b7c40df9472850f12011715640ac204bca592","reviewed":true}
+      "pt": {"text":"Autenticação em duas etapas","sourceRevision":"5ef8ac31c030fbf23e517d389f7b7c40df9472850f12011715640ac204bca592","reviewed":true},
+      "ar": {"text":"المصادقة الثنائية","sourceRevision":"5ef8ac31c030fbf23e517d389f7b7c40df9472850f12011715640ac204bca592","reviewed":true}
     }
   },
   "never": {
@@ -491,7 +523,8 @@
       "tr": {"text":"Hiçbir zaman","sourceRevision":"28e2735be41a13d593b4aaf3489b6c662c161584aa7cf6a17147804fae3cd55d","reviewed":true},
       "de": {"text":"Nie","sourceRevision":"28e2735be41a13d593b4aaf3489b6c662c161584aa7cf6a17147804fae3cd55d","reviewed":true},
       "es": {"text":"Nunca","sourceRevision":"28e2735be41a13d593b4aaf3489b6c662c161584aa7cf6a17147804fae3cd55d","reviewed":true},
-      "pt": {"text":"Nunca","sourceRevision":"28e2735be41a13d593b4aaf3489b6c662c161584aa7cf6a17147804fae3cd55d","reviewed":true}
+      "pt": {"text":"Nunca","sourceRevision":"28e2735be41a13d593b4aaf3489b6c662c161584aa7cf6a17147804fae3cd55d","reviewed":true},
+      "ar": {"text":"أبداً","sourceRevision":"28e2735be41a13d593b4aaf3489b6c662c161584aa7cf6a17147804fae3cd55d","reviewed":true}
     }
   },
   "next": {
@@ -506,7 +539,8 @@
       "tr": {"text":"İleri","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "de": {"text":"Weiter","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
       "es": {"text":"Siguiente","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
-      "pt": {"text":"Próximo","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true}
+      "pt": {"text":"Próximo","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true},
+      "ar": {"text":"التالي","sourceRevision":"734ed9a1228e4411dd123405a6b2bf326a8c678446d20c7b3a1c202b12e7fe7e","reviewed":true}
     }
   },
   "noBadges": {
@@ -521,7 +555,8 @@
       "tr": {"text":"Kullanılabilir manuel rozet yok","sourceRevision":"b2246d39459d37f12d18cad305046cab63bfeb86f056508f025f80691febaadd","reviewed":true},
       "de": {"text":"Keine manuellen Abzeichen verfügbar","sourceRevision":"b2246d39459d37f12d18cad305046cab63bfeb86f056508f025f80691febaadd","reviewed":true},
       "es": {"text":"No hay insignias manuales disponibles","sourceRevision":"b2246d39459d37f12d18cad305046cab63bfeb86f056508f025f80691febaadd","reviewed":true},
-      "pt": {"text":"Nenhum distintivo manual disponível","sourceRevision":"b2246d39459d37f12d18cad305046cab63bfeb86f056508f025f80691febaadd","reviewed":true}
+      "pt": {"text":"Nenhum distintivo manual disponível","sourceRevision":"b2246d39459d37f12d18cad305046cab63bfeb86f056508f025f80691febaadd","reviewed":true},
+      "ar": {"text":"لا توجد شارات يدوية متاحة","sourceRevision":"b2246d39459d37f12d18cad305046cab63bfeb86f056508f025f80691febaadd","reviewed":true}
     }
   },
   "noRole": {
@@ -536,7 +571,8 @@
       "tr": {"text":"Rol yok","sourceRevision":"d51f28d6c47ab2e404c4011c9daca6c58f8c7779df8263006a17dcf8fb0dc80c","reviewed":true},
       "de": {"text":"Keine Rolle","sourceRevision":"d51f28d6c47ab2e404c4011c9daca6c58f8c7779df8263006a17dcf8fb0dc80c","reviewed":true},
       "es": {"text":"Sin rol","sourceRevision":"d51f28d6c47ab2e404c4011c9daca6c58f8c7779df8263006a17dcf8fb0dc80c","reviewed":true},
-      "pt": {"text":"Sem função","sourceRevision":"d51f28d6c47ab2e404c4011c9daca6c58f8c7779df8263006a17dcf8fb0dc80c","reviewed":true}
+      "pt": {"text":"Sem função","sourceRevision":"d51f28d6c47ab2e404c4011c9daca6c58f8c7779df8263006a17dcf8fb0dc80c","reviewed":true},
+      "ar": {"text":"بلا دور","sourceRevision":"d51f28d6c47ab2e404c4011c9daca6c58f8c7779df8263006a17dcf8fb0dc80c","reviewed":true}
     }
   },
   "page": {
@@ -551,7 +587,8 @@
       "tr": {"text":"Sayfa","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true},
       "de": {"text":"Seite","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true},
       "es": {"text":"Página","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true},
-      "pt": {"text":"Página","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true}
+      "pt": {"text":"Página","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true},
+      "ar": {"text":"الصفحة","sourceRevision":"7f8ba8bedbabac70cdab7f059889a898acc48b70afe5c1d4a0fc92ae84c3764a","reviewed":true}
     }
   },
   "perPage": {
@@ -566,7 +603,8 @@
       "tr": {"text":"sayfa başına","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true},
       "de": {"text":"pro Seite","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true},
       "es": {"text":"por página","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true},
-      "pt": {"text":"por página","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true}
+      "pt": {"text":"por página","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true},
+      "ar": {"text":"لكل صفحة","sourceRevision":"aba3c2e6d18a177a00b348fb16a86bf2b266ed72edf42f6b828b3326128dbcb3","reviewed":true}
     }
   },
   "prestige": {
@@ -581,7 +619,8 @@
       "tr": {"text":"Prestij","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true},
       "de": {"text":"Ansehen","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true},
       "es": {"text":"Prestigio","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true},
-      "pt": {"text":"Prestígio","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true}
+      "pt": {"text":"Prestígio","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true},
+      "ar": {"text":"المكانة","sourceRevision":"725961275047883910e4e9723b65ec78c9554fb1a2b3ed197306a3d1a0c7e6f8","reviewed":true}
     }
   },
   "previous": {
@@ -596,7 +635,8 @@
       "tr": {"text":"Geri","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "de": {"text":"Zurück","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
       "es": {"text":"Anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
-      "pt": {"text":"Anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true}
+      "pt": {"text":"Anterior","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true},
+      "ar": {"text":"السابق","sourceRevision":"c5433fe3ddb8284ce3406c99ed1337660ab343b40298dde28d30de0b9f4d4975","reviewed":true}
     }
   },
   "reasonRequired": {
@@ -611,7 +651,8 @@
       "tr": {"text":"Kısıtlama için bir neden girin.","sourceRevision":"827d8bd0ffd1878b9babdd3ce8f6481aa54d60da1f8df6a1ae02469c25e29b29","reviewed":true},
       "de": {"text":"Gib einen Grund für die Einschränkung ein.","sourceRevision":"827d8bd0ffd1878b9babdd3ce8f6481aa54d60da1f8df6a1ae02469c25e29b29","reviewed":true},
       "es": {"text":"Introduce un motivo para la restricción.","sourceRevision":"827d8bd0ffd1878b9babdd3ce8f6481aa54d60da1f8df6a1ae02469c25e29b29","reviewed":true},
-      "pt": {"text":"Informe um motivo para a restrição.","sourceRevision":"827d8bd0ffd1878b9babdd3ce8f6481aa54d60da1f8df6a1ae02469c25e29b29","reviewed":true}
+      "pt": {"text":"Informe um motivo para a restrição.","sourceRevision":"827d8bd0ffd1878b9babdd3ce8f6481aa54d60da1f8df6a1ae02469c25e29b29","reviewed":true},
+      "ar": {"text":"أدخل سبب التقييد.","sourceRevision":"827d8bd0ffd1878b9babdd3ce8f6481aa54d60da1f8df6a1ae02469c25e29b29","reviewed":true}
     }
   },
   "refresh": {
@@ -626,7 +667,8 @@
       "tr": {"text":"Yenile","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "de": {"text":"Aktualisieren","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
       "es": {"text":"Actualizar","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
-      "pt": {"text":"Atualizar","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true}
+      "pt": {"text":"Atualizar","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true},
+      "ar": {"text":"تحديث","sourceRevision":"89da713060a9fd09d11c69ba4822831d23d2a5b831fa20b7ed5015edf84b2961","reviewed":true}
     }
   },
   "restrictionHistory": {
@@ -641,7 +683,8 @@
       "tr": {"text":"Kısıtlama geçmişi","sourceRevision":"9d4eed3cd57108bba15e7d4483b36d83d2d19639d580c2072178c9a3693a985a","reviewed":true},
       "de": {"text":"Einschränkungsverlauf","sourceRevision":"9d4eed3cd57108bba15e7d4483b36d83d2d19639d580c2072178c9a3693a985a","reviewed":true},
       "es": {"text":"Historial de restricciones","sourceRevision":"9d4eed3cd57108bba15e7d4483b36d83d2d19639d580c2072178c9a3693a985a","reviewed":true},
-      "pt": {"text":"Histórico de restrições","sourceRevision":"9d4eed3cd57108bba15e7d4483b36d83d2d19639d580c2072178c9a3693a985a","reviewed":true}
+      "pt": {"text":"Histórico de restrições","sourceRevision":"9d4eed3cd57108bba15e7d4483b36d83d2d19639d580c2072178c9a3693a985a","reviewed":true},
+      "ar": {"text":"سجل التقييدات","sourceRevision":"9d4eed3cd57108bba15e7d4483b36d83d2d19639d580c2072178c9a3693a985a","reviewed":true}
     }
   },
   "restrictionHistoryEmpty": {
@@ -656,7 +699,8 @@
       "tr": {"text":"Kaydedilmiş kısıtlama değişikliği yok","sourceRevision":"b4a1499b331b82a9dae360021e9c333f8a399ffda6015857cc6837fbe56e8b6d","reviewed":true},
       "de": {"text":"Keine Einschränkungsänderungen erfasst","sourceRevision":"b4a1499b331b82a9dae360021e9c333f8a399ffda6015857cc6837fbe56e8b6d","reviewed":true},
       "es": {"text":"No se han registrado cambios de restricción","sourceRevision":"b4a1499b331b82a9dae360021e9c333f8a399ffda6015857cc6837fbe56e8b6d","reviewed":true},
-      "pt": {"text":"Nenhuma alteração de restrição registrada","sourceRevision":"b4a1499b331b82a9dae360021e9c333f8a399ffda6015857cc6837fbe56e8b6d","reviewed":true}
+      "pt": {"text":"Nenhuma alteração de restrição registrada","sourceRevision":"b4a1499b331b82a9dae360021e9c333f8a399ffda6015857cc6837fbe56e8b6d","reviewed":true},
+      "ar": {"text":"لم تُسجَّل أي تغييرات في التقييد","sourceRevision":"b4a1499b331b82a9dae360021e9c333f8a399ffda6015857cc6837fbe56e8b6d","reviewed":true}
     }
   },
   "restrictionLiftReason": {
@@ -671,7 +715,8 @@
       "tr": {"text":"Kısıtlamayı kaldırma nedeni","sourceRevision":"a5577ced421a4efa3315eef8656b044c296e2b42830e15020c4ade1b3a2a8dfe","reviewed":true},
       "de": {"text":"Grund für die Aufhebung der Einschränkung","sourceRevision":"a5577ced421a4efa3315eef8656b044c296e2b42830e15020c4ade1b3a2a8dfe","reviewed":true},
       "es": {"text":"Motivo para levantar la restricción","sourceRevision":"a5577ced421a4efa3315eef8656b044c296e2b42830e15020c4ade1b3a2a8dfe","reviewed":true},
-      "pt": {"text":"Motivo para suspender a restrição","sourceRevision":"a5577ced421a4efa3315eef8656b044c296e2b42830e15020c4ade1b3a2a8dfe","reviewed":true}
+      "pt": {"text":"Motivo para suspender a restrição","sourceRevision":"a5577ced421a4efa3315eef8656b044c296e2b42830e15020c4ade1b3a2a8dfe","reviewed":true},
+      "ar": {"text":"سبب رفع التقييد","sourceRevision":"a5577ced421a4efa3315eef8656b044c296e2b42830e15020c4ade1b3a2a8dfe","reviewed":true}
     }
   },
   "restrictionNoEnd": {
@@ -686,7 +731,8 @@
       "tr": {"text":"Kalıcı","sourceRevision":"4321bd5202119a8ccf20c0b12d93f46cb2529125726d70052298ebe60905eda6","reviewed":true},
       "de": {"text":"Unbegrenzt","sourceRevision":"4321bd5202119a8ccf20c0b12d93f46cb2529125726d70052298ebe60905eda6","reviewed":true},
       "es": {"text":"Permanente","sourceRevision":"4321bd5202119a8ccf20c0b12d93f46cb2529125726d70052298ebe60905eda6","reviewed":true},
-      "pt": {"text":"Permanente","sourceRevision":"4321bd5202119a8ccf20c0b12d93f46cb2529125726d70052298ebe60905eda6","reviewed":true}
+      "pt": {"text":"Permanente","sourceRevision":"4321bd5202119a8ccf20c0b12d93f46cb2529125726d70052298ebe60905eda6","reviewed":true},
+      "ar": {"text":"دائم","sourceRevision":"4321bd5202119a8ccf20c0b12d93f46cb2529125726d70052298ebe60905eda6","reviewed":true}
     }
   },
   "restrictionPermanent": {
@@ -701,7 +747,8 @@
       "tr": {"text":"Tarih girilmezse kısıtlama kalıcı olur.","sourceRevision":"3801eeed3e385b08c544a8f2b50ab6c334fa2fa8f75693a355da4f395b29e9a7","reviewed":true},
       "de": {"text":"Ohne Datum bedeutet unbegrenzt.","sourceRevision":"3801eeed3e385b08c544a8f2b50ab6c334fa2fa8f75693a355da4f395b29e9a7","reviewed":true},
       "es": {"text":"Sin fecha significa permanente.","sourceRevision":"3801eeed3e385b08c544a8f2b50ab6c334fa2fa8f75693a355da4f395b29e9a7","reviewed":true},
-      "pt": {"text":"Sem data significa permanente.","sourceRevision":"3801eeed3e385b08c544a8f2b50ab6c334fa2fa8f75693a355da4f395b29e9a7","reviewed":true}
+      "pt": {"text":"Sem data significa permanente.","sourceRevision":"3801eeed3e385b08c544a8f2b50ab6c334fa2fa8f75693a355da4f395b29e9a7","reviewed":true},
+      "ar": {"text":"عدم تحديد تاريخ يعني أن التقييد دائم.","sourceRevision":"3801eeed3e385b08c544a8f2b50ab6c334fa2fa8f75693a355da4f395b29e9a7","reviewed":true}
     }
   },
   "restrictionReason": {
@@ -716,7 +763,8 @@
       "tr": {"text":"Kısıtlama nedeni","sourceRevision":"df66904ffc104f4cf56e17b391680db64050346bb5a81710b768b47639482adf","reviewed":true},
       "de": {"text":"Grund für die Einschränkung","sourceRevision":"df66904ffc104f4cf56e17b391680db64050346bb5a81710b768b47639482adf","reviewed":true},
       "es": {"text":"Motivo de la restricción","sourceRevision":"df66904ffc104f4cf56e17b391680db64050346bb5a81710b768b47639482adf","reviewed":true},
-      "pt": {"text":"Motivo da restrição","sourceRevision":"df66904ffc104f4cf56e17b391680db64050346bb5a81710b768b47639482adf","reviewed":true}
+      "pt": {"text":"Motivo da restrição","sourceRevision":"df66904ffc104f4cf56e17b391680db64050346bb5a81710b768b47639482adf","reviewed":true},
+      "ar": {"text":"سبب التقييد","sourceRevision":"df66904ffc104f4cf56e17b391680db64050346bb5a81710b768b47639482adf","reviewed":true}
     }
   },
   "restrictionUntil": {
@@ -731,7 +779,8 @@
       "tr": {"text":"Kısıtlama bitiş tarihi","sourceRevision":"8761d9d53e9697213547f965a561ed322789c867b25197ea7d371988f255806c","reviewed":true},
       "de": {"text":"Einschränkung gilt bis","sourceRevision":"8761d9d53e9697213547f965a561ed322789c867b25197ea7d371988f255806c","reviewed":true},
       "es": {"text":"Restringido hasta","sourceRevision":"8761d9d53e9697213547f965a561ed322789c867b25197ea7d371988f255806c","reviewed":true},
-      "pt": {"text":"Restrito até","sourceRevision":"8761d9d53e9697213547f965a561ed322789c867b25197ea7d371988f255806c","reviewed":true}
+      "pt": {"text":"Restrito até","sourceRevision":"8761d9d53e9697213547f965a561ed322789c867b25197ea7d371988f255806c","reviewed":true},
+      "ar": {"text":"مقيّد حتى","sourceRevision":"8761d9d53e9697213547f965a561ed322789c867b25197ea7d371988f255806c","reviewed":true}
     }
   },
   "retry": {
@@ -746,7 +795,8 @@
       "tr": {"text":"Yeniden dene","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "de": {"text":"Erneut versuchen","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "es": {"text":"Reintentar","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
-      "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
+      "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
+      "ar": {"text":"إعادة المحاولة","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
     }
   },
   "role": {
@@ -761,7 +811,8 @@
       "tr": {"text":"Rol","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "de": {"text":"Rolle","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "es": {"text":"Rol","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
-      "pt": {"text":"Função","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true}
+      "pt": {"text":"Função","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
+      "ar": {"text":"الدور","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true}
     }
   },
   "roleLoadFailed": {
@@ -776,7 +827,8 @@
       "tr": {"text":"Roller yüklenemedi","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true},
       "de": {"text":"Rollen konnten nicht geladen werden","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true},
       "es": {"text":"Error al cargar los roles","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true},
-      "pt": {"text":"Falha ao carregar as funções","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true}
+      "pt": {"text":"Falha ao carregar as funções","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true},
+      "ar": {"text":"تعذر تحميل الأدوار","sourceRevision":"021bb21b9ab8b52da098156d115cf4e05ae616390360cdcd3b0b8b826c86e6a8","reviewed":true}
     }
   },
   "roles": {
@@ -791,7 +843,8 @@
       "tr": {"text":"Roller","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "de": {"text":"Rollen","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
       "es": {"text":"Roles","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
-      "pt": {"text":"Funções","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true}
+      "pt": {"text":"Funções","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true},
+      "ar": {"text":"الأدوار","sourceRevision":"f6e8c974a5fb318ca75e693b4e8cea0e3d732a5e026ab189f14066866eccceae","reviewed":true}
     }
   },
   "save": {
@@ -806,7 +859,8 @@
       "tr": {"text":"Değişiklikleri kaydet","sourceRevision":"25fd5b04036ae4a9658390c30c9a1cb7d1eacf4e7b9397b0b2e81e7768a7f322","reviewed":true},
       "de": {"text":"Änderungen speichern","sourceRevision":"25fd5b04036ae4a9658390c30c9a1cb7d1eacf4e7b9397b0b2e81e7768a7f322","reviewed":true},
       "es": {"text":"Guardar cambios","sourceRevision":"25fd5b04036ae4a9658390c30c9a1cb7d1eacf4e7b9397b0b2e81e7768a7f322","reviewed":true},
-      "pt": {"text":"Salvar alterações","sourceRevision":"25fd5b04036ae4a9658390c30c9a1cb7d1eacf4e7b9397b0b2e81e7768a7f322","reviewed":true}
+      "pt": {"text":"Salvar alterações","sourceRevision":"25fd5b04036ae4a9658390c30c9a1cb7d1eacf4e7b9397b0b2e81e7768a7f322","reviewed":true},
+      "ar": {"text":"حفظ التغييرات","sourceRevision":"25fd5b04036ae4a9658390c30c9a1cb7d1eacf4e7b9397b0b2e81e7768a7f322","reviewed":true}
     }
   },
   "saveFailed": {
@@ -821,7 +875,8 @@
       "tr": {"text":"Kullanıcı kaydedilemedi","sourceRevision":"d036851e0095cc677fdb4ff9ac14ff709fcd816e191c5acda4b49d454a3eccce","reviewed":true},
       "de": {"text":"Benutzer konnte nicht gespeichert werden","sourceRevision":"d036851e0095cc677fdb4ff9ac14ff709fcd816e191c5acda4b49d454a3eccce","reviewed":true},
       "es": {"text":"Error al guardar el usuario","sourceRevision":"d036851e0095cc677fdb4ff9ac14ff709fcd816e191c5acda4b49d454a3eccce","reviewed":true},
-      "pt": {"text":"Falha ao salvar o usuário","sourceRevision":"d036851e0095cc677fdb4ff9ac14ff709fcd816e191c5acda4b49d454a3eccce","reviewed":true}
+      "pt": {"text":"Falha ao salvar o usuário","sourceRevision":"d036851e0095cc677fdb4ff9ac14ff709fcd816e191c5acda4b49d454a3eccce","reviewed":true},
+      "ar": {"text":"تعذر حفظ المستخدم","sourceRevision":"d036851e0095cc677fdb4ff9ac14ff709fcd816e191c5acda4b49d454a3eccce","reviewed":true}
     }
   },
   "saved": {
@@ -836,7 +891,8 @@
       "tr": {"text":"Kullanıcı kaydedildi","sourceRevision":"69333dae7ac86cf89b6d5a317e3ce9f216cc1c7e9f51949d4b7f6a3bd7bb8a7a","reviewed":true},
       "de": {"text":"Benutzer gespeichert","sourceRevision":"69333dae7ac86cf89b6d5a317e3ce9f216cc1c7e9f51949d4b7f6a3bd7bb8a7a","reviewed":true},
       "es": {"text":"Usuario guardado","sourceRevision":"69333dae7ac86cf89b6d5a317e3ce9f216cc1c7e9f51949d4b7f6a3bd7bb8a7a","reviewed":true},
-      "pt": {"text":"Usuário salvo","sourceRevision":"69333dae7ac86cf89b6d5a317e3ce9f216cc1c7e9f51949d4b7f6a3bd7bb8a7a","reviewed":true}
+      "pt": {"text":"Usuário salvo","sourceRevision":"69333dae7ac86cf89b6d5a317e3ce9f216cc1c7e9f51949d4b7f6a3bd7bb8a7a","reviewed":true},
+      "ar": {"text":"تم حفظ المستخدم","sourceRevision":"69333dae7ac86cf89b6d5a317e3ce9f216cc1c7e9f51949d4b7f6a3bd7bb8a7a","reviewed":true}
     }
   },
   "saving": {
@@ -851,7 +907,8 @@
       "tr": {"text":"Kaydediliyor…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "de": {"text":"Wird gespeichert…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "es": {"text":"Guardando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
-      "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
+      "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
+      "ar": {"text":"جارٍ الحفظ…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
     }
   },
   "search": {
@@ -866,7 +923,8 @@
       "tr": {"text":"Kullanıcı adı ara…","sourceRevision":"47112d893f87e70fad066aff5540f4bddc203da56d447cb26a17a0105519ad54","reviewed":true},
       "de": {"text":"Benutzernamen suchen…","sourceRevision":"47112d893f87e70fad066aff5540f4bddc203da56d447cb26a17a0105519ad54","reviewed":true},
       "es": {"text":"Buscar nombre de usuario…","sourceRevision":"47112d893f87e70fad066aff5540f4bddc203da56d447cb26a17a0105519ad54","reviewed":true},
-      "pt": {"text":"Pesquisar nome de usuário…","sourceRevision":"47112d893f87e70fad066aff5540f4bddc203da56d447cb26a17a0105519ad54","reviewed":true}
+      "pt": {"text":"Pesquisar nome de usuário…","sourceRevision":"47112d893f87e70fad066aff5540f4bddc203da56d447cb26a17a0105519ad54","reviewed":true},
+      "ar": {"text":"ابحث عن اسم المستخدم…","sourceRevision":"47112d893f87e70fad066aff5540f4bddc203da56d447cb26a17a0105519ad54","reviewed":true}
     }
   },
   "searchAction": {
@@ -881,7 +939,8 @@
       "tr": {"text":"Ara","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
       "de": {"text":"Suchen","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
       "es": {"text":"Buscar","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
-      "pt": {"text":"Pesquisar","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true}
+      "pt": {"text":"Pesquisar","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true},
+      "ar": {"text":"بحث","sourceRevision":"c9d48d8826d481e47f3011549f9671a2edb1b1ae74e0440c2495c9d3f5852710","reviewed":true}
     }
   },
   "status": {
@@ -896,7 +955,8 @@
       "tr": {"text":"Durum","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
       "de": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
       "es": {"text":"Estado","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
-      "pt": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true}
+      "pt": {"text":"Status","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true},
+      "ar": {"text":"الحالة","sourceRevision":"24fd8532ed6ccaef3b2303f8ce2adbb2183437c369fe784713abdb039dac810e","reviewed":true}
     }
   },
   "suspended": {
@@ -911,7 +971,8 @@
       "tr": {"text":"Askıya alındı","sourceRevision":"225a2f385a279cd15ebe11c99bd40d196c9e2957a1460a051f32ef4455cd0a78","reviewed":true},
       "de": {"text":"Stummgeschaltet","sourceRevision":"225a2f385a279cd15ebe11c99bd40d196c9e2957a1460a051f32ef4455cd0a78","reviewed":true},
       "es": {"text":"Suspendido","sourceRevision":"225a2f385a279cd15ebe11c99bd40d196c9e2957a1460a051f32ef4455cd0a78","reviewed":true},
-      "pt": {"text":"Suspenso","sourceRevision":"225a2f385a279cd15ebe11c99bd40d196c9e2957a1460a051f32ef4455cd0a78","reviewed":true}
+      "pt": {"text":"Suspenso","sourceRevision":"225a2f385a279cd15ebe11c99bd40d196c9e2957a1460a051f32ef4455cd0a78","reviewed":true},
+      "ar": {"text":"موقوف","sourceRevision":"225a2f385a279cd15ebe11c99bd40d196c9e2957a1460a051f32ef4455cd0a78","reviewed":true}
     }
   },
   "title": {
@@ -926,7 +987,8 @@
       "tr": {"text":"Kullanıcılar","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
       "de": {"text":"Benutzer","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
       "es": {"text":"Usuarios","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
-      "pt": {"text":"Usuários","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true}
+      "pt": {"text":"Usuários","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
+      "ar": {"text":"المستخدمون","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true}
     }
   },
   "trustEmpty": {
@@ -941,7 +1003,8 @@
       "tr": {"text":"Geçmiş yok","sourceRevision":"83a3a18a138b6061f35722a0697c7a5eb83b66bdd71357805ea950e46de0f796","reviewed":true},
       "de": {"text":"Kein Verlauf vorhanden","sourceRevision":"83a3a18a138b6061f35722a0697c7a5eb83b66bdd71357805ea950e46de0f796","reviewed":true},
       "es": {"text":"No hay historial","sourceRevision":"83a3a18a138b6061f35722a0697c7a5eb83b66bdd71357805ea950e46de0f796","reviewed":true},
-      "pt": {"text":"Sem histórico","sourceRevision":"83a3a18a138b6061f35722a0697c7a5eb83b66bdd71357805ea950e46de0f796","reviewed":true}
+      "pt": {"text":"Sem histórico","sourceRevision":"83a3a18a138b6061f35722a0697c7a5eb83b66bdd71357805ea950e46de0f796","reviewed":true},
+      "ar": {"text":"لا يوجد سجل","sourceRevision":"83a3a18a138b6061f35722a0697c7a5eb83b66bdd71357805ea950e46de0f796","reviewed":true}
     }
   },
   "trustHistory": {
@@ -956,7 +1019,8 @@
       "tr": {"text":"Düzey geçmişi","sourceRevision":"c7b5e1ba21581e1fc3d7d8683e0d1d8e13873511bb8514ebd7593cad5481f74f","reviewed":true},
       "de": {"text":"Stufenverlauf","sourceRevision":"c7b5e1ba21581e1fc3d7d8683e0d1d8e13873511bb8514ebd7593cad5481f74f","reviewed":true},
       "es": {"text":"Historial de niveles","sourceRevision":"c7b5e1ba21581e1fc3d7d8683e0d1d8e13873511bb8514ebd7593cad5481f74f","reviewed":true},
-      "pt": {"text":"Histórico de níveis","sourceRevision":"c7b5e1ba21581e1fc3d7d8683e0d1d8e13873511bb8514ebd7593cad5481f74f","reviewed":true}
+      "pt": {"text":"Histórico de níveis","sourceRevision":"c7b5e1ba21581e1fc3d7d8683e0d1d8e13873511bb8514ebd7593cad5481f74f","reviewed":true},
+      "ar": {"text":"سجل المستويات","sourceRevision":"c7b5e1ba21581e1fc3d7d8683e0d1d8e13873511bb8514ebd7593cad5481f74f","reviewed":true}
     }
   },
   "trustHistoryFailed": {
@@ -971,7 +1035,8 @@
       "tr": {"text":"Daha fazla geçmiş yüklenemiyor","sourceRevision":"cfcde57c9a3289497c746567aa4a313665a0aff2323fc5b5bc3801851aea33da","reviewed":true},
       "de": {"text":"Weiterer Verlauf konnte nicht geladen werden","sourceRevision":"cfcde57c9a3289497c746567aa4a313665a0aff2323fc5b5bc3801851aea33da","reviewed":true},
       "es": {"text":"No se puede cargar más historial","sourceRevision":"cfcde57c9a3289497c746567aa4a313665a0aff2323fc5b5bc3801851aea33da","reviewed":true},
-      "pt": {"text":"Não foi possível carregar mais histórico","sourceRevision":"cfcde57c9a3289497c746567aa4a313665a0aff2323fc5b5bc3801851aea33da","reviewed":true}
+      "pt": {"text":"Não foi possível carregar mais histórico","sourceRevision":"cfcde57c9a3289497c746567aa4a313665a0aff2323fc5b5bc3801851aea33da","reviewed":true},
+      "ar": {"text":"تعذر تحميل المزيد من السجل","sourceRevision":"cfcde57c9a3289497c746567aa4a313665a0aff2323fc5b5bc3801851aea33da","reviewed":true}
     }
   },
   "trustLevel": {
@@ -986,7 +1051,8 @@
       "tr": {"text":"Düzey","sourceRevision":"5958daca1c7efdd6954e863fc77733017b9e9962dbfecea4fe6d5d75ed905450","reviewed":true},
       "de": {"text":"Stufe","sourceRevision":"5958daca1c7efdd6954e863fc77733017b9e9962dbfecea4fe6d5d75ed905450","reviewed":true},
       "es": {"text":"Nivel","sourceRevision":"5958daca1c7efdd6954e863fc77733017b9e9962dbfecea4fe6d5d75ed905450","reviewed":true},
-      "pt": {"text":"Nível","sourceRevision":"5958daca1c7efdd6954e863fc77733017b9e9962dbfecea4fe6d5d75ed905450","reviewed":true}
+      "pt": {"text":"Nível","sourceRevision":"5958daca1c7efdd6954e863fc77733017b9e9962dbfecea4fe6d5d75ed905450","reviewed":true},
+      "ar": {"text":"المستوى","sourceRevision":"5958daca1c7efdd6954e863fc77733017b9e9962dbfecea4fe6d5d75ed905450","reviewed":true}
     }
   },
   "trustLoadFailed": {
@@ -1001,7 +1067,8 @@
       "tr": {"text":"Güven düzeyi yüklenemiyor","sourceRevision":"092f57c30bfcab44c6134fece4bf976ee86454051b1aa7b0182d5ba85e26fa94","reviewed":true},
       "de": {"text":"Vertrauensstufe konnte nicht geladen werden","sourceRevision":"092f57c30bfcab44c6134fece4bf976ee86454051b1aa7b0182d5ba85e26fa94","reviewed":true},
       "es": {"text":"No se puede cargar el nivel de confianza","sourceRevision":"092f57c30bfcab44c6134fece4bf976ee86454051b1aa7b0182d5ba85e26fa94","reviewed":true},
-      "pt": {"text":"Não foi possível carregar o nível de confiança","sourceRevision":"092f57c30bfcab44c6134fece4bf976ee86454051b1aa7b0182d5ba85e26fa94","reviewed":true}
+      "pt": {"text":"Não foi possível carregar o nível de confiança","sourceRevision":"092f57c30bfcab44c6134fece4bf976ee86454051b1aa7b0182d5ba85e26fa94","reviewed":true},
+      "ar": {"text":"تعذر تحميل مستوى الثقة","sourceRevision":"092f57c30bfcab44c6134fece4bf976ee86454051b1aa7b0182d5ba85e26fa94","reviewed":true}
     }
   },
   "trustLock": {
@@ -1016,7 +1083,8 @@
       "tr": {"text":"Otomatik yükseltmeyi kilitle","sourceRevision":"9280ee4fe3d230146dd6a9e47d92e8a3d68a077591d758c9ba5029c806b8438b","reviewed":true},
       "de": {"text":"Automatische Beförderung sperren","sourceRevision":"9280ee4fe3d230146dd6a9e47d92e8a3d68a077591d758c9ba5029c806b8438b","reviewed":true},
       "es": {"text":"Bloquear el ascenso automático","sourceRevision":"9280ee4fe3d230146dd6a9e47d92e8a3d68a077591d758c9ba5029c806b8438b","reviewed":true},
-      "pt": {"text":"Bloquear promoção automática","sourceRevision":"9280ee4fe3d230146dd6a9e47d92e8a3d68a077591d758c9ba5029c806b8438b","reviewed":true}
+      "pt": {"text":"Bloquear promoção automática","sourceRevision":"9280ee4fe3d230146dd6a9e47d92e8a3d68a077591d758c9ba5029c806b8438b","reviewed":true},
+      "ar": {"text":"قفل الترقية التلقائية","sourceRevision":"9280ee4fe3d230146dd6a9e47d92e8a3d68a077591d758c9ba5029c806b8438b","reviewed":true}
     }
   },
   "trustLocked": {
@@ -1031,7 +1099,8 @@
       "tr": {"text":"Kilitli","sourceRevision":"591df4cbcabf6e3e752306b5456c5ef7ff94ad64e020a3c2ee52f1824a5dde6d","reviewed":true},
       "de": {"text":"Gesperrt","sourceRevision":"591df4cbcabf6e3e752306b5456c5ef7ff94ad64e020a3c2ee52f1824a5dde6d","reviewed":true},
       "es": {"text":"Bloqueado","sourceRevision":"591df4cbcabf6e3e752306b5456c5ef7ff94ad64e020a3c2ee52f1824a5dde6d","reviewed":true},
-      "pt": {"text":"Bloqueado","sourceRevision":"591df4cbcabf6e3e752306b5456c5ef7ff94ad64e020a3c2ee52f1824a5dde6d","reviewed":true}
+      "pt": {"text":"Bloqueado","sourceRevision":"591df4cbcabf6e3e752306b5456c5ef7ff94ad64e020a3c2ee52f1824a5dde6d","reviewed":true},
+      "ar": {"text":"مقفل","sourceRevision":"591df4cbcabf6e3e752306b5456c5ef7ff94ad64e020a3c2ee52f1824a5dde6d","reviewed":true}
     }
   },
   "trustMore": {
@@ -1046,7 +1115,8 @@
       "tr": {"text":"Daha fazla","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
       "de": {"text":"Mehr","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
       "es": {"text":"Más","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
-      "pt": {"text":"Mais","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true}
+      "pt": {"text":"Mais","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
+      "ar": {"text":"المزيد","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true}
     }
   },
   "trustReason": {
@@ -1061,7 +1131,8 @@
       "tr": {"text":"Neden","sourceRevision":"0587a64c589d5aaa95666f42d4e2d769f37fc2b40c022e443651b423fe3caeb0","reviewed":true},
       "de": {"text":"Grund für die Anpassung","sourceRevision":"0587a64c589d5aaa95666f42d4e2d769f37fc2b40c022e443651b423fe3caeb0","reviewed":true},
       "es": {"text":"Motivo","sourceRevision":"0587a64c589d5aaa95666f42d4e2d769f37fc2b40c022e443651b423fe3caeb0","reviewed":true},
-      "pt": {"text":"Motivo","sourceRevision":"0587a64c589d5aaa95666f42d4e2d769f37fc2b40c022e443651b423fe3caeb0","reviewed":true}
+      "pt": {"text":"Motivo","sourceRevision":"0587a64c589d5aaa95666f42d4e2d769f37fc2b40c022e443651b423fe3caeb0","reviewed":true},
+      "ar": {"text":"السبب","sourceRevision":"0587a64c589d5aaa95666f42d4e2d769f37fc2b40c022e443651b423fe3caeb0","reviewed":true}
     }
   },
   "trustRetry": {
@@ -1076,7 +1147,8 @@
       "tr": {"text":"Yeniden dene","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "de": {"text":"Erneut versuchen","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
       "es": {"text":"Reintentar","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
-      "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
+      "pt": {"text":"Tentar novamente","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true},
+      "ar": {"text":"إعادة المحاولة","sourceRevision":"58b1f3817bf88a2b59df29cbd80faac3a689c8bea1d5914689660777815f4917","reviewed":true}
     }
   },
   "trustSave": {
@@ -1091,7 +1163,8 @@
       "tr": {"text":"Düzeyi kaydet","sourceRevision":"8fe8e00c3d2eab245fff1270229fa111d522eeecf1aaea35bdfea02e264edeb4","reviewed":true},
       "de": {"text":"Stufe speichern","sourceRevision":"8fe8e00c3d2eab245fff1270229fa111d522eeecf1aaea35bdfea02e264edeb4","reviewed":true},
       "es": {"text":"Guardar nivel","sourceRevision":"8fe8e00c3d2eab245fff1270229fa111d522eeecf1aaea35bdfea02e264edeb4","reviewed":true},
-      "pt": {"text":"Salvar nível","sourceRevision":"8fe8e00c3d2eab245fff1270229fa111d522eeecf1aaea35bdfea02e264edeb4","reviewed":true}
+      "pt": {"text":"Salvar nível","sourceRevision":"8fe8e00c3d2eab245fff1270229fa111d522eeecf1aaea35bdfea02e264edeb4","reviewed":true},
+      "ar": {"text":"حفظ المستوى","sourceRevision":"8fe8e00c3d2eab245fff1270229fa111d522eeecf1aaea35bdfea02e264edeb4","reviewed":true}
     }
   },
   "trustSaveFailed": {
@@ -1106,7 +1179,8 @@
       "tr": {"text":"Güven düzeyi kaydedilemiyor","sourceRevision":"b7a28b13df1ebeab047eee9538c647329ad541c9160831c4b79b49c4f3d6140e","reviewed":true},
       "de": {"text":"Vertrauensstufe konnte nicht gespeichert werden","sourceRevision":"b7a28b13df1ebeab047eee9538c647329ad541c9160831c4b79b49c4f3d6140e","reviewed":true},
       "es": {"text":"No se puede guardar el nivel de confianza","sourceRevision":"b7a28b13df1ebeab047eee9538c647329ad541c9160831c4b79b49c4f3d6140e","reviewed":true},
-      "pt": {"text":"Não foi possível salvar o nível de confiança","sourceRevision":"b7a28b13df1ebeab047eee9538c647329ad541c9160831c4b79b49c4f3d6140e","reviewed":true}
+      "pt": {"text":"Não foi possível salvar o nível de confiança","sourceRevision":"b7a28b13df1ebeab047eee9538c647329ad541c9160831c4b79b49c4f3d6140e","reviewed":true},
+      "ar": {"text":"تعذر حفظ مستوى الثقة","sourceRevision":"b7a28b13df1ebeab047eee9538c647329ad541c9160831c4b79b49c4f3d6140e","reviewed":true}
     }
   },
   "trustUnlocked": {
@@ -1121,7 +1195,8 @@
       "tr": {"text":"Kilit açık","sourceRevision":"bab645b4e5a24abc86afc448b1981c824776af05591079e9313c8ec3941bce5f","reviewed":true},
       "de": {"text":"Nicht gesperrt","sourceRevision":"bab645b4e5a24abc86afc448b1981c824776af05591079e9313c8ec3941bce5f","reviewed":true},
       "es": {"text":"Desbloqueado","sourceRevision":"bab645b4e5a24abc86afc448b1981c824776af05591079e9313c8ec3941bce5f","reviewed":true},
-      "pt": {"text":"Desbloqueado","sourceRevision":"bab645b4e5a24abc86afc448b1981c824776af05591079e9313c8ec3941bce5f","reviewed":true}
+      "pt": {"text":"Desbloqueado","sourceRevision":"bab645b4e5a24abc86afc448b1981c824776af05591079e9313c8ec3941bce5f","reviewed":true},
+      "ar": {"text":"مفتوح","sourceRevision":"bab645b4e5a24abc86afc448b1981c824776af05591079e9313c8ec3941bce5f","reviewed":true}
     }
   },
   "trustVisits": {
@@ -1136,7 +1211,8 @@
       "tr": {"text":"Ziyaret günleri / farklı konular","sourceRevision":"fa4e23ac6e4c9e29eb8b0e8b27494c8c2c27c398b8934e151b1027d8979bb6c0","reviewed":true},
       "de": {"text":"Besuchstage / verschiedene Themen","sourceRevision":"fa4e23ac6e4c9e29eb8b0e8b27494c8c2c27c398b8934e151b1027d8979bb6c0","reviewed":true},
       "es": {"text":"Días de visita / temas distintos","sourceRevision":"fa4e23ac6e4c9e29eb8b0e8b27494c8c2c27c398b8934e151b1027d8979bb6c0","reviewed":true},
-      "pt": {"text":"Dias de visita / tópicos distintos","sourceRevision":"fa4e23ac6e4c9e29eb8b0e8b27494c8c2c27c398b8934e151b1027d8979bb6c0","reviewed":true}
+      "pt": {"text":"Dias de visita / tópicos distintos","sourceRevision":"fa4e23ac6e4c9e29eb8b0e8b27494c8c2c27c398b8934e151b1027d8979bb6c0","reviewed":true},
+      "ar": {"text":"أيام الزيارة / المواضيع المختلفة","sourceRevision":"fa4e23ac6e4c9e29eb8b0e8b27494c8c2c27c398b8934e151b1027d8979bb6c0","reviewed":true}
     }
   },
   "unverified": {
@@ -1151,7 +1227,8 @@
       "tr": {"text":"Doğrulanmamış","sourceRevision":"ca1fffa04058870090d6f1738ef2988b8888798838424824e5f48d3bef9280b4","reviewed":true},
       "de": {"text":"Nicht verifiziert","sourceRevision":"ca1fffa04058870090d6f1738ef2988b8888798838424824e5f48d3bef9280b4","reviewed":true},
       "es": {"text":"Sin verificar","sourceRevision":"ca1fffa04058870090d6f1738ef2988b8888798838424824e5f48d3bef9280b4","reviewed":true},
-      "pt": {"text":"Não verificado","sourceRevision":"ca1fffa04058870090d6f1738ef2988b8888798838424824e5f48d3bef9280b4","reviewed":true}
+      "pt": {"text":"Não verificado","sourceRevision":"ca1fffa04058870090d6f1738ef2988b8888798838424824e5f48d3bef9280b4","reviewed":true},
+      "ar": {"text":"غير موثّق","sourceRevision":"ca1fffa04058870090d6f1738ef2988b8888798838424824e5f48d3bef9280b4","reviewed":true}
     }
   },
   "user": {
@@ -1166,7 +1243,8 @@
       "tr": {"text":"Kullanıcı","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
       "de": {"text":"Benutzer","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
       "es": {"text":"Usuario","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
-      "pt": {"text":"Usuário","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true}
+      "pt": {"text":"Usuário","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true},
+      "ar": {"text":"المستخدم","sourceRevision":"1408a574ea81e4fdc7598d19e865fb4d857f9bdad2bc171d9146c35c9a285026","reviewed":true}
     }
   },
   "verified": {
@@ -1181,7 +1259,8 @@
       "tr": {"text":"Doğrulanmış","sourceRevision":"5b256172b4fc447668282750b3d20e3ff1ec0fa5760a236c731d36e78d8cc91d","reviewed":true},
       "de": {"text":"Verifiziert","sourceRevision":"5b256172b4fc447668282750b3d20e3ff1ec0fa5760a236c731d36e78d8cc91d","reviewed":true},
       "es": {"text":"Verificado","sourceRevision":"5b256172b4fc447668282750b3d20e3ff1ec0fa5760a236c731d36e78d8cc91d","reviewed":true},
-      "pt": {"text":"Verificado","sourceRevision":"5b256172b4fc447668282750b3d20e3ff1ec0fa5760a236c731d36e78d8cc91d","reviewed":true}
+      "pt": {"text":"Verificado","sourceRevision":"5b256172b4fc447668282750b3d20e3ff1ec0fa5760a236c731d36e78d8cc91d","reviewed":true},
+      "ar": {"text":"موثّق","sourceRevision":"5b256172b4fc447668282750b3d20e3ff1ec0fa5760a236c731d36e78d8cc91d","reviewed":true}
     }
   }
 }

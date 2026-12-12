@@ -11,7 +11,8 @@
       "tr": {"text":"Erişim grupları","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
       "de": {"text":"Zugriffsgruppen","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
       "es": {"text":"Grupos de acceso","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
-      "pt": {"text":"Grupos de acesso","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true}
+      "pt": {"text":"Grupos de acesso","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true},
+      "ar": {"text":"مجموعات الوصول","sourceRevision":"c943e76fb884f377861b27af3b6c679c46285ec3c8eae8ab26386bb20c49d130","reviewed":true}
     }
   },
   "add": {
@@ -26,7 +27,8 @@
       "tr": {"text":"Ekle","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
       "de": {"text":"Hinzufügen","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
       "es": {"text":"Añadir","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
-      "pt": {"text":"Adicionar","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true}
+      "pt": {"text":"Adicionar","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true},
+      "ar": {"text":"إضافة","sourceRevision":"752f72d69f94884fc6d70f7d148a58ce8b7e8f621f1dce57bb2c40249ccb4016","reviewed":true}
     }
   },
   "agreementLanguage": {
@@ -41,7 +43,8 @@
       "tr": {"text":"Sözleşme dili","sourceRevision":"acdde2635c7fe164df96f8e6cf791e81bd345a6f45fd04b579276af69a7ec506","reviewed":true},
       "de": {"text":"Sprache der Vereinbarung","sourceRevision":"acdde2635c7fe164df96f8e6cf791e81bd345a6f45fd04b579276af69a7ec506","reviewed":true},
       "es": {"text":"Idioma del acuerdo","sourceRevision":"acdde2635c7fe164df96f8e6cf791e81bd345a6f45fd04b579276af69a7ec506","reviewed":true},
-      "pt": {"text":"Idioma do acordo","sourceRevision":"acdde2635c7fe164df96f8e6cf791e81bd345a6f45fd04b579276af69a7ec506","reviewed":true}
+      "pt": {"text":"Idioma do acordo","sourceRevision":"acdde2635c7fe164df96f8e6cf791e81bd345a6f45fd04b579276af69a7ec506","reviewed":true},
+      "ar": {"text":"لغة الاتفاقية","sourceRevision":"acdde2635c7fe164df96f8e6cf791e81bd345a6f45fd04b579276af69a7ec506","reviewed":true}
     }
   },
   "agreementTitle": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Belge başlığı","sourceRevision":"e24f1bd55a3957f6ff3bd6d680cfea17ce457f79f3493aab132ccf82d21136e2","reviewed":true},
       "de": {"text":"Dokumenttitel","sourceRevision":"e24f1bd55a3957f6ff3bd6d680cfea17ce457f79f3493aab132ccf82d21136e2","reviewed":true},
       "es": {"text":"Título del documento","sourceRevision":"e24f1bd55a3957f6ff3bd6d680cfea17ce457f79f3493aab132ccf82d21136e2","reviewed":true},
-      "pt": {"text":"Título do documento","sourceRevision":"e24f1bd55a3957f6ff3bd6d680cfea17ce457f79f3493aab132ccf82d21136e2","reviewed":true}
+      "pt": {"text":"Título do documento","sourceRevision":"e24f1bd55a3957f6ff3bd6d680cfea17ce457f79f3493aab132ccf82d21136e2","reviewed":true},
+      "ar": {"text":"عنوان المستند","sourceRevision":"e24f1bd55a3957f6ff3bd6d680cfea17ce457f79f3493aab132ccf82d21136e2","reviewed":true}
     }
   },
   "assignAvatar": {
@@ -71,7 +75,8 @@
       "tr": {"text":"Otomatik ata","sourceRevision":"4c31342fb4dde99b24cb3551ab3791efda94ee39dc20ff6dcd6dacfe92c985d1","reviewed":true},
       "de": {"text":"Automatisch zuweisen","sourceRevision":"4c31342fb4dde99b24cb3551ab3791efda94ee39dc20ff6dcd6dacfe92c985d1","reviewed":true},
       "es": {"text":"Asignar automáticamente","sourceRevision":"4c31342fb4dde99b24cb3551ab3791efda94ee39dc20ff6dcd6dacfe92c985d1","reviewed":true},
-      "pt": {"text":"Atribuir automaticamente","sourceRevision":"4c31342fb4dde99b24cb3551ab3791efda94ee39dc20ff6dcd6dacfe92c985d1","reviewed":true}
+      "pt": {"text":"Atribuir automaticamente","sourceRevision":"4c31342fb4dde99b24cb3551ab3791efda94ee39dc20ff6dcd6dacfe92c985d1","reviewed":true},
+      "ar": {"text":"تعيين تلقائي","sourceRevision":"4c31342fb4dde99b24cb3551ab3791efda94ee39dc20ff6dcd6dacfe92c985d1","reviewed":true}
     }
   },
   "autoCloseDays": {
@@ -86,7 +91,8 @@
       "tr": {"text":"Bir yanıt kabul edildikten sonra yeni yanıtlar süreyi uzatır. Devre dışı bırakmak için 0 girin.","sourceRevision":"d368ac761abb3ece9c3f9c7c3a4ddea6d2d01d12df13d42465c882eb1bde95b8","reviewed":true},
       "de": {"text":"Nach der Annahme einer Antwort verlängern neue Antworten die Frist. Gib 0 ein, um dies zu deaktivieren.","sourceRevision":"d368ac761abb3ece9c3f9c7c3a4ddea6d2d01d12df13d42465c882eb1bde95b8","reviewed":true},
       "es": {"text":"Las nuevas respuestas amplían el plazo después de aceptar una respuesta. Introduce 0 para desactivarlo.","sourceRevision":"d368ac761abb3ece9c3f9c7c3a4ddea6d2d01d12df13d42465c882eb1bde95b8","reviewed":true},
-      "pt": {"text":"Novas respostas estendem o prazo depois que uma resposta é aceita. Informe 0 para desativar.","sourceRevision":"d368ac761abb3ece9c3f9c7c3a4ddea6d2d01d12df13d42465c882eb1bde95b8","reviewed":true}
+      "pt": {"text":"Novas respostas estendem o prazo depois que uma resposta é aceita. Informe 0 para desativar.","sourceRevision":"d368ac761abb3ece9c3f9c7c3a4ddea6d2d01d12df13d42465c882eb1bde95b8","reviewed":true},
+      "ar": {"text":"تمدد الردود الجديدة الموعد النهائي بعد قبول إجابة. أدخل 0 للتعطيل.","sourceRevision":"d368ac761abb3ece9c3f9c7c3a4ddea6d2d01d12df13d42465c882eb1bde95b8","reviewed":true}
     }
   },
   "autoCloseDaysLabel": {
@@ -101,7 +107,8 @@
       "tr": {"text":"Otomatik kapanma (gün)","sourceRevision":"f94badb3d373f2918b0cf7fb9162200bb2220ab98427996f569d1d607bd63fc5","reviewed":true},
       "de": {"text":"Automatisch schließen (Tage)","sourceRevision":"f94badb3d373f2918b0cf7fb9162200bb2220ab98427996f569d1d607bd63fc5","reviewed":true},
       "es": {"text":"Cierre automático (días)","sourceRevision":"f94badb3d373f2918b0cf7fb9162200bb2220ab98427996f569d1d607bd63fc5","reviewed":true},
-      "pt": {"text":"Fechamento automático (dias)","sourceRevision":"f94badb3d373f2918b0cf7fb9162200bb2220ab98427996f569d1d607bd63fc5","reviewed":true}
+      "pt": {"text":"Fechamento automático (dias)","sourceRevision":"f94badb3d373f2918b0cf7fb9162200bb2220ab98427996f569d1d607bd63fc5","reviewed":true},
+      "ar": {"text":"الإغلاق التلقائي (أيام)","sourceRevision":"f94badb3d373f2918b0cf7fb9162200bb2220ab98427996f569d1d607bd63fc5","reviewed":true}
     }
   },
   "avatarEnabled": {
@@ -116,7 +123,8 @@
       "tr": {"text":"Etkin","sourceRevision":"cccfa9597028b805f5265bab8528aebe9e95738362f9cbe715b2c9c2e0142faa","reviewed":true},
       "de": {"text":"Aktiviert","sourceRevision":"cccfa9597028b805f5265bab8528aebe9e95738362f9cbe715b2c9c2e0142faa","reviewed":true},
       "es": {"text":"Activado","sourceRevision":"cccfa9597028b805f5265bab8528aebe9e95738362f9cbe715b2c9c2e0142faa","reviewed":true},
-      "pt": {"text":"Ativado","sourceRevision":"cccfa9597028b805f5265bab8528aebe9e95738362f9cbe715b2c9c2e0142faa","reviewed":true}
+      "pt": {"text":"Ativado","sourceRevision":"cccfa9597028b805f5265bab8528aebe9e95738362f9cbe715b2c9c2e0142faa","reviewed":true},
+      "ar": {"text":"مفعّل","sourceRevision":"cccfa9597028b805f5265bab8528aebe9e95738362f9cbe715b2c9c2e0142faa","reviewed":true}
     }
   },
   "avatarEnabledCount": {
@@ -131,7 +139,8 @@
       "tr": {"text":"Etkin: {count}","sourceRevision":"ec51cc61e753bae4535c0cf279d64a4f5d517b3a35ef86e803dfda64b912a56d","reviewed":true},
       "de": {"text":"Aktiviert: {count}","sourceRevision":"ec51cc61e753bae4535c0cf279d64a4f5d517b3a35ef86e803dfda64b912a56d","reviewed":true},
       "es": {"text":"Activados: {count}","sourceRevision":"ec51cc61e753bae4535c0cf279d64a4f5d517b3a35ef86e803dfda64b912a56d","reviewed":true},
-      "pt": {"text":"Ativados: {count}","sourceRevision":"ec51cc61e753bae4535c0cf279d64a4f5d517b3a35ef86e803dfda64b912a56d","reviewed":true}
+      "pt": {"text":"Ativados: {count}","sourceRevision":"ec51cc61e753bae4535c0cf279d64a4f5d517b3a35ef86e803dfda64b912a56d","reviewed":true},
+      "ar": {"text":"مفعّلة: {count}","sourceRevision":"ec51cc61e753bae4535c0cf279d64a4f5d517b3a35ef86e803dfda64b912a56d","reviewed":true}
     }
   },
   "avatarOff": {
@@ -146,7 +155,8 @@
       "tr": {"text":"Hazır avatarlar kişisel ayarlarda gizlenir. Görseli olmayan yeni kullanıcılar baş harflerini görür.","sourceRevision":"7bf4c76957cec227ef1c4a17b0b139ea726f36cec943ab2383291a74ee76f2ec","reviewed":true},
       "de": {"text":"Wenn ausgeschaltet, sind voreingestellte Avatare in den persönlichen Einstellungen ausgeblendet. Neue Benutzer ohne Bild sehen ihren Anfangsbuchstaben.","sourceRevision":"7bf4c76957cec227ef1c4a17b0b139ea726f36cec943ab2383291a74ee76f2ec","reviewed":true},
       "es": {"text":"Los avatares predefinidos se ocultan en la configuración personal. Los usuarios nuevos sin imagen ven su inicial.","sourceRevision":"7bf4c76957cec227ef1c4a17b0b139ea726f36cec943ab2383291a74ee76f2ec","reviewed":true},
-      "pt": {"text":"Os avatares predefinidos ficam ocultos nas configurações pessoais. Novos usuários sem imagem veem sua inicial.","sourceRevision":"7bf4c76957cec227ef1c4a17b0b139ea726f36cec943ab2383291a74ee76f2ec","reviewed":true}
+      "pt": {"text":"Os avatares predefinidos ficam ocultos nas configurações pessoais. Novos usuários sem imagem veem sua inicial.","sourceRevision":"7bf4c76957cec227ef1c4a17b0b139ea726f36cec943ab2383291a74ee76f2ec","reviewed":true},
+      "ar": {"text":"تُخفى الصور الرمزية الجاهزة في الإعدادات الشخصية. يرى المستخدمون الجدد بلا صورة حرفهم الأول.","sourceRevision":"7bf4c76957cec227ef1c4a17b0b139ea726f36cec943ab2383291a74ee76f2ec","reviewed":true}
     }
   },
   "avatarPoolTitle": {
@@ -161,7 +171,8 @@
       "tr": {"text":"Hazır avatar kitaplığı","sourceRevision":"43cd84931305938def74ab61733e5be3126b7bfe4446b67656faa94e15e67a9f","reviewed":true},
       "de": {"text":"Bibliothek voreingestellter Avatare","sourceRevision":"43cd84931305938def74ab61733e5be3126b7bfe4446b67656faa94e15e67a9f","reviewed":true},
       "es": {"text":"Biblioteca de avatares predefinidos","sourceRevision":"43cd84931305938def74ab61733e5be3126b7bfe4446b67656faa94e15e67a9f","reviewed":true},
-      "pt": {"text":"Biblioteca de avatares predefinidos","sourceRevision":"43cd84931305938def74ab61733e5be3126b7bfe4446b67656faa94e15e67a9f","reviewed":true}
+      "pt": {"text":"Biblioteca de avatares predefinidos","sourceRevision":"43cd84931305938def74ab61733e5be3126b7bfe4446b67656faa94e15e67a9f","reviewed":true},
+      "ar": {"text":"مكتبة الصور الرمزية الجاهزة","sourceRevision":"43cd84931305938def74ab61733e5be3126b7bfe4446b67656faa94e15e67a9f","reviewed":true}
     }
   },
   "avatarRandom": {
@@ -176,7 +187,8 @@
       "tr": {"text":"Üyeler etkin bir avatar seçebilir. Görseli olmayan yeni kullanıcılar rastgele bir avatar alır.","sourceRevision":"dcb5ba050be0560b435d23e542127cdc5e5425875c7cdbbb8e986f4e70315d9c","reviewed":true},
       "de": {"text":"Mitglieder können einen aktivierten Avatar auswählen. Neue Benutzer ohne Bild erhalten zufällig einen.","sourceRevision":"dcb5ba050be0560b435d23e542127cdc5e5425875c7cdbbb8e986f4e70315d9c","reviewed":true},
       "es": {"text":"Los miembros pueden elegir un avatar activado. Los usuarios nuevos sin imagen reciben uno al azar.","sourceRevision":"dcb5ba050be0560b435d23e542127cdc5e5425875c7cdbbb8e986f4e70315d9c","reviewed":true},
-      "pt": {"text":"Os membros podem escolher um avatar ativado. Novos usuários sem imagem recebem um aleatoriamente.","sourceRevision":"dcb5ba050be0560b435d23e542127cdc5e5425875c7cdbbb8e986f4e70315d9c","reviewed":true}
+      "pt": {"text":"Os membros podem escolher um avatar ativado. Novos usuários sem imagem recebem um aleatoriamente.","sourceRevision":"dcb5ba050be0560b435d23e542127cdc5e5425875c7cdbbb8e986f4e70315d9c","reviewed":true},
+      "ar": {"text":"يمكن للأعضاء اختيار صورة رمزية مفعّلة. يحصل المستخدمون الجدد بلا صورة على واحدة عشوائياً.","sourceRevision":"dcb5ba050be0560b435d23e542127cdc5e5425875c7cdbbb8e986f4e70315d9c","reviewed":true}
     }
   },
   "basic": {
@@ -191,7 +203,8 @@
       "tr": {"text":"Temel bilgiler","sourceRevision":"25c6b616f3a08547401e6b81fb81005ddb6a4428f22ed8b4d55c8b2b1d64a8fd","reviewed":true},
       "de": {"text":"Grundinformationen","sourceRevision":"25c6b616f3a08547401e6b81fb81005ddb6a4428f22ed8b4d55c8b2b1d64a8fd","reviewed":true},
       "es": {"text":"Información básica","sourceRevision":"25c6b616f3a08547401e6b81fb81005ddb6a4428f22ed8b4d55c8b2b1d64a8fd","reviewed":true},
-      "pt": {"text":"Informações básicas","sourceRevision":"25c6b616f3a08547401e6b81fb81005ddb6a4428f22ed8b4d55c8b2b1d64a8fd","reviewed":true}
+      "pt": {"text":"Informações básicas","sourceRevision":"25c6b616f3a08547401e6b81fb81005ddb6a4428f22ed8b4d55c8b2b1d64a8fd","reviewed":true},
+      "ar": {"text":"المعلومات الأساسية","sourceRevision":"25c6b616f3a08547401e6b81fb81005ddb6a4428f22ed8b4d55c8b2b1d64a8fd","reviewed":true}
     }
   },
   "brand": {
@@ -206,7 +219,8 @@
       "tr": {"text":"Marka","sourceRevision":"5b7bcc4e60dacd8d26b33875ec796f104dd041596f23aee856736a1d4d94f50b","reviewed":true},
       "de": {"text":"Marke","sourceRevision":"5b7bcc4e60dacd8d26b33875ec796f104dd041596f23aee856736a1d4d94f50b","reviewed":true},
       "es": {"text":"Marca","sourceRevision":"5b7bcc4e60dacd8d26b33875ec796f104dd041596f23aee856736a1d4d94f50b","reviewed":true},
-      "pt": {"text":"Marca","sourceRevision":"5b7bcc4e60dacd8d26b33875ec796f104dd041596f23aee856736a1d4d94f50b","reviewed":true}
+      "pt": {"text":"Marca","sourceRevision":"5b7bcc4e60dacd8d26b33875ec796f104dd041596f23aee856736a1d4d94f50b","reviewed":true},
+      "ar": {"text":"العلامة التجارية","sourceRevision":"5b7bcc4e60dacd8d26b33875ec796f104dd041596f23aee856736a1d4d94f50b","reviewed":true}
     }
   },
   "brandDefault": {
@@ -221,7 +235,8 @@
       "tr": {"text":"Varsayılan","sourceRevision":"e60f7822e5537851d132840cccff573679567e20f7ecb396d8b4cc9b50012980","reviewed":true},
       "de": {"text":"Standard","sourceRevision":"e60f7822e5537851d132840cccff573679567e20f7ecb396d8b4cc9b50012980","reviewed":true},
       "es": {"text":"Predeterminada","sourceRevision":"e60f7822e5537851d132840cccff573679567e20f7ecb396d8b4cc9b50012980","reviewed":true},
-      "pt": {"text":"Padrão","sourceRevision":"e60f7822e5537851d132840cccff573679567e20f7ecb396d8b4cc9b50012980","reviewed":true}
+      "pt": {"text":"Padrão","sourceRevision":"e60f7822e5537851d132840cccff573679567e20f7ecb396d8b4cc9b50012980","reviewed":true},
+      "ar": {"text":"الافتراضي","sourceRevision":"e60f7822e5537851d132840cccff573679567e20f7ecb396d8b4cc9b50012980","reviewed":true}
     }
   },
   "brandImage": {
@@ -236,7 +251,8 @@
       "tr": {"text":"Görsel","sourceRevision":"6aa42b9337cc9857a39dd41e662980c9507ae08013c412814f4241d29d9eeae5","reviewed":true},
       "de": {"text":"Bild","sourceRevision":"6aa42b9337cc9857a39dd41e662980c9507ae08013c412814f4241d29d9eeae5","reviewed":true},
       "es": {"text":"Imagen","sourceRevision":"6aa42b9337cc9857a39dd41e662980c9507ae08013c412814f4241d29d9eeae5","reviewed":true},
-      "pt": {"text":"Imagem","sourceRevision":"6aa42b9337cc9857a39dd41e662980c9507ae08013c412814f4241d29d9eeae5","reviewed":true}
+      "pt": {"text":"Imagem","sourceRevision":"6aa42b9337cc9857a39dd41e662980c9507ae08013c412814f4241d29d9eeae5","reviewed":true},
+      "ar": {"text":"صورة","sourceRevision":"6aa42b9337cc9857a39dd41e662980c9507ae08013c412814f4241d29d9eeae5","reviewed":true}
     }
   },
   "brandText": {
@@ -251,7 +267,8 @@
       "tr": {"text":"Metin","sourceRevision":"3a5cc719fa60399eb58b0cea42420707dfe0a4628337cf3ef929f55740d3cc1f","reviewed":true},
       "de": {"text":"Text","sourceRevision":"3a5cc719fa60399eb58b0cea42420707dfe0a4628337cf3ef929f55740d3cc1f","reviewed":true},
       "es": {"text":"Texto","sourceRevision":"3a5cc719fa60399eb58b0cea42420707dfe0a4628337cf3ef929f55740d3cc1f","reviewed":true},
-      "pt": {"text":"Texto","sourceRevision":"3a5cc719fa60399eb58b0cea42420707dfe0a4628337cf3ef929f55740d3cc1f","reviewed":true}
+      "pt": {"text":"Texto","sourceRevision":"3a5cc719fa60399eb58b0cea42420707dfe0a4628337cf3ef929f55740d3cc1f","reviewed":true},
+      "ar": {"text":"نص","sourceRevision":"3a5cc719fa60399eb58b0cea42420707dfe0a4628337cf3ef929f55740d3cc1f","reviewed":true}
     }
   },
   "brandType": {
@@ -266,7 +283,8 @@
       "tr": {"text":"Marka türü","sourceRevision":"305161687b2a8795a4f73754b424f494fcb19a42e785c5d4f5959f4b2771a817","reviewed":true},
       "de": {"text":"Markentyp","sourceRevision":"305161687b2a8795a4f73754b424f494fcb19a42e785c5d4f5959f4b2771a817","reviewed":true},
       "es": {"text":"Tipo de marca","sourceRevision":"305161687b2a8795a4f73754b424f494fcb19a42e785c5d4f5959f4b2771a817","reviewed":true},
-      "pt": {"text":"Tipo de marca","sourceRevision":"305161687b2a8795a4f73754b424f494fcb19a42e785c5d4f5959f4b2771a817","reviewed":true}
+      "pt": {"text":"Tipo de marca","sourceRevision":"305161687b2a8795a4f73754b424f494fcb19a42e785c5d4f5959f4b2771a817","reviewed":true},
+      "ar": {"text":"نوع العلامة","sourceRevision":"305161687b2a8795a4f73754b424f494fcb19a42e785c5d4f5959f4b2771a817","reviewed":true}
     }
   },
   "builtinAvatars": {
@@ -281,7 +299,8 @@
       "tr": {"text":"Yerleşik avatarlar","sourceRevision":"404def308187cf0c9063d768cd85adcf62d821baad964941aa56931f94895205","reviewed":true},
       "de": {"text":"Integrierte Avatare","sourceRevision":"404def308187cf0c9063d768cd85adcf62d821baad964941aa56931f94895205","reviewed":true},
       "es": {"text":"Avatares integrados","sourceRevision":"404def308187cf0c9063d768cd85adcf62d821baad964941aa56931f94895205","reviewed":true},
-      "pt": {"text":"Avatares integrados","sourceRevision":"404def308187cf0c9063d768cd85adcf62d821baad964941aa56931f94895205","reviewed":true}
+      "pt": {"text":"Avatares integrados","sourceRevision":"404def308187cf0c9063d768cd85adcf62d821baad964941aa56931f94895205","reviewed":true},
+      "ar": {"text":"الصور الرمزية المدمجة","sourceRevision":"404def308187cf0c9063d768cd85adcf62d821baad964941aa56931f94895205","reviewed":true}
     }
   },
   "builtinFile": {
@@ -297,7 +316,8 @@
       "tr": {"text":"Varsayılan şablonu indir","sourceRevision":"55d6fbedf2a2f2d2134567d13f4baa918a43c6705861651e3ef557606fddb623","reviewed":true},
       "de": {"text":"Standardvorlage herunterladen","sourceRevision":"55d6fbedf2a2f2d2134567d13f4baa918a43c6705861651e3ef557606fddb623","reviewed":true},
       "es": {"text":"Descargar plantilla predeterminada","sourceRevision":"55d6fbedf2a2f2d2134567d13f4baa918a43c6705861651e3ef557606fddb623","reviewed":true},
-      "pt": {"text":"Baixar modelo padrão","sourceRevision":"55d6fbedf2a2f2d2134567d13f4baa918a43c6705861651e3ef557606fddb623","reviewed":true}
+      "pt": {"text":"Baixar modelo padrão","sourceRevision":"55d6fbedf2a2f2d2134567d13f4baa918a43c6705861651e3ef557606fddb623","reviewed":true},
+      "ar": {"text":"تنزيل القالب الافتراضي","sourceRevision":"55d6fbedf2a2f2d2134567d13f4baa918a43c6705861651e3ef557606fddb623","reviewed":true}
     }
   },
   "cancel": {
@@ -312,7 +332,8 @@
       "tr": {"text":"İptal","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "de": {"text":"Abbrechen","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
       "es": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
-      "pt": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true}
+      "pt": {"text":"Cancelar","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true},
+      "ar": {"text":"إلغاء","sourceRevision":"4080527761784af6df0fa991334e1aa81fee21a2a33afed0065303827b942023","reviewed":true}
     }
   },
   "categories": {
@@ -327,7 +348,8 @@
       "tr": {"text":"Kategoriler","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true},
       "de": {"text":"Kategorien","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true},
       "es": {"text":"Categorías","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true},
-      "pt": {"text":"Categorias","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true}
+      "pt": {"text":"Categorias","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true},
+      "ar": {"text":"الفئات","sourceRevision":"6e4ccd367a39a23420b02171938835f2b6d055d78b9422eababbeece913381c9","reviewed":true}
     }
   },
   "chrome": {
@@ -342,7 +364,8 @@
       "tr": {"text":"Site çerçevesi","sourceRevision":"8d19d9c89ba4e727101c724421ceebad5eabe93e80776ae7fed09cac3e927868","reviewed":true},
       "de": {"text":"Website-Erscheinungsbild","sourceRevision":"8d19d9c89ba4e727101c724421ceebad5eabe93e80776ae7fed09cac3e927868","reviewed":true},
       "es": {"text":"Interfaz del sitio","sourceRevision":"8d19d9c89ba4e727101c724421ceebad5eabe93e80776ae7fed09cac3e927868","reviewed":true},
-      "pt": {"text":"Estrutura do site","sourceRevision":"8d19d9c89ba4e727101c724421ceebad5eabe93e80776ae7fed09cac3e927868","reviewed":true}
+      "pt": {"text":"Estrutura do site","sourceRevision":"8d19d9c89ba4e727101c724421ceebad5eabe93e80776ae7fed09cac3e927868","reviewed":true},
+      "ar": {"text":"واجهة الموقع","sourceRevision":"8d19d9c89ba4e727101c724421ceebad5eabe93e80776ae7fed09cac3e927868","reviewed":true}
     }
   },
   "chromeHint": {
@@ -357,7 +380,8 @@
       "tr": {"text":"Marka, üst bilgi, kenar çubuğu, kaynaklar ve alt bilgi içeriğini yapılandırın.","sourceRevision":"b6060c430cb0d127c0921d3252ce90e9f01139580810a44763c3917ebfe3cec3","reviewed":true},
       "de": {"text":"Konfiguriere Marke, Kopfzeile, Seitenleiste, Ressourcenbereich und Fußzeile.","sourceRevision":"b6060c430cb0d127c0921d3252ce90e9f01139580810a44763c3917ebfe3cec3","reviewed":true},
       "es": {"text":"Configura la marca, el encabezado, la barra lateral, los recursos y el contenido del pie de página.","sourceRevision":"b6060c430cb0d127c0921d3252ce90e9f01139580810a44763c3917ebfe3cec3","reviewed":true},
-      "pt": {"text":"Configure marca, cabeçalho, barra lateral, recursos e conteúdo do rodapé.","sourceRevision":"b6060c430cb0d127c0921d3252ce90e9f01139580810a44763c3917ebfe3cec3","reviewed":true}
+      "pt": {"text":"Configure marca, cabeçalho, barra lateral, recursos e conteúdo do rodapé.","sourceRevision":"b6060c430cb0d127c0921d3252ce90e9f01139580810a44763c3917ebfe3cec3","reviewed":true},
+      "ar": {"text":"إعداد العلامة التجارية والترويسة والشريط الجانبي والموارد والتذييل.","sourceRevision":"b6060c430cb0d127c0921d3252ce90e9f01139580810a44763c3917ebfe3cec3","reviewed":true}
     }
   },
   "content": {
@@ -372,7 +396,8 @@
       "tr": {"text":"İçerik ve meta veriler","sourceRevision":"0ceb87dc257f54156b0ac36495fd968179176387c0f43d9b02a61b260807fc0b","reviewed":true},
       "de": {"text":"Inhalt und Metadaten","sourceRevision":"0ceb87dc257f54156b0ac36495fd968179176387c0f43d9b02a61b260807fc0b","reviewed":true},
       "es": {"text":"Contenido y metadatos","sourceRevision":"0ceb87dc257f54156b0ac36495fd968179176387c0f43d9b02a61b260807fc0b","reviewed":true},
-      "pt": {"text":"Conteúdo e metadados","sourceRevision":"0ceb87dc257f54156b0ac36495fd968179176387c0f43d9b02a61b260807fc0b","reviewed":true}
+      "pt": {"text":"Conteúdo e metadados","sourceRevision":"0ceb87dc257f54156b0ac36495fd968179176387c0f43d9b02a61b260807fc0b","reviewed":true},
+      "ar": {"text":"المحتوى والبيانات الوصفية","sourceRevision":"0ceb87dc257f54156b0ac36495fd968179176387c0f43d9b02a61b260807fc0b","reviewed":true}
     }
   },
   "currentFile": {
@@ -388,7 +413,8 @@
       "tr": {"text":"Geçerli şablonu indir","sourceRevision":"26d962941c2147fd3cbf6c8f58d3489a1d63179537d789d5291e7bf5663a2cf7","reviewed":true},
       "de": {"text":"Aktuelle Vorlage herunterladen","sourceRevision":"26d962941c2147fd3cbf6c8f58d3489a1d63179537d789d5291e7bf5663a2cf7","reviewed":true},
       "es": {"text":"Descargar plantilla actual","sourceRevision":"26d962941c2147fd3cbf6c8f58d3489a1d63179537d789d5291e7bf5663a2cf7","reviewed":true},
-      "pt": {"text":"Baixar modelo atual","sourceRevision":"26d962941c2147fd3cbf6c8f58d3489a1d63179537d789d5291e7bf5663a2cf7","reviewed":true}
+      "pt": {"text":"Baixar modelo atual","sourceRevision":"26d962941c2147fd3cbf6c8f58d3489a1d63179537d789d5291e7bf5663a2cf7","reviewed":true},
+      "ar": {"text":"تنزيل القالب الحالي","sourceRevision":"26d962941c2147fd3cbf6c8f58d3489a1d63179537d789d5291e7bf5663a2cf7","reviewed":true}
     }
   },
   "customAvatars": {
@@ -403,7 +429,8 @@
       "tr": {"text":"Özel avatarlar","sourceRevision":"57d6adb87aa5a09397c5d208234525f9f4f0a658fccef0562b22158b77ad7fbb","reviewed":true},
       "de": {"text":"Eigene Avatare","sourceRevision":"57d6adb87aa5a09397c5d208234525f9f4f0a658fccef0562b22158b77ad7fbb","reviewed":true},
       "es": {"text":"Avatares personalizados","sourceRevision":"57d6adb87aa5a09397c5d208234525f9f4f0a658fccef0562b22158b77ad7fbb","reviewed":true},
-      "pt": {"text":"Avatares personalizados","sourceRevision":"57d6adb87aa5a09397c5d208234525f9f4f0a658fccef0562b22158b77ad7fbb","reviewed":true}
+      "pt": {"text":"Avatares personalizados","sourceRevision":"57d6adb87aa5a09397c5d208234525f9f4f0a658fccef0562b22158b77ad7fbb","reviewed":true},
+      "ar": {"text":"الصور الرمزية المخصصة","sourceRevision":"57d6adb87aa5a09397c5d208234525f9f4f0a658fccef0562b22158b77ad7fbb","reviewed":true}
     }
   },
   "customFile": {
@@ -419,7 +446,8 @@
       "tr": {"text":"Özel şablon kullanılıyor","sourceRevision":"1205f6363ecb2db0d1f0ec0315922ab33f19fcdf1aa56864d06ff37caf82f003","reviewed":true},
       "de": {"text":"Eigene Vorlage wird verwendet","sourceRevision":"1205f6363ecb2db0d1f0ec0315922ab33f19fcdf1aa56864d06ff37caf82f003","reviewed":true},
       "es": {"text":"Usando plantilla personalizada","sourceRevision":"1205f6363ecb2db0d1f0ec0315922ab33f19fcdf1aa56864d06ff37caf82f003","reviewed":true},
-      "pt": {"text":"Usando modelo personalizado","sourceRevision":"1205f6363ecb2db0d1f0ec0315922ab33f19fcdf1aa56864d06ff37caf82f003","reviewed":true}
+      "pt": {"text":"Usando modelo personalizado","sourceRevision":"1205f6363ecb2db0d1f0ec0315922ab33f19fcdf1aa56864d06ff37caf82f003","reviewed":true},
+      "ar": {"text":"يُستخدم قالب مخصص","sourceRevision":"1205f6363ecb2db0d1f0ec0315922ab33f19fcdf1aa56864d06ff37caf82f003","reviewed":true}
     }
   },
   "defaultFile": {
@@ -435,7 +463,8 @@
       "tr": {"text":"Varsayılan şablon kullanılıyor","sourceRevision":"cae70088d3c8d19857afc92c0c2cbb52632f959a8431f154244a47ca5d0086ee","reviewed":true},
       "de": {"text":"Standardvorlage wird verwendet","sourceRevision":"cae70088d3c8d19857afc92c0c2cbb52632f959a8431f154244a47ca5d0086ee","reviewed":true},
       "es": {"text":"Usando plantilla predeterminada","sourceRevision":"cae70088d3c8d19857afc92c0c2cbb52632f959a8431f154244a47ca5d0086ee","reviewed":true},
-      "pt": {"text":"Usando modelo padrão","sourceRevision":"cae70088d3c8d19857afc92c0c2cbb52632f959a8431f154244a47ca5d0086ee","reviewed":true}
+      "pt": {"text":"Usando modelo padrão","sourceRevision":"cae70088d3c8d19857afc92c0c2cbb52632f959a8431f154244a47ca5d0086ee","reviewed":true},
+      "ar": {"text":"يُستخدم القالب الافتراضي","sourceRevision":"cae70088d3c8d19857afc92c0c2cbb52632f959a8431f154244a47ca5d0086ee","reviewed":true}
     }
   },
   "defaultLocale": {
@@ -450,7 +479,8 @@
       "tr": {"text":"Varsayılan site dili","sourceRevision":"f4b71b52a151f4fdc01cdeeba6a94069a1ab8c619b9b9561e4c3dc7d1835a364","reviewed":true},
       "de": {"text":"Standardsprache der Website","sourceRevision":"f4b71b52a151f4fdc01cdeeba6a94069a1ab8c619b9b9561e4c3dc7d1835a364","reviewed":true},
       "es": {"text":"Idioma predeterminado del sitio","sourceRevision":"f4b71b52a151f4fdc01cdeeba6a94069a1ab8c619b9b9561e4c3dc7d1835a364","reviewed":true},
-      "pt": {"text":"Idioma padrão do site","sourceRevision":"f4b71b52a151f4fdc01cdeeba6a94069a1ab8c619b9b9561e4c3dc7d1835a364","reviewed":true}
+      "pt": {"text":"Idioma padrão do site","sourceRevision":"f4b71b52a151f4fdc01cdeeba6a94069a1ab8c619b9b9561e4c3dc7d1835a364","reviewed":true},
+      "ar": {"text":"لغة الموقع الافتراضية","sourceRevision":"f4b71b52a151f4fdc01cdeeba6a94069a1ab8c619b9b9561e4c3dc7d1835a364","reviewed":true}
     }
   },
   "defaultMenuIcon": {
@@ -465,7 +495,8 @@
       "tr": {"text":"Varsayılan simge","sourceRevision":"c551dea37ee6b9994728623ce3d9e1b0ad60e04104f0f4ead9f8e044842d5fe7","reviewed":true},
       "de": {"text":"Standardsymbol","sourceRevision":"c551dea37ee6b9994728623ce3d9e1b0ad60e04104f0f4ead9f8e044842d5fe7","reviewed":true},
       "es": {"text":"Icono predeterminado","sourceRevision":"c551dea37ee6b9994728623ce3d9e1b0ad60e04104f0f4ead9f8e044842d5fe7","reviewed":true},
-      "pt": {"text":"Ícone padrão","sourceRevision":"c551dea37ee6b9994728623ce3d9e1b0ad60e04104f0f4ead9f8e044842d5fe7","reviewed":true}
+      "pt": {"text":"Ícone padrão","sourceRevision":"c551dea37ee6b9994728623ce3d9e1b0ad60e04104f0f4ead9f8e044842d5fe7","reviewed":true},
+      "ar": {"text":"الأيقونة الافتراضية","sourceRevision":"c551dea37ee6b9994728623ce3d9e1b0ad60e04104f0f4ead9f8e044842d5fe7","reviewed":true}
     }
   },
   "delete": {
@@ -480,7 +511,8 @@
       "tr": {"text":"Sil","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "de": {"text":"Löschen","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
       "es": {"text":"Eliminar","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
-      "pt": {"text":"Excluir","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true}
+      "pt": {"text":"Excluir","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true},
+      "ar": {"text":"حذف","sourceRevision":"4135f358a6b5b7bac119125a0e40c4bcdbcadff7af25064bf75752b4871626f4","reviewed":true}
     }
   },
   "description": {
@@ -495,7 +527,8 @@
       "tr": {"text":"Site açıklaması","sourceRevision":"84392b97777e5eed4be6c46872343e0bfaa95656ea8bf09d6b0e56d8cb0d535d","reviewed":true},
       "de": {"text":"Website-Beschreibung","sourceRevision":"84392b97777e5eed4be6c46872343e0bfaa95656ea8bf09d6b0e56d8cb0d535d","reviewed":true},
       "es": {"text":"Descripción del sitio","sourceRevision":"84392b97777e5eed4be6c46872343e0bfaa95656ea8bf09d6b0e56d8cb0d535d","reviewed":true},
-      "pt": {"text":"Descrição do site","sourceRevision":"84392b97777e5eed4be6c46872343e0bfaa95656ea8bf09d6b0e56d8cb0d535d","reviewed":true}
+      "pt": {"text":"Descrição do site","sourceRevision":"84392b97777e5eed4be6c46872343e0bfaa95656ea8bf09d6b0e56d8cb0d535d","reviewed":true},
+      "ar": {"text":"وصف الموقع","sourceRevision":"84392b97777e5eed4be6c46872343e0bfaa95656ea8bf09d6b0e56d8cb0d535d","reviewed":true}
     }
   },
   "disableAll": {
@@ -510,7 +543,8 @@
       "tr": {"text":"Tümünü devre dışı bırak","sourceRevision":"758b422cb1763236a6ef0ec291c2fdbb5e7aa7f7731daaae777adcf80df84fc0","reviewed":true},
       "de": {"text":"Alle deaktivieren","sourceRevision":"758b422cb1763236a6ef0ec291c2fdbb5e7aa7f7731daaae777adcf80df84fc0","reviewed":true},
       "es": {"text":"Desactivar todo","sourceRevision":"758b422cb1763236a6ef0ec291c2fdbb5e7aa7f7731daaae777adcf80df84fc0","reviewed":true},
-      "pt": {"text":"Desativar todos","sourceRevision":"758b422cb1763236a6ef0ec291c2fdbb5e7aa7f7731daaae777adcf80df84fc0","reviewed":true}
+      "pt": {"text":"Desativar todos","sourceRevision":"758b422cb1763236a6ef0ec291c2fdbb5e7aa7f7731daaae777adcf80df84fc0","reviewed":true},
+      "ar": {"text":"تعطيل الكل","sourceRevision":"758b422cb1763236a6ef0ec291c2fdbb5e7aa7f7731daaae777adcf80df84fc0","reviewed":true}
     }
   },
   "drafts": {
@@ -525,7 +559,8 @@
       "tr": {"text":"Taslaklar","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
       "de": {"text":"Entwürfe","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
       "es": {"text":"Borradores","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
-      "pt": {"text":"Rascunhos","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true}
+      "pt": {"text":"Rascunhos","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
+      "ar": {"text":"المسودات","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true}
     }
   },
   "edit": {
@@ -540,7 +575,8 @@
       "tr": {"text":"Düzenle","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "de": {"text":"Bearbeiten","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
       "es": {"text":"Editar","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
-      "pt": {"text":"Editar","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true}
+      "pt": {"text":"Editar","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true},
+      "ar": {"text":"تعديل","sourceRevision":"06fb1d5834458baf4aa7cd140bb1df3e8953f207ceb60fb8bbe6292dbbbb1bb6","reviewed":true}
     }
   },
   "email": {
@@ -555,7 +591,8 @@
       "tr": {"text":"İletişim e-postası","sourceRevision":"d62e688fed579b3b9aea1c106fbfd2f7bb3d4bc7df29a15f7dbe305873493318","reviewed":true},
       "de": {"text":"Kontakt-E-Mail","sourceRevision":"d62e688fed579b3b9aea1c106fbfd2f7bb3d4bc7df29a15f7dbe305873493318","reviewed":true},
       "es": {"text":"Correo de contacto","sourceRevision":"d62e688fed579b3b9aea1c106fbfd2f7bb3d4bc7df29a15f7dbe305873493318","reviewed":true},
-      "pt": {"text":"E-mail de contato","sourceRevision":"d62e688fed579b3b9aea1c106fbfd2f7bb3d4bc7df29a15f7dbe305873493318","reviewed":true}
+      "pt": {"text":"E-mail de contato","sourceRevision":"d62e688fed579b3b9aea1c106fbfd2f7bb3d4bc7df29a15f7dbe305873493318","reviewed":true},
+      "ar": {"text":"البريد الإلكتروني للتواصل","sourceRevision":"d62e688fed579b3b9aea1c106fbfd2f7bb3d4bc7df29a15f7dbe305873493318","reviewed":true}
     }
   },
   "enableAll": {
@@ -570,7 +607,8 @@
       "tr": {"text":"Tümünü etkinleştir","sourceRevision":"89369b3d13d9fc0fd8ea03a9d0e1bf03549f64fd404d5acb4b7676aa7ee24f18","reviewed":true},
       "de": {"text":"Alle aktivieren","sourceRevision":"89369b3d13d9fc0fd8ea03a9d0e1bf03549f64fd404d5acb4b7676aa7ee24f18","reviewed":true},
       "es": {"text":"Activar todo","sourceRevision":"89369b3d13d9fc0fd8ea03a9d0e1bf03549f64fd404d5acb4b7676aa7ee24f18","reviewed":true},
-      "pt": {"text":"Ativar todos","sourceRevision":"89369b3d13d9fc0fd8ea03a9d0e1bf03549f64fd404d5acb4b7676aa7ee24f18","reviewed":true}
+      "pt": {"text":"Ativar todos","sourceRevision":"89369b3d13d9fc0fd8ea03a9d0e1bf03549f64fd404d5acb4b7676aa7ee24f18","reviewed":true},
+      "ar": {"text":"تفعيل الكل","sourceRevision":"89369b3d13d9fc0fd8ea03a9d0e1bf03549f64fd404d5acb4b7676aa7ee24f18","reviewed":true}
     }
   },
   "enabled": {
@@ -585,7 +623,8 @@
       "tr": {"text":"Etkin","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "de": {"text":"Aktiviert","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
       "es": {"text":"Activado","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
-      "pt": {"text":"Ativado","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true}
+      "pt": {"text":"Ativado","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true},
+      "ar": {"text":"مفعّل","sourceRevision":"14c797d422529af47e0a76e21268a5c1f52c9c0278db27ec6ba076366945c1fb","reviewed":true}
     }
   },
   "external": {
@@ -600,7 +639,8 @@
       "tr": {"text":"Özel HTML","sourceRevision":"9b8cb9b525de318bda834f716fe7248bfd8f81ab8beea08da029bb36f7758da0","reviewed":true},
       "de": {"text":"Benutzerdefiniertes HTML","sourceRevision":"9b8cb9b525de318bda834f716fe7248bfd8f81ab8beea08da029bb36f7758da0","reviewed":true},
       "es": {"text":"HTML personalizado","sourceRevision":"9b8cb9b525de318bda834f716fe7248bfd8f81ab8beea08da029bb36f7758da0","reviewed":true},
-      "pt": {"text":"HTML personalizado","sourceRevision":"9b8cb9b525de318bda834f716fe7248bfd8f81ab8beea08da029bb36f7758da0","reviewed":true}
+      "pt": {"text":"HTML personalizado","sourceRevision":"9b8cb9b525de318bda834f716fe7248bfd8f81ab8beea08da029bb36f7758da0","reviewed":true},
+      "ar": {"text":"HTML مخصص","sourceRevision":"9b8cb9b525de318bda834f716fe7248bfd8f81ab8beea08da029bb36f7758da0","reviewed":true}
     }
   },
   "footer": {
@@ -615,7 +655,8 @@
       "tr": {"text":"Alt bilgi","sourceRevision":"4f55ed33ec27ded1bdfaab6dd0216b7ef5c1879fc231c351ec276ee40cb7cc39","reviewed":true},
       "de": {"text":"Fußzeile","sourceRevision":"4f55ed33ec27ded1bdfaab6dd0216b7ef5c1879fc231c351ec276ee40cb7cc39","reviewed":true},
       "es": {"text":"Pie de página","sourceRevision":"4f55ed33ec27ded1bdfaab6dd0216b7ef5c1879fc231c351ec276ee40cb7cc39","reviewed":true},
-      "pt": {"text":"Rodapé","sourceRevision":"4f55ed33ec27ded1bdfaab6dd0216b7ef5c1879fc231c351ec276ee40cb7cc39","reviewed":true}
+      "pt": {"text":"Rodapé","sourceRevision":"4f55ed33ec27ded1bdfaab6dd0216b7ef5c1879fc231c351ec276ee40cb7cc39","reviewed":true},
+      "ar": {"text":"التذييل","sourceRevision":"4f55ed33ec27ded1bdfaab6dd0216b7ef5c1879fc231c351ec276ee40cb7cc39","reviewed":true}
     }
   },
   "group": {
@@ -630,7 +671,8 @@
       "tr": {"text":"Grup","sourceRevision":"e7791f3083f1ebd17785177664216ffb8efd522914b19f1d0b7a242d132c2554","reviewed":true},
       "de": {"text":"Gruppe","sourceRevision":"e7791f3083f1ebd17785177664216ffb8efd522914b19f1d0b7a242d132c2554","reviewed":true},
       "es": {"text":"Grupo","sourceRevision":"e7791f3083f1ebd17785177664216ffb8efd522914b19f1d0b7a242d132c2554","reviewed":true},
-      "pt": {"text":"Grupo","sourceRevision":"e7791f3083f1ebd17785177664216ffb8efd522914b19f1d0b7a242d132c2554","reviewed":true}
+      "pt": {"text":"Grupo","sourceRevision":"e7791f3083f1ebd17785177664216ffb8efd522914b19f1d0b7a242d132c2554","reviewed":true},
+      "ar": {"text":"المجموعة","sourceRevision":"e7791f3083f1ebd17785177664216ffb8efd522914b19f1d0b7a242d132c2554","reviewed":true}
     }
   },
   "header": {
@@ -645,7 +687,8 @@
       "tr": {"text":"Üst bağlantılar","sourceRevision":"2e3f78d6c805e4151cea70d625819f4729be211426688c4d2761e03c9bb8de92","reviewed":true},
       "de": {"text":"Kopfzeilen-Links","sourceRevision":"2e3f78d6c805e4151cea70d625819f4729be211426688c4d2761e03c9bb8de92","reviewed":true},
       "es": {"text":"Enlaces del encabezado","sourceRevision":"2e3f78d6c805e4151cea70d625819f4729be211426688c4d2761e03c9bb8de92","reviewed":true},
-      "pt": {"text":"Links do cabeçalho","sourceRevision":"2e3f78d6c805e4151cea70d625819f4729be211426688c4d2761e03c9bb8de92","reviewed":true}
+      "pt": {"text":"Links do cabeçalho","sourceRevision":"2e3f78d6c805e4151cea70d625819f4729be211426688c4d2761e03c9bb8de92","reviewed":true},
+      "ar": {"text":"روابط الترويسة","sourceRevision":"2e3f78d6c805e4151cea70d625819f4729be211426688c4d2761e03c9bb8de92","reviewed":true}
     }
   },
   "hot": {
@@ -660,7 +703,8 @@
       "tr": {"text":"Popüler","sourceRevision":"3cad43213bfa16d20b243814d4bd8b46a9ca36cc751bb7fd320d76a3bd5a995b","reviewed":true},
       "de": {"text":"Angesagt","sourceRevision":"3cad43213bfa16d20b243814d4bd8b46a9ca36cc751bb7fd320d76a3bd5a995b","reviewed":true},
       "es": {"text":"Tendencia","sourceRevision":"3cad43213bfa16d20b243814d4bd8b46a9ca36cc751bb7fd320d76a3bd5a995b","reviewed":true},
-      "pt": {"text":"Em alta","sourceRevision":"3cad43213bfa16d20b243814d4bd8b46a9ca36cc751bb7fd320d76a3bd5a995b","reviewed":true}
+      "pt": {"text":"Em alta","sourceRevision":"3cad43213bfa16d20b243814d4bd8b46a9ca36cc751bb7fd320d76a3bd5a995b","reviewed":true},
+      "ar": {"text":"رائج","sourceRevision":"3cad43213bfa16d20b243814d4bd8b46a9ca36cc751bb7fd320d76a3bd5a995b","reviewed":true}
     }
   },
   "i18nLabel": {
@@ -675,7 +719,8 @@
       "tr": {"text":"i18n anahtarı","sourceRevision":"b95920448a9f51b74e9b742b3d9008cb09388bdeb2473de7413db4b43d273a49","reviewed":true},
       "de": {"text":"i18n-Schlüssel","sourceRevision":"b95920448a9f51b74e9b742b3d9008cb09388bdeb2473de7413db4b43d273a49","reviewed":true},
       "es": {"text":"Clave i18n","sourceRevision":"b95920448a9f51b74e9b742b3d9008cb09388bdeb2473de7413db4b43d273a49","reviewed":true},
-      "pt": {"text":"Chave i18n","sourceRevision":"b95920448a9f51b74e9b742b3d9008cb09388bdeb2473de7413db4b43d273a49","reviewed":true}
+      "pt": {"text":"Chave i18n","sourceRevision":"b95920448a9f51b74e9b742b3d9008cb09388bdeb2473de7413db4b43d273a49","reviewed":true},
+      "ar": {"text":"مفتاح i18n","sourceRevision":"b95920448a9f51b74e9b742b3d9008cb09388bdeb2473de7413db4b43d273a49","reviewed":true}
     }
   },
   "keywords": {
@@ -690,7 +735,8 @@
       "tr": {"text":"Anahtar kelimeler","sourceRevision":"602eeaee8f32720370065b8dd265f7bcde95a1993c0fab8a834eee222273f45a","reviewed":true},
       "de": {"text":"Schlüsselwörter","sourceRevision":"602eeaee8f32720370065b8dd265f7bcde95a1993c0fab8a834eee222273f45a","reviewed":true},
       "es": {"text":"Palabras clave","sourceRevision":"602eeaee8f32720370065b8dd265f7bcde95a1993c0fab8a834eee222273f45a","reviewed":true},
-      "pt": {"text":"Palavras-chave","sourceRevision":"602eeaee8f32720370065b8dd265f7bcde95a1993c0fab8a834eee222273f45a","reviewed":true}
+      "pt": {"text":"Palavras-chave","sourceRevision":"602eeaee8f32720370065b8dd265f7bcde95a1993c0fab8a834eee222273f45a","reviewed":true},
+      "ar": {"text":"الكلمات المفتاحية","sourceRevision":"602eeaee8f32720370065b8dd265f7bcde95a1993c0fab8a834eee222273f45a","reviewed":true}
     }
   },
   "label": {
@@ -705,7 +751,8 @@
       "tr": {"text":"Etiket","sourceRevision":"5077a45534f909fcb5a2af2bf0b2367ffee856a4ef4d23fc7e393830af91a4ee","reviewed":true},
       "de": {"text":"Name","sourceRevision":"5077a45534f909fcb5a2af2bf0b2367ffee856a4ef4d23fc7e393830af91a4ee","reviewed":true},
       "es": {"text":"Etiqueta","sourceRevision":"5077a45534f909fcb5a2af2bf0b2367ffee856a4ef4d23fc7e393830af91a4ee","reviewed":true},
-      "pt": {"text":"Rótulo","sourceRevision":"5077a45534f909fcb5a2af2bf0b2367ffee856a4ef4d23fc7e393830af91a4ee","reviewed":true}
+      "pt": {"text":"Rótulo","sourceRevision":"5077a45534f909fcb5a2af2bf0b2367ffee856a4ef4d23fc7e393830af91a4ee","reviewed":true},
+      "ar": {"text":"التسمية","sourceRevision":"5077a45534f909fcb5a2af2bf0b2367ffee856a4ef4d23fc7e393830af91a4ee","reviewed":true}
     }
   },
   "link": {
@@ -720,7 +767,8 @@
       "tr": {"text":"Bağlantı","sourceRevision":"d27708509dd76b2f3fe89d69be0e48693c6bffa928b5508cf1400cf4058797a6","reviewed":true},
       "de": {"text":"Link","sourceRevision":"d27708509dd76b2f3fe89d69be0e48693c6bffa928b5508cf1400cf4058797a6","reviewed":true},
       "es": {"text":"Enlace","sourceRevision":"d27708509dd76b2f3fe89d69be0e48693c6bffa928b5508cf1400cf4058797a6","reviewed":true},
-      "pt": {"text":"Link","sourceRevision":"d27708509dd76b2f3fe89d69be0e48693c6bffa928b5508cf1400cf4058797a6","reviewed":true}
+      "pt": {"text":"Link","sourceRevision":"d27708509dd76b2f3fe89d69be0e48693c6bffa928b5508cf1400cf4058797a6","reviewed":true},
+      "ar": {"text":"الرابط","sourceRevision":"d27708509dd76b2f3fe89d69be0e48693c6bffa928b5508cf1400cf4058797a6","reviewed":true}
     }
   },
   "links": {
@@ -735,7 +783,8 @@
       "tr": {"text":"Bağlantılar","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true},
       "de": {"text":"Links","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true},
       "es": {"text":"Enlaces","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true},
-      "pt": {"text":"Links","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true}
+      "pt": {"text":"Links","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true},
+      "ar": {"text":"الروابط","sourceRevision":"4e3ddf8192fbcc92277eca13ca647c3c585e5828505a7ac7224cf92f3fe013cc","reviewed":true}
     }
   },
   "loadFailed": {
@@ -750,7 +799,8 @@
       "tr": {"text":"Ayarlar yüklenemedi","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
       "de": {"text":"Einstellungen konnten nicht geladen werden","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
       "es": {"text":"Error al cargar la configuración","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
-      "pt": {"text":"Falha ao carregar as configurações","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true}
+      "pt": {"text":"Falha ao carregar as configurações","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true},
+      "ar": {"text":"تعذر تحميل الإعدادات","sourceRevision":"ab287d561a9abdee4c1d1e411c69f5645ddd5b999e6867d6fdcf5a3e46e4523e","reviewed":true}
     }
   },
   "loading": {
@@ -765,7 +815,8 @@
       "tr": {"text":"Yükleniyor…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "de": {"text":"Wird geladen…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
       "es": {"text":"Cargando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
-      "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
+      "pt": {"text":"Carregando…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true},
+      "ar": {"text":"جارٍ التحميل…","sourceRevision":"e784e7e76a620b90b5c94599bcc86009b451a37cde1a077a0faa59348f9e3c9c","reviewed":true}
     }
   },
   "logo": {
@@ -780,7 +831,8 @@
       "tr": {"text":"Site logosu","sourceRevision":"41bd445ae57040352aa5282c741b46421d756f4975893ae93951ded74e41bcd8","reviewed":true},
       "de": {"text":"Website-Logo","sourceRevision":"41bd445ae57040352aa5282c741b46421d756f4975893ae93951ded74e41bcd8","reviewed":true},
       "es": {"text":"Logotipo del sitio","sourceRevision":"41bd445ae57040352aa5282c741b46421d756f4975893ae93951ded74e41bcd8","reviewed":true},
-      "pt": {"text":"Logotipo do site","sourceRevision":"41bd445ae57040352aa5282c741b46421d756f4975893ae93951ded74e41bcd8","reviewed":true}
+      "pt": {"text":"Logotipo do site","sourceRevision":"41bd445ae57040352aa5282c741b46421d756f4975893ae93951ded74e41bcd8","reviewed":true},
+      "ar": {"text":"شعار الموقع","sourceRevision":"41bd445ae57040352aa5282c741b46421d756f4975893ae93951ded74e41bcd8","reviewed":true}
     }
   },
   "mainMenu": {
@@ -795,7 +847,8 @@
       "tr": {"text":"Ana menü","sourceRevision":"73ba035023b3b5b1ede6c012c42f038ad74deeac5be3800b6ebf2c3c60a4dcc1","reviewed":true},
       "de": {"text":"Hauptmenü","sourceRevision":"73ba035023b3b5b1ede6c012c42f038ad74deeac5be3800b6ebf2c3c60a4dcc1","reviewed":true},
       "es": {"text":"Menú principal","sourceRevision":"73ba035023b3b5b1ede6c012c42f038ad74deeac5be3800b6ebf2c3c60a4dcc1","reviewed":true},
-      "pt": {"text":"Menu principal","sourceRevision":"73ba035023b3b5b1ede6c012c42f038ad74deeac5be3800b6ebf2c3c60a4dcc1","reviewed":true}
+      "pt": {"text":"Menu principal","sourceRevision":"73ba035023b3b5b1ede6c012c42f038ad74deeac5be3800b6ebf2c3c60a4dcc1","reviewed":true},
+      "ar": {"text":"القائمة الرئيسية","sourceRevision":"73ba035023b3b5b1ede6c012c42f038ad74deeac5be3800b6ebf2c3c60a4dcc1","reviewed":true}
     }
   },
   "manageAvatars": {
@@ -810,7 +863,8 @@
       "tr": {"text":"Avatarları yönet","sourceRevision":"1d2a4fb67cbafe8cd47e277fde8dbf63d447be9f40a04de4b0b7de2de8d9707e","reviewed":true},
       "de": {"text":"Avatare verwalten","sourceRevision":"1d2a4fb67cbafe8cd47e277fde8dbf63d447be9f40a04de4b0b7de2de8d9707e","reviewed":true},
       "es": {"text":"Gestionar avatares","sourceRevision":"1d2a4fb67cbafe8cd47e277fde8dbf63d447be9f40a04de4b0b7de2de8d9707e","reviewed":true},
-      "pt": {"text":"Gerenciar avatares","sourceRevision":"1d2a4fb67cbafe8cd47e277fde8dbf63d447be9f40a04de4b0b7de2de8d9707e","reviewed":true}
+      "pt": {"text":"Gerenciar avatares","sourceRevision":"1d2a4fb67cbafe8cd47e277fde8dbf63d447be9f40a04de4b0b7de2de8d9707e","reviewed":true},
+      "ar": {"text":"إدارة الصور الرمزية","sourceRevision":"1d2a4fb67cbafe8cd47e277fde8dbf63d447be9f40a04de4b0b7de2de8d9707e","reviewed":true}
     }
   },
   "maxConcurrentEventPolls": {
@@ -826,7 +880,8 @@
       "tr": {"text":"Örnek başına en fazla eşzamanlı olay uzun sorgusu","sourceRevision":"761429fb8f56a9b98491fb19ff45f7387de0a2ea44865548935bb6fda082d9ff","reviewed":true},
       "de": {"text":"Maximale parallele Ereignis-Long-Polls pro Instanz","sourceRevision":"761429fb8f56a9b98491fb19ff45f7387de0a2ea44865548935bb6fda082d9ff","reviewed":true},
       "es": {"text":"Máximo de sondeos largos de eventos simultáneos por instancia","sourceRevision":"761429fb8f56a9b98491fb19ff45f7387de0a2ea44865548935bb6fda082d9ff","reviewed":true},
-      "pt": {"text":"Máximo de long polls de eventos simultâneos por instância","sourceRevision":"761429fb8f56a9b98491fb19ff45f7387de0a2ea44865548935bb6fda082d9ff","reviewed":true}
+      "pt": {"text":"Máximo de long polls de eventos simultâneos por instância","sourceRevision":"761429fb8f56a9b98491fb19ff45f7387de0a2ea44865548935bb6fda082d9ff","reviewed":true},
+      "ar": {"text":"الحد الأقصى لطلبات الاستطلاع الطويل المتزامنة للأحداث لكل نسخة","sourceRevision":"761429fb8f56a9b98491fb19ff45f7387de0a2ea44865548935bb6fda082d9ff","reviewed":true}
     }
   },
   "members": {
@@ -841,7 +896,8 @@
       "tr": {"text":"Üyeler","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
       "de": {"text":"Mitglieder","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
       "es": {"text":"Miembros","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
-      "pt": {"text":"Membros","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true}
+      "pt": {"text":"Membros","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true},
+      "ar": {"text":"الأعضاء","sourceRevision":"e5d59c5ab15e9da8a8fb37c3614cd140b8134502ef6ecb3e7be0590ca965c0dc","reviewed":true}
     }
   },
   "menuIcon": {
@@ -856,7 +912,8 @@
       "tr": {"text":"Simge","sourceRevision":"a490405e25c78c7dc931864503d90384635d1c1e9c207a546b69ca070a7699e7","reviewed":true},
       "de": {"text":"Symbol","sourceRevision":"a490405e25c78c7dc931864503d90384635d1c1e9c207a546b69ca070a7699e7","reviewed":true},
       "es": {"text":"Icono","sourceRevision":"a490405e25c78c7dc931864503d90384635d1c1e9c207a546b69ca070a7699e7","reviewed":true},
-      "pt": {"text":"Ícone","sourceRevision":"a490405e25c78c7dc931864503d90384635d1c1e9c207a546b69ca070a7699e7","reviewed":true}
+      "pt": {"text":"Ícone","sourceRevision":"a490405e25c78c7dc931864503d90384635d1c1e9c207a546b69ca070a7699e7","reviewed":true},
+      "ar": {"text":"الأيقونة","sourceRevision":"a490405e25c78c7dc931864503d90384635d1c1e9c207a546b69ca070a7699e7","reviewed":true}
     }
   },
   "messages": {
@@ -871,7 +928,8 @@
       "tr": {"text":"Mesajlar","sourceRevision":"1f03537881641a291d042bbe45c0c0cac7551fa4cd2182ee83e8d7575a211432","reviewed":true},
       "de": {"text":"Nachrichten","sourceRevision":"1f03537881641a291d042bbe45c0c0cac7551fa4cd2182ee83e8d7575a211432","reviewed":true},
       "es": {"text":"Mensajes","sourceRevision":"1f03537881641a291d042bbe45c0c0cac7551fa4cd2182ee83e8d7575a211432","reviewed":true},
-      "pt": {"text":"Mensagens","sourceRevision":"1f03537881641a291d042bbe45c0c0cac7551fa4cd2182ee83e8d7575a211432","reviewed":true}
+      "pt": {"text":"Mensagens","sourceRevision":"1f03537881641a291d042bbe45c0c0cac7551fa4cd2182ee83e8d7575a211432","reviewed":true},
+      "ar": {"text":"الرسائل","sourceRevision":"1f03537881641a291d042bbe45c0c0cac7551fa4cd2182ee83e8d7575a211432","reviewed":true}
     }
   },
   "moderation": {
@@ -886,7 +944,8 @@
       "tr": {"text":"Moderasyon","sourceRevision":"0ff16c4cd444517218feaf34042aa187dd6367d166609cab9973413e73e04ce5","reviewed":true},
       "de": {"text":"Moderation","sourceRevision":"0ff16c4cd444517218feaf34042aa187dd6367d166609cab9973413e73e04ce5","reviewed":true},
       "es": {"text":"Moderación","sourceRevision":"0ff16c4cd444517218feaf34042aa187dd6367d166609cab9973413e73e04ce5","reviewed":true},
-      "pt": {"text":"Moderação","sourceRevision":"0ff16c4cd444517218feaf34042aa187dd6367d166609cab9973413e73e04ce5","reviewed":true}
+      "pt": {"text":"Moderação","sourceRevision":"0ff16c4cd444517218feaf34042aa187dd6367d166609cab9973413e73e04ce5","reviewed":true},
+      "ar": {"text":"الإشراف","sourceRevision":"0ff16c4cd444517218feaf34042aa187dd6367d166609cab9973413e73e04ce5","reviewed":true}
     }
   },
   "more": {
@@ -901,7 +960,8 @@
       "tr": {"text":"Daha fazla","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
       "de": {"text":"Mehr","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
       "es": {"text":"Más","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
-      "pt": {"text":"Mais","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true}
+      "pt": {"text":"Mais","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true},
+      "ar": {"text":"المزيد","sourceRevision":"628854dce9fb504ec61daaa4ea053338c9c722828a1b63dc0d20a057a48276db","reviewed":true}
     }
   },
   "name": {
@@ -916,7 +976,8 @@
       "tr": {"text":"Site adı","sourceRevision":"98666249033f7c29e834235d9239c6cf019297faa1cf6a955759170bfdad5eb3","reviewed":true},
       "de": {"text":"Website-Name","sourceRevision":"98666249033f7c29e834235d9239c6cf019297faa1cf6a955759170bfdad5eb3","reviewed":true},
       "es": {"text":"Nombre del sitio","sourceRevision":"98666249033f7c29e834235d9239c6cf019297faa1cf6a955759170bfdad5eb3","reviewed":true},
-      "pt": {"text":"Nome do site","sourceRevision":"98666249033f7c29e834235d9239c6cf019297faa1cf6a955759170bfdad5eb3","reviewed":true}
+      "pt": {"text":"Nome do site","sourceRevision":"98666249033f7c29e834235d9239c6cf019297faa1cf6a955759170bfdad5eb3","reviewed":true},
+      "ar": {"text":"اسم الموقع","sourceRevision":"98666249033f7c29e834235d9239c6cf019297faa1cf6a955759170bfdad5eb3","reviewed":true}
     }
   },
   "nextIconPage": {
@@ -931,7 +992,8 @@
       "tr": {"text":"Sonraki simge sayfası","sourceRevision":"957722ccd9c7d1a0443838a1ec9e5717e5f36d2cfde9192370e84cabb5c324eb","reviewed":true},
       "de": {"text":"Nächste Symbolseite","sourceRevision":"957722ccd9c7d1a0443838a1ec9e5717e5f36d2cfde9192370e84cabb5c324eb","reviewed":true},
       "es": {"text":"Página de iconos siguiente","sourceRevision":"957722ccd9c7d1a0443838a1ec9e5717e5f36d2cfde9192370e84cabb5c324eb","reviewed":true},
-      "pt": {"text":"Próxima página de ícones","sourceRevision":"957722ccd9c7d1a0443838a1ec9e5717e5f36d2cfde9192370e84cabb5c324eb","reviewed":true}
+      "pt": {"text":"Próxima página de ícones","sourceRevision":"957722ccd9c7d1a0443838a1ec9e5717e5f36d2cfde9192370e84cabb5c324eb","reviewed":true},
+      "ar": {"text":"صفحة الأيقونات التالية","sourceRevision":"957722ccd9c7d1a0443838a1ec9e5717e5f36d2cfde9192370e84cabb5c324eb","reviewed":true}
     }
   },
   "noMenuIcons": {
@@ -946,7 +1008,8 @@
       "tr": {"text":"Eşleşen simge yok","sourceRevision":"43bf0be6f7235779fc57c10c9eb9c0b51bcbeeeace57f84da387f37eeadf9114","reviewed":true},
       "de": {"text":"Keine passenden Symbole","sourceRevision":"43bf0be6f7235779fc57c10c9eb9c0b51bcbeeeace57f84da387f37eeadf9114","reviewed":true},
       "es": {"text":"No hay iconos coincidentes","sourceRevision":"43bf0be6f7235779fc57c10c9eb9c0b51bcbeeeace57f84da387f37eeadf9114","reviewed":true},
-      "pt": {"text":"Nenhum ícone correspondente","sourceRevision":"43bf0be6f7235779fc57c10c9eb9c0b51bcbeeeace57f84da387f37eeadf9114","reviewed":true}
+      "pt": {"text":"Nenhum ícone correspondente","sourceRevision":"43bf0be6f7235779fc57c10c9eb9c0b51bcbeeeace57f84da387f37eeadf9114","reviewed":true},
+      "ar": {"text":"لا توجد أيقونات مطابقة","sourceRevision":"43bf0be6f7235779fc57c10c9eb9c0b51bcbeeeace57f84da387f37eeadf9114","reviewed":true}
     }
   },
   "notifications": {
@@ -961,7 +1024,8 @@
       "tr": {"text":"Bildirimler","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
       "de": {"text":"Benachrichtigungen","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
       "es": {"text":"Notificaciones","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
-      "pt": {"text":"Notificações","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true}
+      "pt": {"text":"Notificações","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true},
+      "ar": {"text":"الإشعارات","sourceRevision":"6d22b47c08c53a0d0cfb120f37e41828828842b2f492690481edcd2909c4af1a","reviewed":true}
     }
   },
   "popular": {
@@ -976,7 +1040,8 @@
       "tr": {"text":"Popüler","sourceRevision":"073c57f014d2500409653f2c4070b751d809e7276d794f1cc12e378dddb01ff4","reviewed":true},
       "de": {"text":"Beliebt","sourceRevision":"073c57f014d2500409653f2c4070b751d809e7276d794f1cc12e378dddb01ff4","reviewed":true},
       "es": {"text":"Popular","sourceRevision":"073c57f014d2500409653f2c4070b751d809e7276d794f1cc12e378dddb01ff4","reviewed":true},
-      "pt": {"text":"Populares","sourceRevision":"073c57f014d2500409653f2c4070b751d809e7276d794f1cc12e378dddb01ff4","reviewed":true}
+      "pt": {"text":"Populares","sourceRevision":"073c57f014d2500409653f2c4070b751d809e7276d794f1cc12e378dddb01ff4","reviewed":true},
+      "ar": {"text":"الشائعة","sourceRevision":"073c57f014d2500409653f2c4070b751d809e7276d794f1cc12e378dddb01ff4","reviewed":true}
     }
   },
   "previousIconPage": {
@@ -991,7 +1056,8 @@
       "tr": {"text":"Önceki simge sayfası","sourceRevision":"f77529a13b45586392c9d1444105c3696805ea0b03d957de14049f81d86a6fa4","reviewed":true},
       "de": {"text":"Vorherige Symbolseite","sourceRevision":"f77529a13b45586392c9d1444105c3696805ea0b03d957de14049f81d86a6fa4","reviewed":true},
       "es": {"text":"Página de iconos anterior","sourceRevision":"f77529a13b45586392c9d1444105c3696805ea0b03d957de14049f81d86a6fa4","reviewed":true},
-      "pt": {"text":"Página anterior de ícones","sourceRevision":"f77529a13b45586392c9d1444105c3696805ea0b03d957de14049f81d86a6fa4","reviewed":true}
+      "pt": {"text":"Página anterior de ícones","sourceRevision":"f77529a13b45586392c9d1444105c3696805ea0b03d957de14049f81d86a6fa4","reviewed":true},
+      "ar": {"text":"صفحة الأيقونات السابقة","sourceRevision":"f77529a13b45586392c9d1444105c3696805ea0b03d957de14049f81d86a6fa4","reviewed":true}
     }
   },
   "primary": {
@@ -1006,7 +1072,8 @@
       "tr": {"text":"Birincil metin","sourceRevision":"d38277eebc456cb3c9a92a24fbca9b2ea9aa6ccc06db14c8d1db58e2a2cb1fda","reviewed":true},
       "de": {"text":"Primärtext","sourceRevision":"d38277eebc456cb3c9a92a24fbca9b2ea9aa6ccc06db14c8d1db58e2a2cb1fda","reviewed":true},
       "es": {"text":"Texto principal","sourceRevision":"d38277eebc456cb3c9a92a24fbca9b2ea9aa6ccc06db14c8d1db58e2a2cb1fda","reviewed":true},
-      "pt": {"text":"Texto principal","sourceRevision":"d38277eebc456cb3c9a92a24fbca9b2ea9aa6ccc06db14c8d1db58e2a2cb1fda","reviewed":true}
+      "pt": {"text":"Texto principal","sourceRevision":"d38277eebc456cb3c9a92a24fbca9b2ea9aa6ccc06db14c8d1db58e2a2cb1fda","reviewed":true},
+      "ar": {"text":"النص الأساسي","sourceRevision":"d38277eebc456cb3c9a92a24fbca9b2ea9aa6ccc06db14c8d1db58e2a2cb1fda","reviewed":true}
     }
   },
   "removeAvatar": {
@@ -1021,7 +1088,8 @@
       "tr": {"text":"Avatar kitaplığından kaldır","sourceRevision":"7a0bfef6682b2eb0b3c2e4dc5debb5e4d0fcc4749e3aa102813b3a8bbd7676c2","reviewed":true},
       "de": {"text":"Aus der Avatar-Bibliothek entfernen","sourceRevision":"7a0bfef6682b2eb0b3c2e4dc5debb5e4d0fcc4749e3aa102813b3a8bbd7676c2","reviewed":true},
       "es": {"text":"Quitar de la biblioteca de avatares","sourceRevision":"7a0bfef6682b2eb0b3c2e4dc5debb5e4d0fcc4749e3aa102813b3a8bbd7676c2","reviewed":true},
-      "pt": {"text":"Remover da biblioteca de avatares","sourceRevision":"7a0bfef6682b2eb0b3c2e4dc5debb5e4d0fcc4749e3aa102813b3a8bbd7676c2","reviewed":true}
+      "pt": {"text":"Remover da biblioteca de avatares","sourceRevision":"7a0bfef6682b2eb0b3c2e4dc5debb5e4d0fcc4749e3aa102813b3a8bbd7676c2","reviewed":true},
+      "ar": {"text":"إزالة من مكتبة الصور الرمزية","sourceRevision":"7a0bfef6682b2eb0b3c2e4dc5debb5e4d0fcc4749e3aa102813b3a8bbd7676c2","reviewed":true}
     }
   },
   "resetFile": {
@@ -1037,7 +1105,8 @@
       "tr": {"text":"Varsayılan şablonu geri yükle","sourceRevision":"b86a689231689679cd49c53a9924ccd2ee04b574ab72d63ac48d8d17f5e3ec0a","reviewed":true},
       "de": {"text":"Standardvorlage wiederherstellen","sourceRevision":"b86a689231689679cd49c53a9924ccd2ee04b574ab72d63ac48d8d17f5e3ec0a","reviewed":true},
       "es": {"text":"Restaurar plantilla predeterminada","sourceRevision":"b86a689231689679cd49c53a9924ccd2ee04b574ab72d63ac48d8d17f5e3ec0a","reviewed":true},
-      "pt": {"text":"Restaurar modelo padrão","sourceRevision":"b86a689231689679cd49c53a9924ccd2ee04b574ab72d63ac48d8d17f5e3ec0a","reviewed":true}
+      "pt": {"text":"Restaurar modelo padrão","sourceRevision":"b86a689231689679cd49c53a9924ccd2ee04b574ab72d63ac48d8d17f5e3ec0a","reviewed":true},
+      "ar": {"text":"استعادة القالب الافتراضي","sourceRevision":"b86a689231689679cd49c53a9924ccd2ee04b574ab72d63ac48d8d17f5e3ec0a","reviewed":true}
     }
   },
   "resources": {
@@ -1052,7 +1121,8 @@
       "tr": {"text":"Kaynaklar","sourceRevision":"9558acf38ada50b3a72d5591a2fcf1d1ea1be79652604eeacc40b139359dcff0","reviewed":true},
       "de": {"text":"Ressourcen","sourceRevision":"9558acf38ada50b3a72d5591a2fcf1d1ea1be79652604eeacc40b139359dcff0","reviewed":true},
       "es": {"text":"Recursos","sourceRevision":"9558acf38ada50b3a72d5591a2fcf1d1ea1be79652604eeacc40b139359dcff0","reviewed":true},
-      "pt": {"text":"Recursos","sourceRevision":"9558acf38ada50b3a72d5591a2fcf1d1ea1be79652604eeacc40b139359dcff0","reviewed":true}
+      "pt": {"text":"Recursos","sourceRevision":"9558acf38ada50b3a72d5591a2fcf1d1ea1be79652604eeacc40b139359dcff0","reviewed":true},
+      "ar": {"text":"الموارد","sourceRevision":"9558acf38ada50b3a72d5591a2fcf1d1ea1be79652604eeacc40b139359dcff0","reviewed":true}
     }
   },
   "restoreIcon": {
@@ -1068,7 +1138,8 @@
       "tr": {"text":"Varsayılana dön","sourceRevision":"d07b8f2ff1726034877b3d63ec0ab708d19e2a0de37463f278ccd96276bc6bbb","reviewed":true},
       "de": {"text":"Standard wiederherstellen","sourceRevision":"d07b8f2ff1726034877b3d63ec0ab708d19e2a0de37463f278ccd96276bc6bbb","reviewed":true},
       "es": {"text":"Restaurar predeterminado","sourceRevision":"d07b8f2ff1726034877b3d63ec0ab708d19e2a0de37463f278ccd96276bc6bbb","reviewed":true},
-      "pt": {"text":"Restaurar padrão","sourceRevision":"d07b8f2ff1726034877b3d63ec0ab708d19e2a0de37463f278ccd96276bc6bbb","reviewed":true}
+      "pt": {"text":"Restaurar padrão","sourceRevision":"d07b8f2ff1726034877b3d63ec0ab708d19e2a0de37463f278ccd96276bc6bbb","reviewed":true},
+      "ar": {"text":"استعادة الافتراضي","sourceRevision":"d07b8f2ff1726034877b3d63ec0ab708d19e2a0de37463f278ccd96276bc6bbb","reviewed":true}
     }
   },
   "save": {
@@ -1083,7 +1154,8 @@
       "tr": {"text":"Kaydet","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "de": {"text":"Speichern","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
       "es": {"text":"Guardar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
-      "pt": {"text":"Salvar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true}
+      "pt": {"text":"Salvar","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true},
+      "ar": {"text":"حفظ","sourceRevision":"8883f38db27862a4e005e8b0adf07db7b4ddd3b95f7e7f3b6ef024a6a613e2ca","reviewed":true}
     }
   },
   "saveFailed": {
@@ -1098,7 +1170,8 @@
       "tr": {"text":"Ayarlar kaydedilemedi","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true},
       "de": {"text":"Einstellungen konnten nicht gespeichert werden","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true},
       "es": {"text":"Error al guardar la configuración","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true},
-      "pt": {"text":"Falha ao salvar as configurações","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true}
+      "pt": {"text":"Falha ao salvar as configurações","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true},
+      "ar": {"text":"فشل حفظ الإعدادات","sourceRevision":"c819884576e7b5c3ad71d8d8b95c8bd5e96931b6f2cc8631a40f68d3d2303fa5","reviewed":true}
     }
   },
   "saved": {
@@ -1113,7 +1186,8 @@
       "tr": {"text":"Ayarlar kaydedildi","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true},
       "de": {"text":"Einstellungen gespeichert","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true},
       "es": {"text":"Configuración guardada","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true},
-      "pt": {"text":"Configurações salvas","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true}
+      "pt": {"text":"Configurações salvas","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true},
+      "ar": {"text":"تم حفظ الإعدادات","sourceRevision":"ba622ac9b055d8eedb88c50e8b93a246f078b1cf8764e25d882a443f1b3dfd81","reviewed":true}
     }
   },
   "saving": {
@@ -1128,7 +1202,8 @@
       "tr": {"text":"Kaydediliyor…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "de": {"text":"Wird gespeichert…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
       "es": {"text":"Guardando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
-      "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
+      "pt": {"text":"Salvando…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true},
+      "ar": {"text":"جارٍ الحفظ…","sourceRevision":"0eb5d51485ec102dcb64665df92ee3f27f4fadc6cecddc82ba412006434ed1a6","reviewed":true}
     }
   },
   "searchMenuIcons": {
@@ -1143,7 +1218,8 @@
       "tr": {"text":"Simge ara…","sourceRevision":"ab212816b361946c5a5bde82b9303d22812d40583c2fc5dd2f2fe184c279d342","reviewed":true},
       "de": {"text":"Symbole suchen…","sourceRevision":"ab212816b361946c5a5bde82b9303d22812d40583c2fc5dd2f2fe184c279d342","reviewed":true},
       "es": {"text":"Buscar iconos…","sourceRevision":"ab212816b361946c5a5bde82b9303d22812d40583c2fc5dd2f2fe184c279d342","reviewed":true},
-      "pt": {"text":"Pesquisar ícones…","sourceRevision":"ab212816b361946c5a5bde82b9303d22812d40583c2fc5dd2f2fe184c279d342","reviewed":true}
+      "pt": {"text":"Pesquisar ícones…","sourceRevision":"ab212816b361946c5a5bde82b9303d22812d40583c2fc5dd2f2fe184c279d342","reviewed":true},
+      "ar": {"text":"ابحث عن الأيقونات…","sourceRevision":"ab212816b361946c5a5bde82b9303d22812d40583c2fc5dd2f2fe184c279d342","reviewed":true}
     }
   },
   "selectAvatar": {
@@ -1158,7 +1234,8 @@
       "tr": {"text":"En az bir avatarı etkinleştirin.","sourceRevision":"aef095e8d46c2d45541b7ee5e7cd2ba22d66d698c8fed4d7737590f8722d549b","reviewed":true},
       "de": {"text":"Aktiviere mindestens einen Avatar.","sourceRevision":"aef095e8d46c2d45541b7ee5e7cd2ba22d66d698c8fed4d7737590f8722d549b","reviewed":true},
       "es": {"text":"Activa al menos un avatar.","sourceRevision":"aef095e8d46c2d45541b7ee5e7cd2ba22d66d698c8fed4d7737590f8722d549b","reviewed":true},
-      "pt": {"text":"Ative pelo menos um avatar.","sourceRevision":"aef095e8d46c2d45541b7ee5e7cd2ba22d66d698c8fed4d7737590f8722d549b","reviewed":true}
+      "pt": {"text":"Ative pelo menos um avatar.","sourceRevision":"aef095e8d46c2d45541b7ee5e7cd2ba22d66d698c8fed4d7737590f8722d549b","reviewed":true},
+      "ar": {"text":"فعّل صورة رمزية واحدة على الأقل.","sourceRevision":"aef095e8d46c2d45541b7ee5e7cd2ba22d66d698c8fed4d7737590f8722d549b","reviewed":true}
     }
   },
   "showInHeader": {
@@ -1173,7 +1250,8 @@
       "tr": {"text":"{item} öğesini üst gezinmede göster","sourceRevision":"e70979dc9260f415e455bedc4be5c98d68bf532b39905fb971534f334fe04fa4","reviewed":true},
       "de": {"text":"{item} in der Kopfzeilennavigation anzeigen","sourceRevision":"e70979dc9260f415e455bedc4be5c98d68bf532b39905fb971534f334fe04fa4","reviewed":true},
       "es": {"text":"Mostrar {item} en la navegación del encabezado","sourceRevision":"e70979dc9260f415e455bedc4be5c98d68bf532b39905fb971534f334fe04fa4","reviewed":true},
-      "pt": {"text":"Exibir {item} na navegação do cabeçalho","sourceRevision":"e70979dc9260f415e455bedc4be5c98d68bf532b39905fb971534f334fe04fa4","reviewed":true}
+      "pt": {"text":"Exibir {item} na navegação do cabeçalho","sourceRevision":"e70979dc9260f415e455bedc4be5c98d68bf532b39905fb971534f334fe04fa4","reviewed":true},
+      "ar": {"text":"إظهار {item} في تنقل الترويسة","sourceRevision":"e70979dc9260f415e455bedc4be5c98d68bf532b39905fb971534f334fe04fa4","reviewed":true}
     }
   },
   "showInSidebar": {
@@ -1188,7 +1266,8 @@
       "tr": {"text":"{item} öğesini kenar çubuğunda göster","sourceRevision":"43cba3c70cdbc49288cb23d4d15d9cbcc3b2918255a0a19613da157f94f3bb7d","reviewed":true},
       "de": {"text":"{item} in der Seitenleiste anzeigen","sourceRevision":"43cba3c70cdbc49288cb23d4d15d9cbcc3b2918255a0a19613da157f94f3bb7d","reviewed":true},
       "es": {"text":"Mostrar {item} en la barra lateral","sourceRevision":"43cba3c70cdbc49288cb23d4d15d9cbcc3b2918255a0a19613da157f94f3bb7d","reviewed":true},
-      "pt": {"text":"Exibir {item} na barra lateral","sourceRevision":"43cba3c70cdbc49288cb23d4d15d9cbcc3b2918255a0a19613da157f94f3bb7d","reviewed":true}
+      "pt": {"text":"Exibir {item} na barra lateral","sourceRevision":"43cba3c70cdbc49288cb23d4d15d9cbcc3b2918255a0a19613da157f94f3bb7d","reviewed":true},
+      "ar": {"text":"إظهار {item} في الشريط الجانبي","sourceRevision":"43cba3c70cdbc49288cb23d4d15d9cbcc3b2918255a0a19613da157f94f3bb7d","reviewed":true}
     }
   },
   "showLess": {
@@ -1203,7 +1282,8 @@
       "tr": {"text":"Daha az göster","sourceRevision":"279f61901f83dc4939d6bc36fa91c58b5204edbe0798fa19aa814a95af8286f5","reviewed":true},
       "de": {"text":"Weniger anzeigen","sourceRevision":"279f61901f83dc4939d6bc36fa91c58b5204edbe0798fa19aa814a95af8286f5","reviewed":true},
       "es": {"text":"Mostrar menos","sourceRevision":"279f61901f83dc4939d6bc36fa91c58b5204edbe0798fa19aa814a95af8286f5","reviewed":true},
-      "pt": {"text":"Mostrar menos","sourceRevision":"279f61901f83dc4939d6bc36fa91c58b5204edbe0798fa19aa814a95af8286f5","reviewed":true}
+      "pt": {"text":"Mostrar menos","sourceRevision":"279f61901f83dc4939d6bc36fa91c58b5204edbe0798fa19aa814a95af8286f5","reviewed":true},
+      "ar": {"text":"عرض أقل","sourceRevision":"279f61901f83dc4939d6bc36fa91c58b5204edbe0798fa19aa814a95af8286f5","reviewed":true}
     }
   },
   "sidebarGroups": {
@@ -1218,7 +1298,8 @@
       "tr": {"text":"Kenar çubuğu grupları","sourceRevision":"abef25dd8976796a689df0d1180c2b4242b1d62f99b8099f0e2c1166dc0019fd","reviewed":true},
       "de": {"text":"Seitenleisten-Gruppen","sourceRevision":"abef25dd8976796a689df0d1180c2b4242b1d62f99b8099f0e2c1166dc0019fd","reviewed":true},
       "es": {"text":"Grupos de la barra lateral","sourceRevision":"abef25dd8976796a689df0d1180c2b4242b1d62f99b8099f0e2c1166dc0019fd","reviewed":true},
-      "pt": {"text":"Grupos da barra lateral","sourceRevision":"abef25dd8976796a689df0d1180c2b4242b1d62f99b8099f0e2c1166dc0019fd","reviewed":true}
+      "pt": {"text":"Grupos da barra lateral","sourceRevision":"abef25dd8976796a689df0d1180c2b4242b1d62f99b8099f0e2c1166dc0019fd","reviewed":true},
+      "ar": {"text":"مجموعات الشريط الجانبي","sourceRevision":"abef25dd8976796a689df0d1180c2b4242b1d62f99b8099f0e2c1166dc0019fd","reviewed":true}
     }
   },
   "site": {
@@ -1233,7 +1314,8 @@
       "tr": {"text":"Site bilgileri","sourceRevision":"da79a0e67e2362ee0d0b50e95af97e7cedec07dae78928d1fd67cb690b0b5501","reviewed":true},
       "de": {"text":"Website-Informationen","sourceRevision":"da79a0e67e2362ee0d0b50e95af97e7cedec07dae78928d1fd67cb690b0b5501","reviewed":true},
       "es": {"text":"Información del sitio","sourceRevision":"da79a0e67e2362ee0d0b50e95af97e7cedec07dae78928d1fd67cb690b0b5501","reviewed":true},
-      "pt": {"text":"Informações do site","sourceRevision":"da79a0e67e2362ee0d0b50e95af97e7cedec07dae78928d1fd67cb690b0b5501","reviewed":true}
+      "pt": {"text":"Informações do site","sourceRevision":"da79a0e67e2362ee0d0b50e95af97e7cedec07dae78928d1fd67cb690b0b5501","reviewed":true},
+      "ar": {"text":"معلومات الموقع","sourceRevision":"da79a0e67e2362ee0d0b50e95af97e7cedec07dae78928d1fd67cb690b0b5501","reviewed":true}
     }
   },
   "siteHint": {
@@ -1248,7 +1330,8 @@
       "tr": {"text":"Kimlik, herkese açık URL, iletişim ve meta verileri yapılandırın.","sourceRevision":"cc46fd52f1d3ec81e10c12092a5d95017776767ac4df5de7dae14542c4e4bc7a","reviewed":true},
       "de": {"text":"Konfiguriere Identität, öffentliche URL, Kontakt und Metadaten.","sourceRevision":"cc46fd52f1d3ec81e10c12092a5d95017776767ac4df5de7dae14542c4e4bc7a","reviewed":true},
       "es": {"text":"Configura la identidad, la URL pública, el contacto y los metadatos.","sourceRevision":"cc46fd52f1d3ec81e10c12092a5d95017776767ac4df5de7dae14542c4e4bc7a","reviewed":true},
-      "pt": {"text":"Configure identidade, URL pública, contato e metadados.","sourceRevision":"cc46fd52f1d3ec81e10c12092a5d95017776767ac4df5de7dae14542c4e4bc7a","reviewed":true}
+      "pt": {"text":"Configure identidade, URL pública, contato e metadados.","sourceRevision":"cc46fd52f1d3ec81e10c12092a5d95017776767ac4df5de7dae14542c4e4bc7a","reviewed":true},
+      "ar": {"text":"إعداد الهوية والرابط العام ومعلومات التواصل والبيانات الوصفية.","sourceRevision":"cc46fd52f1d3ec81e10c12092a5d95017776767ac4df5de7dae14542c4e4bc7a","reviewed":true}
     }
   },
   "siteIcon": {
@@ -1264,7 +1347,8 @@
       "tr": {"text":"Site simgesi","sourceRevision":"964048a6a01f8971438b7aa533070be060aef3418ef0c792ec3c4f9d9ca53ccc","reviewed":true},
       "de": {"text":"Website-Symbol","sourceRevision":"964048a6a01f8971438b7aa533070be060aef3418ef0c792ec3c4f9d9ca53ccc","reviewed":true},
       "es": {"text":"Icono del sitio","sourceRevision":"964048a6a01f8971438b7aa533070be060aef3418ef0c792ec3c4f9d9ca53ccc","reviewed":true},
-      "pt": {"text":"Ícone do site","sourceRevision":"964048a6a01f8971438b7aa533070be060aef3418ef0c792ec3c4f9d9ca53ccc","reviewed":true}
+      "pt": {"text":"Ícone do site","sourceRevision":"964048a6a01f8971438b7aa533070be060aef3418ef0c792ec3c4f9d9ca53ccc","reviewed":true},
+      "ar": {"text":"أيقونة الموقع","sourceRevision":"964048a6a01f8971438b7aa533070be060aef3418ef0c792ec3c4f9d9ca53ccc","reviewed":true}
     }
   },
   "sponsors": {
@@ -1279,7 +1363,8 @@
       "tr": {"text":"Sponsorlar","sourceRevision":"4810d5a4c73a445cf60bafc3a9d57037a92ac551e21f547aee910397e021a0b1","reviewed":true},
       "de": {"text":"Sponsoren","sourceRevision":"4810d5a4c73a445cf60bafc3a9d57037a92ac551e21f547aee910397e021a0b1","reviewed":true},
       "es": {"text":"Patrocinadores","sourceRevision":"4810d5a4c73a445cf60bafc3a9d57037a92ac551e21f547aee910397e021a0b1","reviewed":true},
-      "pt": {"text":"Patrocinadores","sourceRevision":"4810d5a4c73a445cf60bafc3a9d57037a92ac551e21f547aee910397e021a0b1","reviewed":true}
+      "pt": {"text":"Patrocinadores","sourceRevision":"4810d5a4c73a445cf60bafc3a9d57037a92ac551e21f547aee910397e021a0b1","reviewed":true},
+      "ar": {"text":"الرعاة","sourceRevision":"4810d5a4c73a445cf60bafc3a9d57037a92ac551e21f547aee910397e021a0b1","reviewed":true}
     }
   },
   "testFile": {
@@ -1295,7 +1380,8 @@
       "tr": {"text":"Doğrulanmış e-postama gönder","sourceRevision":"bf6791b23060d8bcbfb75ccae789865f1b370884c7397debd10ab7905f9e9f2f","reviewed":true},
       "de": {"text":"An meine verifizierte E-Mail senden","sourceRevision":"bf6791b23060d8bcbfb75ccae789865f1b370884c7397debd10ab7905f9e9f2f","reviewed":true},
       "es": {"text":"Enviar a mi correo verificado","sourceRevision":"bf6791b23060d8bcbfb75ccae789865f1b370884c7397debd10ab7905f9e9f2f","reviewed":true},
-      "pt": {"text":"Enviar para meu e-mail verificado","sourceRevision":"bf6791b23060d8bcbfb75ccae789865f1b370884c7397debd10ab7905f9e9f2f","reviewed":true}
+      "pt": {"text":"Enviar para meu e-mail verificado","sourceRevision":"bf6791b23060d8bcbfb75ccae789865f1b370884c7397debd10ab7905f9e9f2f","reviewed":true},
+      "ar": {"text":"إرسال إلى بريدي المُتحقَّق منه","sourceRevision":"bf6791b23060d8bcbfb75ccae789865f1b370884c7397debd10ab7905f9e9f2f","reviewed":true}
     }
   },
   "text": {
@@ -1310,7 +1396,8 @@
       "tr": {"text":"Metin","sourceRevision":"c9968eb66864c9115a183a8c0aa57c29df28ca4d767725355af034a2e8138656","reviewed":true},
       "de": {"text":"Text","sourceRevision":"c9968eb66864c9115a183a8c0aa57c29df28ca4d767725355af034a2e8138656","reviewed":true},
       "es": {"text":"Texto","sourceRevision":"c9968eb66864c9115a183a8c0aa57c29df28ca4d767725355af034a2e8138656","reviewed":true},
-      "pt": {"text":"Texto","sourceRevision":"c9968eb66864c9115a183a8c0aa57c29df28ca4d767725355af034a2e8138656","reviewed":true}
+      "pt": {"text":"Texto","sourceRevision":"c9968eb66864c9115a183a8c0aa57c29df28ca4d767725355af034a2e8138656","reviewed":true},
+      "ar": {"text":"نص","sourceRevision":"c9968eb66864c9115a183a8c0aa57c29df28ca4d767725355af034a2e8138656","reviewed":true}
     }
   },
   "themePreview": {
@@ -1325,7 +1412,8 @@
       "tr": {"text":"Tema önizlemesi","sourceRevision":"a5d08ccf67c34df3e57049b47e44cb742a48eea40b542298fe17fa14067789dc","reviewed":true},
       "de": {"text":"Theme-Vorschau","sourceRevision":"a5d08ccf67c34df3e57049b47e44cb742a48eea40b542298fe17fa14067789dc","reviewed":true},
       "es": {"text":"Vista previa del tema","sourceRevision":"a5d08ccf67c34df3e57049b47e44cb742a48eea40b542298fe17fa14067789dc","reviewed":true},
-      "pt": {"text":"Prévia do tema","sourceRevision":"a5d08ccf67c34df3e57049b47e44cb742a48eea40b542298fe17fa14067789dc","reviewed":true}
+      "pt": {"text":"Prévia do tema","sourceRevision":"a5d08ccf67c34df3e57049b47e44cb742a48eea40b542298fe17fa14067789dc","reviewed":true},
+      "ar": {"text":"معاينة السمة","sourceRevision":"a5d08ccf67c34df3e57049b47e44cb742a48eea40b542298fe17fa14067789dc","reviewed":true}
     }
   },
   "topics": {
@@ -1340,7 +1428,8 @@
       "tr": {"text":"Konular","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "de": {"text":"Themen","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
       "es": {"text":"Temas","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
-      "pt": {"text":"Tópicos","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true}
+      "pt": {"text":"Tópicos","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true},
+      "ar": {"text":"المواضيع","sourceRevision":"eda4d9e3f13819f10a525e245dfacf84d655f9dadd98a2061e0b1a439f61d42b","reviewed":true}
     }
   },
   "type": {
@@ -1355,7 +1444,8 @@
       "tr": {"text":"Tür","sourceRevision":"86e89d0698c8d14571e17c86aef97b6356db0ecd31f3e1f9aee321adf7ad16fb","reviewed":true},
       "de": {"text":"Typ","sourceRevision":"86e89d0698c8d14571e17c86aef97b6356db0ecd31f3e1f9aee321adf7ad16fb","reviewed":true},
       "es": {"text":"Tipo","sourceRevision":"86e89d0698c8d14571e17c86aef97b6356db0ecd31f3e1f9aee321adf7ad16fb","reviewed":true},
-      "pt": {"text":"Tipo","sourceRevision":"86e89d0698c8d14571e17c86aef97b6356db0ecd31f3e1f9aee321adf7ad16fb","reviewed":true}
+      "pt": {"text":"Tipo","sourceRevision":"86e89d0698c8d14571e17c86aef97b6356db0ecd31f3e1f9aee321adf7ad16fb","reviewed":true},
+      "ar": {"text":"النوع","sourceRevision":"86e89d0698c8d14571e17c86aef97b6356db0ecd31f3e1f9aee321adf7ad16fb","reviewed":true}
     }
   },
   "upload": {
@@ -1370,7 +1460,8 @@
       "tr": {"text":"Görsel yükle","sourceRevision":"5b21720f5a909f1f93cbd1937a9ce8bbb37752671c3c1430b27a9591ae1fd778","reviewed":true},
       "de": {"text":"Bild hochladen","sourceRevision":"5b21720f5a909f1f93cbd1937a9ce8bbb37752671c3c1430b27a9591ae1fd778","reviewed":true},
       "es": {"text":"Subir imagen","sourceRevision":"5b21720f5a909f1f93cbd1937a9ce8bbb37752671c3c1430b27a9591ae1fd778","reviewed":true},
-      "pt": {"text":"Enviar imagem","sourceRevision":"5b21720f5a909f1f93cbd1937a9ce8bbb37752671c3c1430b27a9591ae1fd778","reviewed":true}
+      "pt": {"text":"Enviar imagem","sourceRevision":"5b21720f5a909f1f93cbd1937a9ce8bbb37752671c3c1430b27a9591ae1fd778","reviewed":true},
+      "ar": {"text":"رفع صورة","sourceRevision":"5b21720f5a909f1f93cbd1937a9ce8bbb37752671c3c1430b27a9591ae1fd778","reviewed":true}
     }
   },
   "uploadAvatars": {
@@ -1385,7 +1476,8 @@
       "tr": {"text":"Avatar yükle","sourceRevision":"b4ba32f831ceb6591ea21072cb14aba949a4e49b51a9f569fe5e62b5df447fa4","reviewed":true},
       "de": {"text":"Avatare hochladen","sourceRevision":"b4ba32f831ceb6591ea21072cb14aba949a4e49b51a9f569fe5e62b5df447fa4","reviewed":true},
       "es": {"text":"Subir avatares","sourceRevision":"b4ba32f831ceb6591ea21072cb14aba949a4e49b51a9f569fe5e62b5df447fa4","reviewed":true},
-      "pt": {"text":"Enviar avatares","sourceRevision":"b4ba32f831ceb6591ea21072cb14aba949a4e49b51a9f569fe5e62b5df447fa4","reviewed":true}
+      "pt": {"text":"Enviar avatares","sourceRevision":"b4ba32f831ceb6591ea21072cb14aba949a4e49b51a9f569fe5e62b5df447fa4","reviewed":true},
+      "ar": {"text":"رفع الصور الرمزية","sourceRevision":"b4ba32f831ceb6591ea21072cb14aba949a4e49b51a9f569fe5e62b5df447fa4","reviewed":true}
     }
   },
   "url": {
@@ -1400,7 +1492,8 @@
       "tr": {"text":"Site URL'si","sourceRevision":"c094a28b4be7e03ff7f91ad3be80134c148aaecab1dfbe3a9c4a66d86ec4a395","reviewed":true},
       "de": {"text":"Website-Adresse","sourceRevision":"c094a28b4be7e03ff7f91ad3be80134c148aaecab1dfbe3a9c4a66d86ec4a395","reviewed":true},
       "es": {"text":"URL del sitio","sourceRevision":"c094a28b4be7e03ff7f91ad3be80134c148aaecab1dfbe3a9c4a66d86ec4a395","reviewed":true},
-      "pt": {"text":"URL do site","sourceRevision":"c094a28b4be7e03ff7f91ad3be80134c148aaecab1dfbe3a9c4a66d86ec4a395","reviewed":true}
+      "pt": {"text":"URL do site","sourceRevision":"c094a28b4be7e03ff7f91ad3be80134c148aaecab1dfbe3a9c4a66d86ec4a395","reviewed":true},
+      "ar": {"text":"رابط الموقع","sourceRevision":"c094a28b4be7e03ff7f91ad3be80134c148aaecab1dfbe3a9c4a66d86ec4a395","reviewed":true}
     }
   },
   "variables": {
@@ -1416,7 +1509,8 @@
       "tr": {"text":"Değişkenler ve çeviriler","sourceRevision":"e6f097517e2ddafba573ae80b45470e5f59594a560b7e9fae8535139c82134fb","reviewed":true},
       "de": {"text":"Variablen und Übersetzungen","sourceRevision":"e6f097517e2ddafba573ae80b45470e5f59594a560b7e9fae8535139c82134fb","reviewed":true},
       "es": {"text":"Variables y traducciones","sourceRevision":"e6f097517e2ddafba573ae80b45470e5f59594a560b7e9fae8535139c82134fb","reviewed":true},
-      "pt": {"text":"Variáveis e traduções","sourceRevision":"e6f097517e2ddafba573ae80b45470e5f59594a560b7e9fae8535139c82134fb","reviewed":true}
+      "pt": {"text":"Variáveis e traduções","sourceRevision":"e6f097517e2ddafba573ae80b45470e5f59594a560b7e9fae8535139c82134fb","reviewed":true},
+      "ar": {"text":"المتغيرات والترجمات","sourceRevision":"e6f097517e2ddafba573ae80b45470e5f59594a560b7e9fae8535139c82134fb","reviewed":true}
     }
   }
 }

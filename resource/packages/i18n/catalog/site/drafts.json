@@ -11,7 +11,8 @@
       "tr": {"text":"Engellendi","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
       "de": {"text":"Gesperrt","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
       "es": {"text":"Bloqueado","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
-      "pt": {"text":"Bloqueado","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true}
+      "pt": {"text":"Bloqueado","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true},
+      "ar": {"text":"محظور","sourceRevision":"9baa0430a8d4f7316906c7f5b142f56190fbcf8417002724bdf7d7a3ccd1dd27","reviewed":true}
     }
   },
   "edit": {
@@ -26,7 +27,8 @@
       "tr": {"text":"Düzenlemeye devam et","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true},
       "de": {"text":"Weiter bearbeiten","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true},
       "es": {"text":"Seguir editando","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true},
-      "pt": {"text":"Continuar editando","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true}
+      "pt": {"text":"Continuar editando","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true},
+      "ar": {"text":"متابعة التحرير","sourceRevision":"a0fca08351b9d1053877a45764d62d4b67f5cda345e38eea51d0e8d772d31bf1","reviewed":true}
     }
   },
   "emptyDescription": {
@@ -41,7 +43,8 @@
       "tr": {"text":"Bu taslağın henüz özeti yok. Düzenlemeye devam ettiğinizde otomatik oluşturulur.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true},
       "de": {"text":"Dieser Entwurf hat noch keine Zusammenfassung. Bearbeite ihn weiter, um eine zu erzeugen.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true},
       "es": {"text":"Este borrador aún no tiene resumen. Sigue editándolo para generar uno.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true},
-      "pt": {"text":"Este rascunho ainda não tem resumo. Ele será gerado automaticamente ao continuar editando.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true}
+      "pt": {"text":"Este rascunho ainda não tem resumo. Ele será gerado automaticamente ao continuar editando.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true},
+      "ar": {"text":"هذه المسودة لا تحتوي على ملخص بعد. تابع التحرير لإنشاء ملخص.","sourceRevision":"cecee9fef61222287b26ce367e181c055dc5db419211efca87c3e1c1a11b912d","reviewed":true}
     }
   },
   "emptyHint": {
@@ -56,7 +59,8 @@
       "tr": {"text":"Yarım kalan konuları taslak olarak kaydedip daha sonra geri dönebilirsiniz.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true},
       "de": {"text":"Speichere unfertige Themen als Entwurf und komm später zurück.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true},
       "es": {"text":"Guarda los temas sin terminar como borradores y vuelve más tarde.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true},
-      "pt": {"text":"Salve como rascunho os tópicos inacabados e volte a eles depois.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true}
+      "pt": {"text":"Salve como rascunho os tópicos inacabados e volte a eles depois.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true},
+      "ar": {"text":"احفظ المواضيع غير المكتملة كمسودات وعد إليها لاحقًا.","sourceRevision":"fb1d50bb5e1dc7227c36770670a93352bf2bd502301fdd85422fd3ac662bcc30","reviewed":true}
     }
   },
   "emptyTitle": {
@@ -71,7 +75,8 @@
       "tr": {"text":"Henüz taslak yok","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true},
       "de": {"text":"Noch keine Entwürfe","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true},
       "es": {"text":"Aún no hay borradores","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true},
-      "pt": {"text":"Nenhum rascunho ainda","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true}
+      "pt": {"text":"Nenhum rascunho ainda","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true},
+      "ar": {"text":"لا توجد مسودات بعد","sourceRevision":"434c5daf7ad775aad556670f4827b7b8330f75327a40796c96e40cc3836adee8","reviewed":true}
     }
   },
   "meta.createdAt": {
@@ -86,7 +91,8 @@
       "tr": {"text":"Oluşturulma","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true},
       "de": {"text":"Erstellt","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true},
       "es": {"text":"Creado","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true},
-      "pt": {"text":"Criado em","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true}
+      "pt": {"text":"Criado em","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true},
+      "ar": {"text":"أُنشئت","sourceRevision":"bf9b00d1d71911229a7184ff8f3dbe764df2867e55e784151290036a704fa488","reviewed":true}
     }
   },
   "meta.replies": {
@@ -101,7 +107,8 @@
       "tr": {"text":"Yanıt","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "de": {"text":"Antworten","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
       "es": {"text":"Respuestas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
-      "pt": {"text":"Respostas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
+      "pt": {"text":"Respostas","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true},
+      "ar": {"text":"الردود","sourceRevision":"2d64581acca763a08e0c82abe4f75e0f01f9b24941260edb2d36e02f11616f19","reviewed":true}
     }
   },
   "meta.views": {
@@ -116,7 +123,8 @@
       "tr": {"text":"Görüntülenme","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
       "de": {"text":"Aufrufe","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
       "es": {"text":"Visualizaciones","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
-      "pt": {"text":"Visualizações","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true}
+      "pt": {"text":"Visualizações","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true},
+      "ar": {"text":"المشاهدات","sourceRevision":"367ca7f3fdf617ba0a6adbbd0c589870e017c4ef5650fc5c6116bbd2dcef38ed","reviewed":true}
     }
   },
   "newDraft": {
@@ -131,7 +139,8 @@
       "tr": {"text":"Yeni taslak","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true},
       "de": {"text":"Neuer Entwurf","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true},
       "es": {"text":"Nuevo borrador","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true},
-      "pt": {"text":"Novo rascunho","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true}
+      "pt": {"text":"Novo rascunho","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true},
+      "ar": {"text":"مسودة جديدة","sourceRevision":"1e6a43155e07a2438b31f5ab35337fd94892a8b0f27cde9689133b51b02c2a29","reviewed":true}
     }
   },
   "summary": {
@@ -146,7 +155,8 @@
       "tr": {"text":"Yayımlanmamış konularınız burada kalır; istediğiniz zaman düzenlemeye devam edebilirsiniz.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true},
       "de": {"text":"Unveröffentlichte Themen bleiben hier, damit du sie jederzeit weiter bearbeiten kannst.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true},
       "es": {"text":"Los temas sin publicar se quedan aquí para que puedas seguir editándolos cuando quieras.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true},
-      "pt": {"text":"Aqui ficam os tópicos ainda não publicados. Você pode continuar editando-os a qualquer momento.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true}
+      "pt": {"text":"Aqui ficam os tópicos ainda não publicados. Você pode continuar editando-os a qualquer momento.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true},
+      "ar": {"text":"تبقى المواضيع غير المنشورة هنا حتى تتمكن من متابعة تحريرها في أي وقت.","sourceRevision":"3b0979c8e248dca1c9fa7c0126147af44f02a01098c914da013c14d4a8180551","reviewed":true}
     }
   },
   "table.action": {
@@ -161,7 +171,8 @@
       "tr": {"text":"İşlem","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "de": {"text":"Aktion","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
       "es": {"text":"Acción","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
-      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
+      "pt": {"text":"Ação","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true},
+      "ar": {"text":"الإجراء","sourceRevision":"5aa7ccce8292ed7b1836940ad038d2a69d0ee6aa0011c7ff792d1edea2cb8f5b","reviewed":true}
     }
   },
   "table.draft": {
@@ -176,7 +187,8 @@
       "tr": {"text":"Taslak","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
       "de": {"text":"Entwurf","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
       "es": {"text":"Borrador","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
-      "pt": {"text":"Rascunho","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true}
+      "pt": {"text":"Rascunho","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true},
+      "ar": {"text":"المسودة","sourceRevision":"53f2aa44b0f1ebcbd767769482580456bce31ce1b2344c86f36ab58abbb7d615","reviewed":true}
     }
   },
   "table.updatedAt": {
@@ -191,7 +203,8 @@
       "tr": {"text":"Son güncelleme","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true},
       "de": {"text":"Aktualisiert","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true},
       "es": {"text":"Actualizado","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true},
-      "pt": {"text":"Atualizado em","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true}
+      "pt": {"text":"Atualizado em","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true},
+      "ar": {"text":"آخر تحديث","sourceRevision":"aff70c249ec4f4244e9fc496c47dcec278f637bb4539ffda2b4b1325dd35c495","reviewed":true}
     }
   },
   "title": {
@@ -206,7 +219,8 @@
       "tr": {"text":"Taslaklar","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true},
       "de": {"text":"Entwürfe","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true},
       "es": {"text":"Borradores","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true},
-      "pt": {"text":"Rascunhos","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true}
+      "pt": {"text":"Rascunhos","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true},
+      "ar": {"text":"المسودات","sourceRevision":"ec9373d4e662e8f94644edeff216177aa0aaf52a30d2055561b6914245bd1d21","reviewed":true}
     }
   },
   "total": {
@@ -221,7 +235,8 @@
       "tr": {"text":"{count} taslak","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true},
       "de": {"text":"{count} Entwürfe","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true},
       "es": {"text":"{count} borradores","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true},
-      "pt": {"text":"{count} rascunhos","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true}
+      "pt": {"text":"{count} rascunhos","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true},
+      "ar": {"text":"المسودات: {count}","sourceRevision":"1378eb886fb63ac7de650f718cd65679e2ee822ccc44ceeedbe1b9bb821e32d3","reviewed":true}
     }
   },
   "untitled": {
@@ -236,7 +251,8 @@
       "tr": {"text":"Adsız taslak","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true},
       "de": {"text":"Entwurf ohne Titel","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true},
       "es": {"text":"Borrador sin título","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true},
-      "pt": {"text":"Rascunho sem título","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true}
+      "pt": {"text":"Rascunho sem título","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true},
+      "ar": {"text":"مسودة بلا عنوان","sourceRevision":"4ea619a3422ade362d81295b8813ab9c874d4de473a2fe738b54b96db37edf43","reviewed":true}
     }
   }
 }
