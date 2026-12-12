@@ -1,6 +1,6 @@
 import { useId, useState } from "react";
 import { format, parseISO, startOfDay } from "date-fns";
-import { enUS, fr, ru, it, ja, ko, zhCN } from "date-fns/locale";
+import { ar, de, enUS, es, fr, it, ja, ko, pt, ru, tr, zhCN } from "date-fns/locale";
 import { CalendarDays } from "lucide-react";
 import type { DateRange } from "react-day-picker";
 import { Button } from "@gooseforum/ui/components/button";
@@ -140,5 +140,10 @@ function calendarLocale(locale: string) {
   if (locale.startsWith("it")) return it;
   if (locale.startsWith("ko")) return ko;
   if (locale.startsWith("fr")) return fr;
+  if (locale.startsWith("tr")) return tr;
+  if (locale.startsWith("de")) return de;
+  if (locale.startsWith("es")) return es;
+  if (locale.startsWith("pt")) return pt;
+  if (locale.startsWith("ar")) return ar;
   return enUS;
 }

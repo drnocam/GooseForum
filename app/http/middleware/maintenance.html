@@ -581,6 +581,11 @@
                         <button class="lang-btn" type="button" data-lang="ja">日本語</button>
                         <button class="lang-btn" type="button" data-lang="ru">Русский</button>
                         <button class="lang-btn" type="button" data-lang="ko">한국어</button>
+                        <button class="lang-btn" type="button" data-lang="tr">Türkçe</button>
+                        <button class="lang-btn" type="button" data-lang="de">Deutsch</button>
+                        <button class="lang-btn" type="button" data-lang="es">Español</button>
+                        <button class="lang-btn" type="button" data-lang="pt">Português</button>
+                        <button class="lang-btn" type="button" data-lang="ar">العربية</button>
                     </div>
 
                     <p class="hint" data-i18n="hint">页面语言会根据浏览器自动切换，也可以手动选择。</p>
@@ -686,6 +691,66 @@
                     clockNote: "점검 시간은 현재 기기 시간을 기준으로 실시간 갱신됩니다.",
                     title: "시스템 점검 중 | Maintenance",
                     weekday: ["일", "월", "화", "수", "목", "금", "토"]
+                },
+                tr: {
+                    meta: "Sunucu şu anda bakım modunda.",
+                    headlineTop: "Bakım çalışması",
+                    headlineBottom: "Yakında geri döneceğiz",
+                    summary: "Sistemi güncelliyor ve iyileştiriyoruz. Daha kararlı dönmek için kısa bir ara verdik. Lütfen birazdan sayfayı yenileyin.",
+                    hint: "Dil, tarayıcınıza göre otomatik seçilir; elle de değiştirebilirsiniz.",
+                    clockBadge: "Bakım saati",
+                    clockLabel: "Yerel saat",
+                    clockNote: "Saat, cihazınızın geçerli saatine göre anlık güncellenir.",
+                    title: "Bakımda | Maintenance",
+                    weekday: ["Paz",  "Pzt",  "Sal",  "Çar",  "Per",  "Cum",  "Cmt"]
+                },
+                de: {
+                    meta: "Der Server befindet sich im Wartungsmodus.",
+                    headlineTop: "Wartungsarbeiten",
+                    headlineBottom: "Wir sind bald zurück",
+                    summary: "Wir aktualisieren und optimieren das System, um stabiler zurückzukommen. Bitte lade die Seite in Kürze neu.",
+                    hint: "Die Sprache folgt deinem Browser und kann auch manuell gewählt werden.",
+                    clockBadge: "Wartungsuhr",
+                    clockLabel: "Ortszeit",
+                    clockNote: "Die Uhr zeigt die aktuelle Zeit deines Geräts in Echtzeit.",
+                    title: "Wartung | Maintenance",
+                    weekday: ["So",  "Mo",  "Di",  "Mi",  "Do",  "Fr",  "Sa"]
+                },
+                es: {
+                    meta: "El servidor está en modo de mantenimiento.",
+                    headlineTop: "En mantenimiento",
+                    headlineBottom: "Volvemos pronto",
+                    summary: "Estamos actualizando y optimizando el sistema para volver más estables. Vuelve a cargar la página en unos minutos.",
+                    hint: "El idioma se elige según tu navegador; también puedes cambiarlo manualmente.",
+                    clockBadge: "Reloj de mantenimiento",
+                    clockLabel: "Hora local",
+                    clockNote: "El reloj se actualiza en tiempo real con la hora de tu dispositivo.",
+                    title: "Mantenimiento | Maintenance",
+                    weekday: ["dom",  "lun",  "mar",  "mié",  "jue",  "vie",  "sáb"]
+                },
+                pt: {
+                    meta: "O servidor está em modo de manutenção.",
+                    headlineTop: "Em manutenção",
+                    headlineBottom: "Voltamos em breve",
+                    summary: "Estamos atualizando e otimizando o sistema para voltar com mais estabilidade. Recarregue a página daqui a pouco.",
+                    hint: "O idioma segue o seu navegador, mas você também pode escolhê-lo manualmente.",
+                    clockBadge: "Relógio de manutenção",
+                    clockLabel: "Hora local",
+                    clockNote: "O relógio é atualizado em tempo real com a hora do seu dispositivo.",
+                    title: "Manutenção | Maintenance",
+                    weekday: ["dom",  "seg",  "ter",  "qua",  "qui",  "sex",  "sáb"]
+                },
+                ar: {
+                    meta: "الخادم في وضع الصيانة حاليًا.",
+                    headlineTop: "أعمال صيانة",
+                    headlineBottom: "سنعود قريبًا",
+                    summary: "نقوم بتحديث النظام وتحسينه لنعود بخدمة أكثر استقرارًا. يُرجى تحديث الصفحة بعد قليل.",
+                    hint: "تُختار اللغة تلقائيًا حسب متصفحك، ويمكنك تغييرها يدويًا.",
+                    clockBadge: "ساعة الصيانة",
+                    clockLabel: "الوقت المحلي",
+                    clockNote: "تُحدَّث الساعة لحظيًا وفق وقت جهازك.",
+                    title: "صيانة | Maintenance",
+                    weekday: ["الأحد",  "الاثنين",  "الثلاثاء",  "الأربعاء",  "الخميس",  "الجمعة",  "السبت"]
                 }
             };
 
@@ -793,6 +858,11 @@
                 if (raw.indexOf("ko") === 0) {
                     return "ko";
                 }
+                if (raw.indexOf("tr") === 0) return "tr";
+                if (raw.indexOf("de") === 0) return "de";
+                if (raw.indexOf("es") === 0) return "es";
+                if (raw.indexOf("pt") === 0) return "pt";
+                if (raw.indexOf("ar") === 0) return "ar";
                 return "en";
             }
 

@@ -4,7 +4,7 @@
 // resource/packages/i18n/catalog.
 //
 // Supported locales mirror the frontend (resource/packages/client/src/i18n/locale.ts):
-// zh (source / fallback), en, ja, it, ru, ko, and fr.
+// zh (source / fallback), en, ja, it, ru, ko, fr, tr, de, es, pt, and ar.
 package i18n
 
 import (
@@ -18,7 +18,7 @@ import (
 var localeFS embed.FS
 
 // SupportedLocales lists the locales the server can render, in preference order.
-var SupportedLocales = []string{"zh", "en", "ja", "it", "ru", "ko", "fr"}
+var SupportedLocales = []string{"zh", "en", "ja", "it", "ru", "ko", "fr", "tr", "de", "es", "pt", "ar"}
 
 // Fallback is used when a locale or a key is missing. It matches the frontend
 // fallbackLocale so the two stay consistent.

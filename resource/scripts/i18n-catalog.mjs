@@ -13,7 +13,7 @@ export const sourceLocale = 'zh'
 export const serverNamespace = 'shared.serverMessages'
 export const locales = supportedLocales
 export const targetLocales = locales.filter(locale => locale !== sourceLocale)
-export const fallbackLanguages = { en: ['zh'], ja: ['en', 'zh'], it: ['en', 'zh'], ru: ['zh'], ko: ['en', 'zh'], fr: ['en', 'zh'], zh: [] }
+export const fallbackLanguages = { en: ['zh'], ja: ['en', 'zh'], it: ['en', 'zh'], ru: ['zh'], ko: ['en', 'zh'], fr: ['en', 'zh'], tr: ['en', 'zh'], de: ['en', 'zh'], es: ['en', 'zh'], pt: ['en', 'zh'], ar: ['en', 'zh'], zh: [] }
 export const requiredLocales = targetLocales
 
 const segment = /^[A-Za-z0-9_-]+$/

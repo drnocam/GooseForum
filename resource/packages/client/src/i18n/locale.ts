@@ -1,4 +1,4 @@
-export const supportedLocales = ["zh", "en", "ja", "it", "ru", "ko", "fr"] as const;
+export const supportedLocales = ["zh", "en", "ja", "it", "ru", "ko", "fr", "tr", "de", "es", "pt", "ar"] as const;
 export type Locale = (typeof supportedLocales)[number];
 export const localeLabels = {
   zh: { label: '简体中文', short: '中' },
@@ -9,6 +9,11 @@ export const localeLabels = {
   it: { label: 'Italiano', short: 'IT' },
   // Original Russian translations contributed by @oofsdfs in GooseForum PR #19.
   ru: { label: "Русский", short: "RU" },
+  tr: { label: 'Türkçe', short: 'TR' },
+  de: { label: 'Deutsch', short: 'DE' },
+  es: { label: 'Español', short: 'ES' },
+  pt: { label: 'Português', short: 'PT' },
+  ar: { label: 'العربية', short: 'ع' },
 } as const satisfies Record<Locale, { label: string; short: string }>;
 
 export const localeMenuOrder: readonly Locale[] = Object.keys(localeLabels) as Locale[];
